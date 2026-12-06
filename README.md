@@ -14,6 +14,10 @@
 - 見本の画像はスタイルの試作として作ったもの。元にした映像の画像・名前・ロゴ・キャラクターは含まない。
 - 同梱フォントのライセンスは各パッケージの `fonts/` を参照。
 
+## ライセンス
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)。作者の表示（例：「DESIGN NOTES by harine031 (HARINE NOTES), CC BY 4.0」）をすれば、商用を含めて自由に使い・改変し・再配布できる。ただし `fonts/` のフォントは対象外で、それぞれ SIL Open Font License 1.1。詳しくは [LICENSE](LICENSE)。
+
 ほかのスタイルの配布用は、できたものから足していく。
 
 ---
