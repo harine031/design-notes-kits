@@ -1,0 +1,134 @@
+{
+ "_note": "告知ポスター（1080x1920、テーマ色バイオレット1色）。合格見本 02_poster_reference.png の再現設定",
+ "mode": "genai",
+ "size": [
+  1080,
+  1920
+ ],
+ "seed": 11,
+ "output": "02_poster.png",
+ "ground": {
+  "center": [
+   420,
+   700
+  ],
+  "top": 132,
+  "fall": 120
+ },
+ "splats": [
+  {
+   "color": "#7A3BE8",
+   "x": 780,
+   "y": 330,
+   "r": 150,
+   "n": 60,
+   "seed": 21
+  },
+  {
+   "color": "#7A3BE8",
+   "x": 200,
+   "y": 1480,
+   "r": 120,
+   "n": 45,
+   "seed": 22
+  },
+  {
+   "color": "#7A3BE8",
+   "x": 900,
+   "y": 1700,
+   "r": 90,
+   "n": 30,
+   "seed": 23
+  }
+ ],
+ "window": {
+  "image": "02_main_flea_market.jpg",
+  "x": 600,
+  "y": 1180,
+  "r": 540,
+  "ax": 0.35,
+  "ay": 0.5
+ },
+ "dashes": [
+  [
+   60,
+   1000,
+   700,
+   -0.62,
+   170
+  ]
+ ],
+ "boxes": [
+  {
+   "x": 150,
+   "y": 300,
+   "text": "古着",
+   "font": "dela",
+   "size": 170,
+   "pad": 26,
+   "border": 9
+  },
+  {
+   "x": 150,
+   "y": "next",
+   "gap": 26,
+   "text": "フリマ",
+   "font": "dela",
+   "size": 170,
+   "pad": 26,
+   "border": 9,
+   "bg": "#7A3BE8",
+   "fg": "#F2EFF5"
+  },
+  {
+   "x": 120,
+   "y": 1520,
+   "text": "12.14 SUN 11:00–16:00",
+   "font": "jp",
+   "size": 56,
+   "pad": 18,
+   "border": 6,
+   "shadow": false
+  },
+  {
+   "x": 120,
+   "y": "next",
+   "gap": 14,
+   "text": "みどり公園 噴水広場",
+   "font": "jp",
+   "size": 56,
+   "pad": 18,
+   "border": 6,
+   "shadow": false
+  },
+  {
+   "x": 120,
+   "y": "next",
+   "gap": 14,
+   "text": "入場無料",
+   "font": "jp",
+   "size": 56,
+   "pad": 18,
+   "border": 6,
+   "shadow": false,
+   "bg": "#7A3BE8",
+   "fg": "#F2EFF5"
+  }
+ ],
+ "frame": {
+  "title": "SECOND HAND SUNDAY",
+  "name": "MIRU",
+  "color": "#7A3BE8",
+  "tag_bg": "#CCC3C2",
+  "tag_fg": "#7A3BE8",
+  "stars": [
+   "#7A3BE8",
+   "#7A3BE8",
+   "#7A3BE8"
+  ],
+  "bars": [
+   "#7A3BE8",
+   "#7A3BE8"
+  ]
+ }
+}

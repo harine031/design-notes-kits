@@ -1,0 +1,15 @@
+{
+ "_note": "絵無し版（見本06）の窓の中身。tools/panel.py で作る。画像生成も絵も使わない",
+ "size": 1600,
+ "seed": 9,
+ "theme": "#1BA6A0",
+ "ground": {"base": 22, "groove": 10, "period": 6, "light": [400, 350], "light_amount": 30},
+ "rings": [[700, 46, "theme"], [620, 6, "paper"], [560, 3, "paper"]],
+ "dashed_ring": {"r": 660, "count": 120, "on": 1.4, "width": 10},
+ "dots": {"step": 26, "start": 1.1, "span": 0.9, "max": 9},
+ "big": {"text": "¥300", "font": "black", "size": 560, "dx": 0, "dy": 40, "depth": 28, "stroke": 14, "side": "#084644", "face": "paper"},
+ "bands": [
+  {"text": "ALL RECORDS FROM  ·  ALL RECORDS FROM", "font": "black", "size": 64, "w": 1500, "h": 150, "angle": 14, "x": 60, "y": 170, "bg": "theme", "fg": "ink", "border": 6},
+  {"text": "USED VINYL · 12.14-16", "font": "black", "size": 50, "w": 900, "h": 90, "angle": -6, "x": 420, "y": 1150, "bg": "paper", "fg": "ink", "border": 6}
+ ]
+}

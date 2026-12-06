@@ -1,0 +1,180 @@
+{
+ "format": "mystyle-dist/1",
+ "kind": "MyDesignStyle",
+ "style_id": "ds-0001",
+ "name": "ブキヴギポップ",
+ "name_en": "Bukivugi Pop",
+ "version": "2.0.0",
+ "created": "2026-12-02",
+ "status": "tested",
+ "entry": "README.md",
+ "spec": "STYLE.md",
+ "prompts": "PROMPTS.md",
+ "examples": [
+  "examples/01_stream_thumbnail.json",
+  "examples/02_poster.json",
+  "examples/03_sns.json",
+  "examples/04_poster_4x5.json",
+  "examples/05_record_drawn.json",
+  "examples/06_record_noart.json"
+ ],
+ "tools": {
+  "render": "tools/bvp.py",
+  "check": "tools/check.py",
+  "panel": "tools/panel.py"
+ },
+ "requires": [
+  "python>=3.9",
+  "pillow",
+  "numpy"
+ ],
+ "summary": "描き込んだ主役を、うるさい額縁で締める。灰と黒にテーマ色1色、点対称の極太英字の額縁、円形窓の主役（生成の絵・描いた絵・文字と図形）。",
+ "files": [
+  {
+   "path": "PROMPTS.md",
+   "bytes": 6929,
+   "sha256": "ac932ca9a6ce724cb825c6d977be5178ac75a52518ff9aeca7c611dce478b8b5"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4677,
+   "sha256": "033afe2f0c23e4697ef067bf619201f3b05a0e4944c67cf44a997613b5fe5807"
+  },
+  {
+   "path": "STYLE.md",
+   "bytes": 16064,
+   "sha256": "265a9bad199ddb581e7dcfe99ac2edc2385987fc9df2914cb6c32ada2e31206c"
+  },
+  {
+   "path": "examples/01_main_retro_games.jpg",
+   "bytes": 1049675,
+   "sha256": "bec76a0d3e77931b402e5478ba21416838595582c91e914e18a70062c8e6ccba"
+  },
+  {
+   "path": "examples/01_stream_thumbnail.json",
+   "bytes": 1814,
+   "sha256": "455bb7af844a8411f1066cab79ba0fee04902fc4cc5deb7e2505ebbd74a83f40"
+  },
+  {
+   "path": "examples/01_stream_thumbnail_reference.png",
+   "bytes": 3370232,
+   "sha256": "30c807b2540e4910eb7bc2f26e4301f41606d9a9b0931ace581973c44ceac929"
+  },
+  {
+   "path": "examples/02_main_flea_market.jpg",
+   "bytes": 1061671,
+   "sha256": "3c2d8b988d29722897cf86a4314326e9d97f2d51dc7f8cb19686dec0db722bc4"
+  },
+  {
+   "path": "examples/02_poster.json",
+   "bytes": 2017,
+   "sha256": "dd53ae6998236e8c3fb8e1c24d03f7b3649b059a9d9bb5f94fe5b020d3dd4988"
+  },
+  {
+   "path": "examples/02_poster_reference.png",
+   "bytes": 3163799,
+   "sha256": "dae3262315091149207a265f656799cd957db15f4d7f55ecd233d49af0013b86"
+  },
+  {
+   "path": "examples/03_main_soda_cans.jpg",
+   "bytes": 1019285,
+   "sha256": "e93cb62dbc5127401f85b18067e2783f9bb91a5d75e3a924f9ed3541c7d97896"
+  },
+  {
+   "path": "examples/03_sns.json",
+   "bytes": 1561,
+   "sha256": "44aae4707b291691f4058e49eb4c8163f2dfc6113b9f1f4a02c3c5d7feea4477"
+  },
+  {
+   "path": "examples/03_sns_reference.png",
+   "bytes": 1914172,
+   "sha256": "11954be85570218c720c4447f16aaa01dde6ba608d17281f62e1064f07e0ba9a"
+  },
+  {
+   "path": "examples/04_main_ramen.jpg",
+   "bytes": 945692,
+   "sha256": "b53bc981e8dd77260f39667c88b6bac07922e3392206897e2c6f3fbfe5b4130b"
+  },
+  {
+   "path": "examples/04_poster_4x5.json",
+   "bytes": 1865,
+   "sha256": "8f4e8047ea56770daffb0818e37133715fe8be6867611e713cc0811bf6d80c9c"
+  },
+  {
+   "path": "examples/04_poster_4x5_reference.png",
+   "bytes": 2323778,
+   "sha256": "a33622c5db200c07d21961b9d5d09a7e3f35d544ddffd3a7fd270ce5bd34e6d1"
+  },
+  {
+   "path": "examples/05_draw_vinyl.py",
+   "bytes": 7609,
+   "sha256": "ae0a25a216e43bc1896cd3ce197c8f3baa7bc45e5392e8bec3077fe384a00a07"
+  },
+  {
+   "path": "examples/05_main_vinyl.jpg",
+   "bytes": 714924,
+   "sha256": "eb80dba2e4cb9dae4932b7db27d30a019d2a4585f417c1a605eb2ab0fdb92355"
+  },
+  {
+   "path": "examples/05_record_drawn.json",
+   "bytes": 2098,
+   "sha256": "fec5c2a32c889aabe96457d716efa1b1aef5c3b16e530f6b592ffad84bb7900e"
+  },
+  {
+   "path": "examples/05_record_drawn_reference.png",
+   "bytes": 2886781,
+   "sha256": "7879381b43495b9597d9652bd9a3933014d247596a58e0829eb4671c9f115a6e"
+  },
+  {
+   "path": "examples/06_panel.json",
+   "bytes": 950,
+   "sha256": "18db2f8fb50bcafbca76a67d16b5a429aefd1e8f6f754b1300363f2f270db090"
+  },
+  {
+   "path": "examples/06_record_noart.json",
+   "bytes": 2165,
+   "sha256": "28d1d281339149d4c3518207ba0697cb344ded2ae8c5cb064b4a4bd67b64282b"
+  },
+  {
+   "path": "examples/06_record_noart_reference.png",
+   "bytes": 3069553,
+   "sha256": "cec3cb149358b1570e5ae4d25cb17843f2a61c26836bc71e07355bd785dab0ac"
+  },
+  {
+   "path": "fonts/DelaGothicOne-Regular.ttf",
+   "bytes": 2508848,
+   "sha256": "4ff87a0965f1b0505e5a2c58424bc6ad3cff27e56a82f21c2fc9d6b0e3857ee2"
+  },
+  {
+   "path": "fonts/OFL_DelaGothicOne.txt",
+   "bytes": 4392,
+   "sha256": "c0014792d4f4abc0508c295b277f2b17ae44465c8dc88d12af9cea48279b5fda"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 1498,
+   "sha256": "13c1bfc52598fb23cbef0dad89c58b117a931126f4e54d441365c4744796f379"
+  },
+  {
+   "path": "tools/bvp.py",
+   "bytes": 15018,
+   "sha256": "ed77c790036b212e7da1a11e197238b32a42a96cfa98e2dc470eb158be20e439"
+  },
+  {
+   "path": "tools/check.py",
+   "bytes": 3231,
+   "sha256": "1aa99246c932a5afadfa567cd1ce1d59eb1cbf184d25af4bcae5ee5453e39c7d"
+  },
+  {
+   "path": "tools/panel.py",
+   "bytes": 4465,
+   "sha256": "42c2bb76cb6ed9c09d4333b307555000fed6c27101e51423c92eb044f38cd2a8"
+  }
+ ],
+ "modes": {
+  "genai": "生成AIの絵",
+  "drawn": "スクリプトで描いた絵",
+  "noart": "絵無し（文字と図形だけ）"
+ },
+ "changes": "v2：見本を6枚に、絵無しパネル（panel.py）を追加、check.py を主役の作り方ごとの基準に"
+}

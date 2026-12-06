@@ -1,0 +1,139 @@
+{
+ "size": [
+  1920,
+  1080
+ ],
+ "seed": 12,
+ "ground": {
+  "center": [
+   620,
+   520
+  ],
+  "top": 132,
+  "fall": 120
+ },
+ "splats": [
+  {
+   "color": "#1BA6A0",
+   "x": 330,
+   "y": 230,
+   "r": 160,
+   "n": 65,
+   "seed": 11
+  },
+  {
+   "color": "#1BA6A0",
+   "x": 160,
+   "y": 800,
+   "r": 120,
+   "n": 45,
+   "seed": 12
+  },
+  {
+   "color": "#1BA6A0",
+   "x": 740,
+   "y": 150,
+   "r": 100,
+   "n": 35,
+   "seed": 13
+  },
+  {
+   "color": "#1BA6A0",
+   "x": 660,
+   "y": 920,
+   "r": 80,
+   "n": 28,
+   "seed": 14
+  }
+ ],
+ "window": {
+  "image": "05_main_vinyl.jpg",
+  "x": 1330,
+  "y": 560,
+  "r": 560,
+  "ax": 0.45,
+  "ay": 0.5
+ },
+ "dashes": [
+  [
+   120,
+   900,
+   900,
+   -0.62,
+   170
+  ],
+  [
+   480,
+   1000,
+   600,
+   -0.62,
+   120
+  ]
+ ],
+ "boxes": [
+  {
+   "x": 160,
+   "y": 280,
+   "text": "中古レコード市",
+   "font": "dela",
+   "size": 90,
+   "pad": 24,
+   "border": 8
+  },
+  {
+   "x": 160,
+   "y": "next",
+   "gap": 26,
+   "text": "3日間だけ",
+   "font": "dela",
+   "size": 90,
+   "pad": 24,
+   "border": 8,
+   "bg": "#1BA6A0",
+   "fg": "#0B0A0C"
+  },
+  {
+   "x": 160,
+   "y": "next",
+   "gap": 40,
+   "text": "12/14〜16　11:00-20:00",
+   "font": "jp",
+   "size": 46,
+   "pad": 18,
+   "border": 6,
+   "shadow": false
+  },
+  {
+   "x": 160,
+   "y": "next",
+   "gap": 12,
+   "text": "全品 300円から",
+   "font": "jp",
+   "size": 46,
+   "pad": 18,
+   "border": 6,
+   "shadow": false,
+   "bg": "#1BA6A0",
+   "fg": "#0B0A0C"
+  }
+ ],
+ "frame": {
+  "title": "USED RECORD MARKET",
+  "name": "DIG DAY",
+  "color": "#1BA6A0",
+  "tag_bg": "#555755",
+  "tag_fg": "#1BA6A0",
+  "stars": [
+   "#1BA6A0",
+   "#1BA6A0",
+   "#1BA6A0"
+  ],
+  "bars": [
+   "#1BA6A0",
+   "#1BA6A0"
+  ]
+ },
+ "output": "05_record_drawn.png",
+ "_note": "画像生成なし・スクリプトで描いた絵の版（1920x1080、青緑）。主役の絵は 05_draw_vinyl.py で描く。合格見本 05_record_drawn_reference.png の再現設定",
+ "mode": "drawn"
+}

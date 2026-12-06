@@ -1,0 +1,126 @@
+{
+ "_note": "配信サムネ（1920x1080、テーマ色オレンジ1色）。合格見本 01_stream_thumbnail_reference.png の再現設定",
+ "mode": "genai",
+ "size": [
+  1920,
+  1080
+ ],
+ "seed": 7,
+ "output": "01_stream_thumbnail.png",
+ "ground": {
+  "center": [
+   620,
+   520
+  ],
+  "top": 132,
+  "fall": 120
+ },
+ "splats": [
+  {
+   "color": "#F5821F",
+   "x": 330,
+   "y": 230,
+   "r": 170,
+   "n": 70,
+   "seed": 1
+  },
+  {
+   "color": "#F5821F",
+   "x": 180,
+   "y": 760,
+   "r": 130,
+   "n": 50,
+   "seed": 2
+  },
+  {
+   "color": "#F5821F",
+   "x": 760,
+   "y": 140,
+   "r": 110,
+   "n": 40,
+   "seed": 3
+  },
+  {
+   "color": "#F5821F",
+   "x": 640,
+   "y": 900,
+   "r": 90,
+   "n": 30,
+   "seed": 4
+  }
+ ],
+ "window": {
+  "image": "01_main_retro_games.jpg",
+  "x": 1330,
+  "y": 560,
+  "r": 560,
+  "ax": 0.42,
+  "ay": 0.5
+ },
+ "dashes": [
+  [
+   120,
+   900,
+   900,
+   -0.62,
+   170
+  ],
+  [
+   480,
+   1000,
+   600,
+   -0.62,
+   120
+  ]
+ ],
+ "boxes": [
+  {
+   "x": 170,
+   "y": 300,
+   "text": "徹夜で",
+   "font": "dela",
+   "size": 96,
+   "pad": 26,
+   "border": 8
+  },
+  {
+   "x": 170,
+   "y": "next",
+   "gap": 28,
+   "text": "レトロゲーム",
+   "font": "dela",
+   "size": 96,
+   "pad": 26,
+   "border": 8,
+   "bg": "#F5821F",
+   "fg": "#0B0A0C"
+  },
+  {
+   "x": 170,
+   "y": "next",
+   "gap": 40,
+   "text": "今夜 22:00〜 生配信",
+   "font": "jp",
+   "size": 52,
+   "pad": 20,
+   "border": 6,
+   "shadow": false
+  }
+ ],
+ "frame": {
+  "title": "ALL NIGHT RETRO RUN",
+  "name": "KOTA",
+  "color": "#F5821F",
+  "tag_bg": "#555755",
+  "tag_fg": "#F5821F",
+  "stars": [
+   "#F5821F",
+   "#F5821F",
+   "#F5821F"
+  ],
+  "bars": [
+   "#F5821F",
+   "#F5821F"
+  ]
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "_note": "SNS商品告知（1080x1080、3色テーマ：額縁は暗い灰、3色は星・バー・飛び散りの小さな面積だけ）。合格見本 03_sns_reference.png の再現設定",
+ "mode": "genai",
+ "size": [
+  1080,
+  1080
+ ],
+ "seed": 12,
+ "output": "03_sns.png",
+ "ground": {
+  "center": [
+   540,
+   520
+  ],
+  "top": 150,
+  "fall": 130
+ },
+ "splats": [
+  {
+   "color": "#9BD21E",
+   "x": 150,
+   "y": 200,
+   "r": 70,
+   "n": 30,
+   "seed": 31
+  },
+  {
+   "color": "#1FA8E8",
+   "x": 950,
+   "y": 330,
+   "r": 60,
+   "n": 26,
+   "seed": 32
+  },
+  {
+   "color": "#F0408A",
+   "x": 180,
+   "y": 900,
+   "r": 70,
+   "n": 30,
+   "seed": 33
+  }
+ ],
+ "window": {
+  "image": "03_main_soda_cans.jpg",
+  "x": 545,
+  "y": 540,
+  "r": 430,
+  "ax": 0.5,
+  "ay": 0.45
+ },
+ "rings": [
+  {
+   "x": 545,
+   "y": 540,
+   "r": 470
+  }
+ ],
+ "band": {
+  "x": -70,
+  "y": 650,
+  "w": 760,
+  "h": 150,
+  "angle": 12,
+  "color": "#F0408A",
+  "side_color": "#7A123C",
+  "text": "新発売",
+  "font": "dela",
+  "size": 104,
+  "fg": "#F7F4F2",
+  "text_x": 200
+ },
+ "boxes": [
+  {
+   "x": 600,
+   "y": 120,
+   "text": "3つの味、同時発売",
+   "font": "jp",
+   "size": 44,
+   "pad": 16,
+   "border": 6,
+   "shadow": false
+  }
+ ],
+ "frame": {
+  "title": "TRIPLE FIZZ",
+  "name": "FIZZ",
+  "color": "#2A2B2F",
+  "tag_bg": "#2A2B2F",
+  "tag_fg": "#E6E4E2",
+  "stars": [
+   "#F0408A",
+   "#1FA8E8",
+   "#9BD21E"
+  ],
+  "bars": [
+   "#F0408A",
+   "#1FA8E8"
+  ]
+ }
+}

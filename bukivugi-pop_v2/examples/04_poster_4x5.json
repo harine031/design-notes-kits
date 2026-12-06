@@ -1,0 +1,123 @@
+{
+ "_note": "SNS縦長告知（1080x1350、テーマ色 深紅1色）。合格見本 04_poster_4x5_reference.png の再現設定。配布物v1だけで作った",
+ "mode": "genai",
+ "size": [
+  1080,
+  1350
+ ],
+ "seed": 41,
+ "output": "04_poster_4x5.png",
+ "ground": {
+  "center": [
+   440,
+   520
+  ],
+  "top": 132,
+  "fall": 120
+ },
+ "splats": [
+  {
+   "color": "#C8202E",
+   "x": 820,
+   "y": 250,
+   "r": 130,
+   "n": 55,
+   "seed": 41
+  },
+  {
+   "color": "#C8202E",
+   "x": 160,
+   "y": 1000,
+   "r": 110,
+   "n": 40,
+   "seed": 42
+  },
+  {
+   "color": "#C8202E",
+   "x": 930,
+   "y": 1170,
+   "r": 70,
+   "n": 25,
+   "seed": 43
+  }
+ ],
+ "window": {
+  "image": "04_main_ramen.jpg",
+  "x": 610,
+  "y": 790,
+  "r": 430,
+  "ax": 0.45,
+  "ay": 0.5
+ },
+ "dashes": [
+  [
+   40,
+   760,
+   640,
+   -0.62,
+   170
+  ]
+ ],
+ "boxes": [
+  {
+   "x": 120,
+   "y": 230,
+   "text": "新メニュー",
+   "font": "dela",
+   "size": 92,
+   "pad": 22,
+   "border": 8
+  },
+  {
+   "x": 120,
+   "y": "next",
+   "gap": 22,
+   "text": "黒醤油ラーメン",
+   "font": "dela",
+   "size": 92,
+   "pad": 22,
+   "border": 8,
+   "bg": "#C8202E",
+   "fg": "#F2EFF5"
+  },
+  {
+   "x": 110,
+   "y": 1010,
+   "text": "毎晩 21:00〜翌3:00",
+   "font": "jp",
+   "size": 46,
+   "pad": 16,
+   "border": 6,
+   "shadow": false
+  },
+  {
+   "x": 110,
+   "y": "next",
+   "gap": 12,
+   "text": "一杯 880円",
+   "font": "jp",
+   "size": 46,
+   "pad": 16,
+   "border": 6,
+   "shadow": false,
+   "bg": "#C8202E",
+   "fg": "#F2EFF5"
+  }
+ ],
+ "frame": {
+  "title": "MIDNIGHT NOODLE",
+  "name": "YATAI",
+  "color": "#C8202E",
+  "tag_bg": "#CCC3C2",
+  "tag_fg": "#C8202E",
+  "stars": [
+   "#C8202E",
+   "#C8202E",
+   "#C8202E"
+  ],
+  "bars": [
+   "#C8202E",
+   "#C8202E"
+  ]
+ }
+}

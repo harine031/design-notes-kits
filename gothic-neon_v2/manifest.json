@@ -1,0 +1,237 @@
+{
+ "format": "mystyle-dist/1",
+ "kind": "MyDesignStyle",
+ "style_id": "ds-0004",
+ "name": "ゴシックネオン",
+ "name_en": "Gothic Neon",
+ "version": "2.0.0",
+ "created": "2026-12-05",
+ "status": "tested",
+ "entry": "README.md",
+ "spec": "STYLE.md",
+ "prompts": "PROMPTS.md",
+ "examples": [
+  "examples/01_poster_neon_purple.json",
+  "examples/02_sns_corridor_purple.json",
+  "examples/03_poster_neon_cyan.json",
+  "examples/04_sns_corridor_cyan.json",
+  "examples/05_poster_neon_gold.json",
+  "examples/06_sns_corridor_gold.json",
+  "examples/07_poster_neon_crimson.json",
+  "examples/08_sns_corridor_crimson.json"
+ ],
+ "tools": {
+  "render": "tools/render.py",
+  "check": "tools/check.py"
+ },
+ "requires": [
+  "python>=3.9",
+  "pillow",
+  "numpy"
+ ],
+ "layouts": [
+  "neon",
+  "corridor"
+ ],
+ "palettes": [
+  "purple",
+  "cyan",
+  "gold",
+  "crimson"
+ ],
+ "summary": "暗い紫の闇に、白い芯の光をにじませ、銅版画のモチーフ（蝶・百合・羽根など、1枚に1種類）を光らせる。ネオン歌詞（明るい・縦書きの極細明朝）と光の回廊（暗い・光るモチーフの粒と欧文ロゴ）の2つの型、光の色は紫・青・金・赤。ゴシック・コラージュの型は合格品が無いため含めない。",
+ "files": [
+  {
+   "path": "examples/01_poster_neon_purple.json",
+   "bytes": 1581,
+   "sha256": "5c909eadc8d003d5b3395cf4dd1eb13347d8958cf57747e7c960872cbbdcf42a"
+  },
+  {
+   "path": "examples/01_poster_neon_purple_reference.png",
+   "bytes": 2664047,
+   "sha256": "246ba6a3f58ce659acda8d93ace7598f065670f762ff3be2157bc4fcdfac46aa"
+  },
+  {
+   "path": "examples/02_sns_corridor_purple.json",
+   "bytes": 1495,
+   "sha256": "cd76e9f7160b4a856f6c18b3959c6599723c8f3871e29ba51096bcbe11b2bbac"
+  },
+  {
+   "path": "examples/02_sns_corridor_purple_reference.png",
+   "bytes": 2491315,
+   "sha256": "6cfba4141ce6af0b699040d05b2ea324185357952058e94b85b5163f7dae1f64"
+  },
+  {
+   "path": "examples/03_poster_neon_cyan.json",
+   "bytes": 1578,
+   "sha256": "ee3f08d13b1ea75ee38f9a8574fc067c5059545dc33f69f9b80915660e7d1166"
+  },
+  {
+   "path": "examples/03_poster_neon_cyan_reference.png",
+   "bytes": 2647564,
+   "sha256": "672357a89fc4a8f2f041b286b01105ed11c8fa26f55a87b29630c36fffe5d199"
+  },
+  {
+   "path": "examples/04_sns_corridor_cyan.json",
+   "bytes": 1491,
+   "sha256": "3c65ac8bdaedb123a9f5d36e2f32fa91c192649fc314a234697b9d370066e1e8"
+  },
+  {
+   "path": "examples/04_sns_corridor_cyan_reference.png",
+   "bytes": 2485889,
+   "sha256": "19e833c3c69414edbed0bdbed0099959089eee64d8422e48783bfd065539c830"
+  },
+  {
+   "path": "examples/05_poster_neon_gold.json",
+   "bytes": 1578,
+   "sha256": "28a103b2de1a7602126c538bc3a53fe8559cc5c47bde574b055ce23519335424"
+  },
+  {
+   "path": "examples/05_poster_neon_gold_reference.png",
+   "bytes": 2655946,
+   "sha256": "9b3d24a693987e3943345bfe7daa4db774f9fc7f41053f51b951415c0f356f0d"
+  },
+  {
+   "path": "examples/06_sns_corridor_gold.json",
+   "bytes": 1491,
+   "sha256": "cb282b43fa5871b2bfaddf49031a235ee2113b76ba977203fd74aefc98589264"
+  },
+  {
+   "path": "examples/06_sns_corridor_gold_reference.png",
+   "bytes": 2479336,
+   "sha256": "226fb92ad929739304360e2bf3a135ca39e91f5e6e2fabcdad2d567db86715c4"
+  },
+  {
+   "path": "examples/07_poster_neon_crimson.json",
+   "bytes": 1584,
+   "sha256": "f0c7e7ba589fa4c882a74f404e47a211f1bc507359ebca60a1f0d5ff0e18279b"
+  },
+  {
+   "path": "examples/07_poster_neon_crimson_reference.png",
+   "bytes": 2646057,
+   "sha256": "5a15004400670c8e52a8d5d14a329a5e6cc1ef7f473e10bcb0bdcc061d48c32d"
+  },
+  {
+   "path": "examples/08_sns_corridor_crimson.json",
+   "bytes": 1497,
+   "sha256": "f0b3a76073ff2c35aea6ba770eb839662c5fc822dacab323700aaf9c8b110596"
+  },
+  {
+   "path": "examples/08_sns_corridor_crimson_reference.png",
+   "bytes": 2445439,
+   "sha256": "2be5559157ba368439016c15e1f591f55120978d8fad053bb88f4bdf37e76d4e"
+  },
+  {
+   "path": "examples/assets/butterfly_engraving.jpg",
+   "bytes": 505871,
+   "sha256": "b4f2cc9057ef68cd244c8ca1e2ff70f6457e3966317be9af6e13059391fa1054"
+  },
+  {
+   "path": "examples/assets/lily_engraving.jpg",
+   "bytes": 503463,
+   "sha256": "fdac3878bc79bd828da8b95361285e221b15cec65970a526a6c0a0cb6fa1bd5b"
+  },
+  {
+   "path": "examples/assets/stained_glass.jpg",
+   "bytes": 728342,
+   "sha256": "154376d3c750e6124b1eac03f20a195b3d5aa46183cb25588cc68edb5b3d8437"
+  },
+  {
+   "path": "examples/assets/violet_corridor.jpg",
+   "bytes": 688318,
+   "sha256": "5b64c8f5a9d0519b0cb1e8a90459ee1d256d98d1524d248a0790042b309bed1c"
+  },
+  {
+   "path": "fonts/montserrat-300.ttf",
+   "bytes": 242068,
+   "sha256": "e0feb97ab7fdca79ccdfcc7df7b629f86705e33b7687b7463b388b003ffef865"
+  },
+  {
+   "path": "fonts/montserrat-500.ttf",
+   "bytes": 243180,
+   "sha256": "421f26b23e2be6b98373d32acd3cb2897b154d4bf0a77d26534ce476e4cbed53"
+  },
+  {
+   "path": "fonts/montserrat-regular.ttf",
+   "bytes": 245708,
+   "sha256": "077cdab15161232a9ba7124d2ddd7a9425145750788e9a966c156cc66274f525"
+  },
+  {
+   "path": "fonts/NotoSerifJP-VF.ttf",
+   "bytes": 13577804,
+   "sha256": "b7e0d299a21bd2009eff27aca5e9508c75ab494de222f96bd0bbe355a8d8ced5"
+  },
+  {
+   "path": "fonts/OFL_Montserrat.txt",
+   "bytes": 4393,
+   "sha256": "694d272dc76743365846d9a475eb0622fdd60d1a5a333476b3d0d9cca44676b0"
+  },
+  {
+   "path": "fonts/OFL_NotoSerifJP.txt",
+   "bytes": 4348,
+   "sha256": "8e99ac3d01b910e1acf033786847b61da8f620af1707bcc88cf4cb5cd0e7a447"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 1174,
+   "sha256": "024f8da0089b23c63c434070ea345aacbbfb784fc5a0b5a846492840bde4a5b6"
+  },
+  {
+   "path": "PROMPTS.md",
+   "bytes": 3669,
+   "sha256": "ff0bf2512a8ec656c444ea612dbf73387ad9bc61792e1e221a91b094e8548879"
+  },
+  {
+   "path": "README.md",
+   "bytes": 5773,
+   "sha256": "4cc1395eeb57766f905b8a0ee599f68fdfb4b84e232a07e5c348f2ad92ffb8e5"
+  },
+  {
+   "path": "samples/09_sns_corridor_lily_crimson.json",
+   "bytes": 1657,
+   "sha256": "40c9f96c330c08fc4dc3d712d488b12a26df0d3a3aba8f66371c832cdd04ec2f"
+  },
+  {
+   "path": "samples/09_sns_corridor_lily_crimson_unreviewed.png",
+   "bytes": 2437537,
+   "sha256": "bdfbbbd92e9c2c2b582de656fc49e1ab6307fd17e6329ac2a8bd89b2a048147b"
+  },
+  {
+   "path": "samples/10_poster_neon_lily_purple.json",
+   "bytes": 1745,
+   "sha256": "a2704cc7f59e64dcdc8f45be50cddfe3a2342f94943fae5d880708715c35813a"
+  },
+  {
+   "path": "samples/10_poster_neon_lily_purple_unreviewed.png",
+   "bytes": 2655675,
+   "sha256": "be55960ba5f4a8679d839d3aac8558d861d63788d6e767079ffc59091d1466de"
+  },
+  {
+   "path": "STYLE.md",
+   "bytes": 7980,
+   "sha256": "990ab9e2aba6da19bb93c88680129fbb8f8eb2fe785d89252146323447a7f280"
+  },
+  {
+   "path": "tools/check.py",
+   "bytes": 4059,
+   "sha256": "53e1c6d162b3147f44bf91ad1acb0c39b6184d061281efc910d520962631e8ac"
+  },
+  {
+   "path": "tools/gn.py",
+   "bytes": 17214,
+   "sha256": "e6171b80391365bc8ee8b2d2309357b8e4073310088ae60906e9fa2f942bd48d"
+  },
+  {
+   "path": "tools/render.py",
+   "bytes": 13522,
+   "sha256": "d7d32ee8b2475fc98e27f80c8d9c97db6893982341a2f1aa523b05fe15f76f0c"
+  }
+ ],
+ "old_name": "紫蝶ゴシックネオン（Butterfly Glow Neon）",
+ "updated": "2026-12-05",
+ "samples": [
+  "samples/09_sns_corridor_lily_crimson.json",
+  "samples/10_poster_neon_lily_purple.json"
+ ],
+ "changes_from_v1": "スタイル名をゴシックネオンへ。主役の線画を蝶に限らない motif に（設定名 butterfly→motif、butterflies→motifs、v1 の名前も読む）。百合の作例を samples/ に追加"
+}

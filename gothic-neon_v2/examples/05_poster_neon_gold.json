@@ -1,0 +1,103 @@
+{
+ "layout": "neon",
+ "size": [
+  1080,
+  1350
+ ],
+ "palette": "gold",
+ "background": "assets/stained_glass.jpg",
+ "bg_blur": 4,
+ "bg_keep_source_color": false,
+ "haze": {
+  "cx": 0.62,
+  "cy": 0.42,
+  "rx": 520,
+  "ry": 620,
+  "amount": 0.55
+ },
+ "rings": [
+  [
+   690,
+   420,
+   250
+  ],
+  [
+   760,
+   1000,
+   300
+  ]
+ ],
+ "ring_strength": 0.45,
+ "motif": "assets/butterfly_engraving.jpg",
+ "motifs": [
+  [
+   70,
+   700,
+   400,
+   12
+  ],
+  [
+   150,
+   170,
+   170,
+   -24
+  ]
+ ],
+ "title": {
+  "text": "硝子の羽音",
+  "size": 168,
+  "weight": 200,
+  "stretch": 1.18,
+  "vertical": true,
+  "x": 600,
+  "y": 120,
+  "strength": 1.6
+ },
+ "frame": {
+  "inset": 24,
+  "strength": 0.5
+ },
+ "chroma": 5,
+ "footer": {
+  "band": 190,
+  "alpha": 225,
+  "ramp": 90,
+  "items": [
+   {
+    "name": "single",
+    "kind": "latin",
+    "font": "mont_l",
+    "size": 28,
+    "text": "N E W   S I N G L E",
+    "x": 72,
+    "y_from_bottom": 132,
+    "align": "left"
+   },
+   {
+    "name": "date",
+    "kind": "lyric",
+    "size": 34,
+    "text": "二〇二七年一月二十一日　配信",
+    "x": 66,
+    "y_from_bottom": 92,
+    "underline": true,
+    "seed": 4,
+    "color": "lyric"
+   },
+   {
+    "name": "artist",
+    "kind": "latin",
+    "font": "mont_r",
+    "size": 28,
+    "text": "N O C T I L U C E",
+    "x": 72,
+    "y_from_bottom": 132,
+    "align": "right"
+   }
+  ]
+ },
+ "vignette": 0.3,
+ "grain": 8,
+ "grain_seed": 2,
+ "output": "05_poster_neon_gold_render.png"
+}

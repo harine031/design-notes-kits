@@ -1,0 +1,112 @@
+{
+ "layout": "corridor",
+ "size": [
+  1080,
+  1080
+ ],
+ "palette": "crimson",
+ "seed": 31,
+ "background": "../examples/assets/violet_corridor.jpg",
+ "core": {
+  "cx": 0.5,
+  "cy": 0.45,
+  "rx": 120,
+  "ry": 260,
+  "amount": 0.8
+ },
+ "slices": [
+  {
+   "poly": [
+    [
+     0,
+     300
+    ],
+    [
+     1080,
+     640
+    ],
+    [
+     1080,
+     820
+    ],
+    [
+     0,
+     470
+    ]
+   ],
+   "offset": [
+    26,
+    -14
+   ],
+   "gain": 1.18
+  },
+  {
+   "poly": [
+    [
+     0,
+     720
+    ],
+    [
+     300,
+     0
+    ],
+    [
+     380,
+     0
+    ],
+    [
+     0,
+     880
+    ]
+   ],
+   "offset": [
+    -18,
+    10
+   ],
+   "gain": 1.12
+  }
+ ],
+ "slice_edge_strength": 0.25,
+ "motif": "../examples/assets/lily_engraving.jpg",
+ "particles": {
+  "count": 55,
+  "min": 12,
+  "spread": 26,
+  "keep_out": [
+   330,
+   400,
+   650
+  ],
+  "strength": 0.7
+ },
+ "title": {
+  "text": "SILENT CHAPEL",
+  "font": "mont_m",
+  "size": 50,
+  "y": 470,
+  "strength": 1.1,
+  "letter_spaced": true,
+  "ornaments": true
+ },
+ "chroma": 6,
+ "sub": {
+  "text": "静寂の礼拝堂　白百合の夜",
+  "size": 38,
+  "y": 560,
+  "seed": 6
+ },
+ "footer": {
+  "band": 170,
+  "alpha": 200,
+  "ramp": 80,
+  "font": "mont_l",
+  "size": 30,
+  "text": "2027.4.8 — 4.20  /  OPEN 19:00 — 21:30",
+  "y_from_bottom": 92
+ },
+ "vignette": 0.4,
+ "grain": 9,
+ "grain_seed": 3,
+ "output": "09_sns_corridor_lily_crimson_render.png",
+ "_note": "蝶以外のモチーフ（百合）の作例。マスターの講評前なので見本（examples）には入れていない"
+}
