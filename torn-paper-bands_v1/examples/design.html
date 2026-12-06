@@ -1,0 +1,158 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>破れ紙の帯と札（見本）</title>
+<link rel="stylesheet" href="../tools/base.css">
+<style>
+/* ds-0023 破れ紙の帯と札：上下の破れ紙で挟み、一画面一色。札は角を欠き、細い内枠と斜めの印。字幕は下の紙に白い光の縁で */
+:root{--pu:#A972C0;--rd:#A8436D;--aq:#299DB6;--gr:#BCB6BD;--pp:#ECE8EE;--ink:#28242B;--nv:#2C2B65}
+svg.deco{position:absolute;left:0;top:0;overflow:visible}
+canvas.paper{position:absolute;left:0;top:0;pointer-events:none}
+.card{color:#fff;clip-path:polygon(26px 0,calc(100% - 26px) 0,100% 26px,100% calc(100% - 26px),calc(100% - 26px) 100%,26px 100%,0 calc(100% - 26px),0 26px);box-shadow:0 16px 30px rgba(0,0,0,.25)}
+.card:before{content:"";position:absolute;inset:12px;border:2px solid rgba(255,255,255,.75);clip-path:polygon(18px 0,calc(100% - 18px) 0,100% 18px,100% calc(100% - 18px),calc(100% - 18px) 100%,18px 100%,0 calc(100% - 18px),0 18px)}
+.card>*{position:absolute}
+.nm{font:800 64px/1 mont;letter-spacing:.06em;white-space:nowrap}
+.jp{font:700 38px/1.3 nsans;letter-spacing:.06em;white-space:nowrap}
+.sm{font:500 26px/1.45 nsans;letter-spacing:.04em;white-space:nowrap}
+.lab{font:700 15px/1 mont;letter-spacing:.24em;opacity:.8}
+.stamp{font:700 26px/1 mont;letter-spacing:.14em;border:3px solid rgba(255,255,255,.55);color:rgba(255,255,255,.6);padding:10px 16px;transform:rotate(-16deg);white-space:nowrap}
+.cap{font:700 40px/1 nsans;letter-spacing:.14em;color:var(--ink);white-space:nowrap;text-shadow:0 0 6px #fff,0 0 12px #fff,0 0 18px #fff}
+.top{font:700 26px/1 mont;letter-spacing:.42em;color:#fff;white-space:nowrap}
+</style>
+
+<!-- A サムネ：放送部の新入部員紹介 破れ紙の帯と紹介の札（人物は右、札は左） -->
+<section class="bd" data-b="A" data-w="1920" data-h="1080" data-name="thumb_newmember" style="background:#CFCBD2">
+  <svg class="deco" id="A0" width="1920" height="1080"></svg>
+  <img src="g/a_girl.png" style="left:960px;top:96px;height:984px">
+  <div class="card" style="left:150px;top:250px;width:700px;height:430px;background:var(--aq);transform:rotate(-4deg)">
+    <div class="lab" style="left:58px;top:54px">NEW MEMBER No.07</div>
+    <div class="nm" style="left:56px;top:86px">AOI MINASE</div>
+    <div class="jp" style="left:58px;top:176px">水瀬あおい　<span style="font-size:30px">放送部 2年</span></div>
+    <div class="sm" style="left:60px;top:250px"><span class="lab">ROLE</span>　お昼の放送<br><span class="lab">BIRTHDAY</span>　7月12日</div>
+    <div class="stamp" style="left:420px;top:320px">NEW VOICE</div>
+  </div>
+  <canvas class="paper" data-bands="#299DB6:0:118:top|#299DB6:952:1080:bottom" width="1920" height="1080"></canvas>
+  <svg class="deco" id="A1" width="1920" height="1080"></svg>
+  <div class="cap" style="left:0;right:0;top:1000px;text-align:center;font-size:38px">きょうのお昼から、わたしの声が流れます</div>
+</section>
+
+<!-- C SNS：夜の洋館の特別公開 窓の列と名の地紋 -->
+<section class="bd" data-b="C" data-w="1080" data-h="1080" data-name="sns_manornight" style="background:#C7DED3">
+  <svg class="deco" id="C0" width="1080" height="1080"></svg>
+  <img src="g/c_sil.png" style="left:420px;top:330px;height:640px">
+  <svg class="deco" id="C1" width="1080" height="1080"></svg>
+  <canvas class="paper" data-bands="#2E6E58:0:110:top|#2E6E58:972:1080:bottom" width="1080" height="1080"></canvas>
+  <div class="top" style="left:0;right:0;top:44px;text-align:center;padding-left:.42em">OPEN HOUSE 9/13-14</div>
+  <div class="cap" style="left:0;right:0;top:1018px;text-align:center;font-size:34px">夜の洋館、ふた晩だけ扉をあけます</div>
+</section>
+
+<!-- F サムネ：カセット持ち寄り会 破れ紙の帯と紹介の札 -->
+<section class="bd" data-b="F" data-w="1920" data-h="1080" data-name="thumb_tapeswap" style="background:#E3D8D2">
+  <svg class="deco" id="F0" width="1920" height="1080"></svg>
+  <img src="g/f_radio.png" style="left:90px;top:200px;width:980px;transform:rotate(-3deg);filter:drop-shadow(0 26px 24px rgba(80,30,20,.35))">
+  <div class="card" style="left:1130px;top:290px;width:660px;height:400px;background:#B8513D;transform:rotate(3deg)">
+    <div class="lab" style="left:56px;top:52px">MEET-UP / VOL.3</div>
+    <div class="nm" style="left:54px;top:84px">TAPE SWAP</div>
+    <div class="jp" style="left:56px;top:172px">カセット持ち寄り会</div>
+    <div class="sm" style="left:58px;top:240px"><span class="lab">DATE</span>　5月18日 13時<br><span class="lab">PLACE</span>　三丁目公民館 2階</div>
+    <div class="stamp" style="left:420px;top:300px">SIDE B</div>
+  </div>
+  <canvas class="paper" data-bands="#B8513D:0:122:top|#B8513D:950:1080:bottom" width="1920" height="1080"></canvas>
+  <svg class="deco" id="F1" width="1920" height="1080"></svg>
+  <div class="cap" style="left:0;right:0;top:1000px;text-align:center;font-size:38px">巻きもどして、もう一度きく午後</div>
+</section>
+
+<!-- G ストーリー：丘で星を見る夜 窓の列と名の地紋 -->
+<section class="bd" data-b="G" data-w="1080" data-h="1920" data-name="story_hilltelescope" style="background:#9EB2D6">
+  <svg class="deco" id="G0" width="1080" height="1920"></svg>
+  <canvas class="paper" data-bands="#2C2B65:0:200:top|#2C2B65:1720:1920:bottom" width="1080" height="1920"></canvas>
+  <div class="top" style="left:0;right:0;top:86px;text-align:center;font-size:30px;padding-left:.42em">STAR NIGHT 8/12</div>
+  <div class="cap" style="left:0;right:0;top:1800px;text-align:center;font-size:40px;color:#fff;text-shadow:0 0 8px #2C2B65,0 0 16px #2C2B65">星を見る夜、丘の扉をあけます</div>
+</section>
+
+<!-- H ポスター：香りの量り売り 破れ紙の帯と紹介の札 -->
+<section class="bd" data-b="H" data-w="1080" data-h="1350" data-name="poster_scentbar" style="background:#DDD3E6">
+  <svg class="deco" id="H0" width="1080" height="1350"></svg>
+  <img src="g/h_bottle.png" style="left:20px;top:220px;height:930px;transform:rotate(-5deg);filter:drop-shadow(0 26px 24px rgba(50,20,80,.38))">
+  <div class="card" style="left:520px;top:760px;width:520px;height:340px;background:#7E4E9E;transform:rotate(-4deg)">
+    <div class="lab" style="left:48px;top:46px">SCENT BAR</div>
+    <div class="nm" style="left:46px;top:74px;font-size:52px">VIOLET HOUR</div>
+    <div class="jp" style="left:48px;top:144px;font-size:34px">香りの量り売り</div>
+    <div class="sm" style="left:50px;top:204px;font-size:23px"><span class="lab">DATE</span>　10月5日・6日<br><span class="lab">PLACE</span>　坂の上の雑貨室</div>
+    <div class="stamp" style="left:300px;top:270px;font-size:20px">LIMITED</div>
+  </div>
+  <canvas class="paper" data-bands="#7E4E9E:0:150:top|#7E4E9E:1220:1350:bottom" width="1080" height="1350"></canvas>
+  <svg class="deco" id="H1" width="1080" height="1350"></svg>
+  <div class="cap" style="left:0;right:0;top:1268px;text-align:center;font-size:34px">好きな一滴を、小瓶で持ち帰る</div>
+</section>
+
+
+
+<script>
+let sd = 7; const r = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+const set = (id, s) => document.getElementById(id).innerHTML = s;
+// 地紋の格子：角丸の札を並べ、中に小さな印
+function tiles(W, H, cw, ch, gap, fill, icon, stroke, x0 = 0, y0 = 0) {
+  let s = '';
+  for (let y = y0; y < H; y += ch + gap) for (let x = x0 + ((((y - y0) / (ch + gap)) & 1) ? -cw / 2 : 0); x < W; x += cw + gap)
+    s += `<rect x="${x}" y="${y}" width="${cw}" height="${ch}" rx="8" fill="${fill}"/><g transform="translate(${x + cw / 2} ${y + ch / 2})" fill="none" stroke="${stroke}" stroke-width="5" stroke-linecap="round">${icon}</g>`;
+  return s;
+}
+const MIC = '<rect x="-12" y="-30" width="24" height="40" rx="12"/><path d="M-22 -4a22 22 0 0 0 44 0M0 18v14M-12 32h24"/>';
+const TAPE = '<rect x="-34" y="-22" width="68" height="44" rx="6"/><circle cx="-14" cy="-4" r="7"/><circle cx="14" cy="-4" r="7"/><path d="M-20 22l6 -10h28l6 10"/>';
+const FLOWER = [0, 72, 144, 216, 288].map(a => `<ellipse cx="0" cy="-14" rx="8" ry="13" transform="rotate(${a})"/>`).join('') + '<circle r="5"/>';
+const cross = (x, y, s, col) => `<path d="M${x - s} ${y}H${x + s}M${x} ${y - s}V${y + s}" stroke="${col}" stroke-width="${s * .22}" stroke-linecap="round"/>`;
+const spark = (x, y, s, col) => `<path d="M${x} ${y - s}Q${x + s * .14} ${y - s * .14} ${x + s} ${y}Q${x + s * .14} ${y + s * .14} ${x} ${y + s}Q${x - s * .14} ${y + s * .14} ${x - s} ${y}Q${x - s * .14} ${y - s * .14} ${x} ${y - s}Z" fill="${col}"/>`;
+// 尖り窓（中央を大きく）
+const arch = (x, y, w, h) => `M${x} ${y + h}V${y + w * .6}Q${x} ${y} ${x + w / 2} ${y - w * .25}Q${x + w} ${y} ${x + w} ${y + w * .6}V${y + h}Z`;
+// 有刺の線
+function barbed(x0, y0, x1, y1, col) { let s = `<path d="M${x0} ${y0}L${x1} ${y1}" stroke="${col}" stroke-width="3" fill="none"/>`; const n = 14; for (let i = 1; i < n; i++) { const x = x0 + (x1 - x0) * i / n, y = y0 + (y1 - y0) * i / n; s += `<path d="M${x - 9} ${y - 9}L${x + 9} ${y + 9}M${x + 9} ${y - 9}L${x - 9} ${y + 9}" stroke="${col}" stroke-width="3"/>`; } return s; }
+// 繰り返しの欧文の地紋
+const repeatText = (txt, W, H, size, col, lh = 1, dx = 0) => { let s = `<g font-family="mont" font-weight="900" font-size="${size}" fill="${col}">`; for (let i = 0, y = size * .9; y < H + size; i++, y += size * lh) s += `<text x="${-((i * dx) % (size * 3))}" y="${y}">${(txt + ' ').repeat(6)}</text>`; return s + '</g>'; };
+
+set('A0', tiles(1920, 1080, 150, 150, 14, '#BCB6BD', MIC, '#E4E0E6', -40, 20));
+set('A1', cross(110, 760, 40, '#28242B') + cross(180, 830, 26, '#28242B') + cross(100, 900, 34, '#28242B') + spark(900, 210, 30, '#fff') + spark(1840, 760, 24, '#fff'));
+// C：名の地紋と三つの窓
+set('C0', repeatText('MANOR NIGHT', 1080, 1080, 150, '#A9CBBB', 1, 210) +
+  `<path d="${arch(30, 300, 230, 620)}" fill="#2E6E58" stroke="#fff" stroke-width="8"/><path d="${arch(52, 330, 186, 570)}" fill="none" stroke="#9FD0BA" stroke-width="3"/>` +
+  `<path d="${arch(820, 300, 230, 620)}" fill="#2E6E58" stroke="#fff" stroke-width="8"/><path d="${arch(842, 330, 186, 570)}" fill="none" stroke="#9FD0BA" stroke-width="3"/>` +
+  `<path d="${arch(320, 250, 440, 720)}" fill="#7DB59E" stroke="#fff" stroke-width="10"/><path d="${arch(346, 280, 388, 660)}" fill="#A6D3BF" stroke="#2E6E58" stroke-width="4"/>` +
+  `<path d="M145 330V920M935 330V920" stroke="#9FD0BA" stroke-width="3"/>`);
+set('C1', barbed(0, 520, 1080, 470, '#fff') + barbed(0, 860, 1080, 900, '#fff') +
+  `<g stroke="#28242B" stroke-width="2" fill="none" opacity=".7">${[0, 1, 2, 3, 4, 5].map(i => `<path d="M1080 140L${1080 - 220 * Math.cos(i * .3)} ${140 + 220 * Math.sin(i * .3)}"/>`).join('')}${[60, 120, 180].map(rr => `<path d="${[0, 1, 2, 3, 4, 5].map((i, k) => `${k ? 'L' : 'M'}${1080 - rr * Math.cos(i * .3)} ${140 + rr * Math.sin(i * .3)}`).join('')}"/>`).join('')}</g>`);
+// F
+set('F0', tiles(1920, 1080, 170, 120, 14, '#D4C6BE', TAPE, '#F2EBE7', -60, 30));
+set('F1', `<g fill="none" stroke="#28242B" stroke-width="7" stroke-linecap="round"><path d="M1010 210a40 40 0 0 1 40 40M1010 180a70 70 0 0 1 70 70M1010 150a100 100 0 0 1 100 100"/></g>` + cross(1830, 220, 30, '#28242B') + spark(1100, 780, 26, '#fff'));
+// G：欧文の地紋、尖り窓の中に夜景
+set('G0', repeatText('STARGAZING', 1080, 1920, 170, '#B5C4E2', 1, 240) +
+  `<defs><clipPath id="gw"><path d="${arch(170, 560, 740, 1060)}"/></clipPath></defs>` +
+  `<path d="${arch(-120, 640, 230, 900)}" fill="#3D5C99" stroke="#fff" stroke-width="8"/><path d="${arch(970, 640, 230, 900)}" fill="#3D5C99" stroke="#fff" stroke-width="8"/>` +
+  `<path d="${arch(150, 540, 780, 1100)}" fill="#3D5C99"/><image href="g/g_night.jpg" x="170" y="360" width="740" height="1266" preserveAspectRatio="xMidYMid slice" clip-path="url(#gw)"/>` +
+  `<path d="${arch(170, 560, 740, 1060)}" fill="none" stroke="#fff" stroke-width="10"/><path d="${arch(150, 540, 780, 1100)}" fill="none" stroke="#2C2B65" stroke-width="6"/>` +
+  spark(120, 420, 30, '#fff') + spark(960, 470, 22, '#fff') + spark(1000, 1640, 26, '#fff'));
+// H
+set('H0', tiles(1080, 1350, 130, 130, 12, '#CDBFD9', FLOWER, '#EEE6F4', -30, 40));
+set('H1', spark(820, 330, 46, '#3F2A58') + spark(930, 450, 30, '#3F2A58') + spark(700, 520, 24, '#3F2A58'));
+
+// 破れ紙の帯：白い繊維の層を先に描き、その上に色の紙。縁はがたがたに揺らす
+window.after = async () => {
+  for (const cv of document.querySelectorAll('canvas.paper')) {
+    const g = cv.getContext('2d'), W = cv.width;
+    for (const spec of cv.dataset.bands.split('|')) {
+      const [col, a, b, side] = spec.split(':'); const y0 = +a, y1 = +b, top = side === 'top';
+      const edge = (amp, step, off) => { const pts = []; let y = 0; for (let x = -10; x <= W + 10; x += step) { y += (r() - .5) * amp; y *= .86; pts.push([x, y + (r() - .5) * amp * .5 + off]); } return pts; };
+      const fill = (pts, c, base) => { g.beginPath(); g.moveTo(-10, base); for (const [x, y] of pts) g.lineTo(x, (top ? y1 : y0) + (top ? y : -y)); g.lineTo(W + 10, base); g.closePath(); g.fillStyle = c; g.fill(); };
+      // 白い繊維の層
+      fill(edge(12, 5, 14), '#F1EEF2', top ? 0 : cv.height);
+      g.strokeStyle = 'rgba(255,255,255,.9)'; g.lineWidth = 1;
+      for (let i = 0; i < W / 3; i++) { const x = r() * W, y = (top ? y1 : y0) + (top ? 1 : -1) * (6 + r() * 12); g.beginPath(); g.moveTo(x, y); g.lineTo(x + (r() - .5) * 10, y + (top ? 1 : -1) * (4 + r() * 9)); g.stroke(); }
+      // 色の紙
+      fill(edge(14, 6, 0), col, top ? 0 : cv.height);
+      // 紙の粒と染み
+      g.save(); g.beginPath(); g.rect(0, top ? 0 : y0 - 30, W, (top ? y1 + 30 : cv.height - y0 + 30)); g.clip();
+      for (let i = 0; i < W * 1.2; i++) { g.fillStyle = r() < .5 ? 'rgba(255,255,255,.07)' : 'rgba(0,0,0,.06)'; const x = r() * W, y = top ? r() * y1 : y0 + r() * (cv.height - y0); g.fillRect(x, y, 2, 2); }
+      g.restore();
+    }
+  }
+};
+</script>
+<script src="../tools/base.js"></script>

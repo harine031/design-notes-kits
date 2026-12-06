@@ -1,0 +1,306 @@
+{
+ "format": "mystyle-dist/1",
+ "kind": "MyDesignStyle",
+ "style_id": "ds-0035",
+ "name": "マガジンカバー",
+ "name_en": "Magazine Cover",
+ "version": "1.0.0",
+ "created": "2026-12-06",
+ "status": "tested",
+ "entry": "README.md",
+ "spec": "STYLE.md",
+ "prompts": "PROMPTS.md",
+ "license": "CC-BY-4.0 (fonts excluded)",
+ "examples": [
+  "examples/A_magazine-cover_reference.png",
+  "examples/B_poster_reference.png",
+  "examples/C_sns-square_reference.png",
+  "examples/D_story_reference.png",
+  "examples/E_thumbnail_reference.png"
+ ],
+ "design": [
+  "examples/cover.html",
+  "examples/boards.json"
+ ],
+ "tools": {
+  "key": "tools/key.py",
+  "grade": "tools/grade.py",
+  "render": "tools/render.py",
+  "check": "tools/check.py"
+ },
+ "requires": [
+  "python>=3.9",
+  "pillow",
+  "numpy",
+  "scipy",
+  "Chrome / Edge / Chromium（書き出し）"
+ ],
+ "summary": "荒らされた現場を一つの色相で描き、盗まれた品も同じ色調に染めて特大の欧文の題の前に大きく置き、細い見出し行と小さな紙もので誌面にする。",
+ "files": [
+  {
+   "path": "examples/A_magazine-cover_reference.png",
+   "bytes": 3581148,
+   "sha256": "bfbb2445ba05010f4a7f9b232f4dfda2e9e5780cd80aa9b7c4ebf32e5ce2b080"
+  },
+  {
+   "path": "examples/art/thief_a_bg.jpg",
+   "bytes": 3347450,
+   "sha256": "a23c89e89b0e59f64694ec49e2aa22ba1f034b19f4b9eb0a0772b81630d02250"
+  },
+  {
+   "path": "examples/art/thief_a_obj.jpg",
+   "bytes": 2329209,
+   "sha256": "8cba0de26681484073fddbe396dc21a61c65e5d7721920cc000179ac8a1c1335"
+  },
+  {
+   "path": "examples/art/thief_b_bg.jpg",
+   "bytes": 3497526,
+   "sha256": "b41533fd8a5cabf58481a3eab5415cc0242084c536f9a109455e57b7aec798bd"
+  },
+  {
+   "path": "examples/art/thief_b_obj.jpg",
+   "bytes": 2372758,
+   "sha256": "63a84645e772b86557830fdbb7ca5eb83eddada542c647d8d6f9e82583e62160"
+  },
+  {
+   "path": "examples/art/thief_c_bg.jpg",
+   "bytes": 2870585,
+   "sha256": "001cb4c3c43e293d21f6924c33508fa6a41a718caea5634c96baaeee02a64e56"
+  },
+  {
+   "path": "examples/art/thief_c_obj.jpg",
+   "bytes": 2182677,
+   "sha256": "45d68441cec23023b6fe580ca1527130f5a59095ea6f415a91a16651ba273495"
+  },
+  {
+   "path": "examples/art/thief_d_bg.jpg",
+   "bytes": 2739522,
+   "sha256": "2d124461b1326b6f1587e2ee493fba070b9eec197e5123fc1e18c5222494b04b"
+  },
+  {
+   "path": "examples/art/thief_d_obj.jpg",
+   "bytes": 2316404,
+   "sha256": "b675f9aec93d203f736c054399b8ef64222f4689ba7232e4117a3f67f432515a"
+  },
+  {
+   "path": "examples/art/thief_e_bg.jpg",
+   "bytes": 2015883,
+   "sha256": "4a7849e60c4931777c2044ff8575e8955c3b7ce86423d0e0379245dbce0168bc"
+  },
+  {
+   "path": "examples/art/thief_e_obj.jpg",
+   "bytes": 2417854,
+   "sha256": "f2b81bbe6be0487a896a63cd613b8d5d38d0947493c9942c37aeaf069c7a07b2"
+  },
+  {
+   "path": "examples/B_poster_reference.png",
+   "bytes": 2874406,
+   "sha256": "9910eb9fa2bd80973124aa80a65bec5c07ae6065605d0dd3721dc24dfa68481b"
+  },
+  {
+   "path": "examples/boards.json",
+   "bytes": 7513,
+   "sha256": "ad71eb7aa33daac853463d0b80b1fbcc63b25c6436c243ea0c375f8c7a367d49"
+  },
+  {
+   "path": "examples/C_sns-square_reference.png",
+   "bytes": 1989224,
+   "sha256": "febc4518e50a9401e40b999547a0f26d8b614c4e3469dd56af27d1972503bb6d"
+  },
+  {
+   "path": "examples/cover.html",
+   "bytes": 10291,
+   "sha256": "7a3628eec33efb19b64d4f4742f1845e23ad28ffe05d8fc257425aa98cf2924e"
+  },
+  {
+   "path": "examples/cut/a.png",
+   "bytes": 4131138,
+   "sha256": "723d7e3a5b57add1d94f894374af8c42df0829c6ecebeebb7b704c1162e76d4b"
+  },
+  {
+   "path": "examples/cut/b.png",
+   "bytes": 3920412,
+   "sha256": "9f61502d563d10af881b0d03bd7517737eafed4a26c43f6e3bb691c869394b05"
+  },
+  {
+   "path": "examples/cut/c.png",
+   "bytes": 3702360,
+   "sha256": "ddece8482e16d265a7c96412fa5c5df4efc0786dbeeba8277eeca075016d8b2a"
+  },
+  {
+   "path": "examples/cut/d.png",
+   "bytes": 4023834,
+   "sha256": "672e70fb069e99e4cf87dcad4de46651d8af69793abb0643787fe88b79fbb622"
+  },
+  {
+   "path": "examples/cut/e.png",
+   "bytes": 4428615,
+   "sha256": "0f2e6df800913378600b9c11b72a39ee1c5c4beadecfbd704aa330bf15b77501"
+  },
+  {
+   "path": "examples/D_story_reference.png",
+   "bytes": 3826902,
+   "sha256": "1ffc4ad94a18ddf836b93264d65350ed3a977ff8935014b27cb6bd85bc8d4af7"
+  },
+  {
+   "path": "examples/E_thumbnail_reference.png",
+   "bytes": 3388719,
+   "sha256": "05e6f94e454ab11d93980fbbd83bc2d59ac3426fbdc51318647763ee93b1f564"
+  },
+  {
+   "path": "examples/g/a_bg.jpg",
+   "bytes": 357072,
+   "sha256": "b3ec7a3dc7ff5d2fa6cdab10807434ed86001b66ea2a44113943759c60cd3a87"
+  },
+  {
+   "path": "examples/g/a_obj.png",
+   "bytes": 3642532,
+   "sha256": "83656c4faf147506c2c511f16169ef02c1c9dfc5a7f95e2bc93bfc088a6560c3"
+  },
+  {
+   "path": "examples/g/b_bg.jpg",
+   "bytes": 373364,
+   "sha256": "d2fdfecf6ce7916c5c1ac291ea757e27fe973e327314b5b18fd61ea5ab90e5db"
+  },
+  {
+   "path": "examples/g/b_obj.png",
+   "bytes": 3550701,
+   "sha256": "4d87dd25353473fec1cbed94e021e00a6a5801e0bb08754d232f7b6f3acbf0e8"
+  },
+  {
+   "path": "examples/g/c_bg.jpg",
+   "bytes": 299311,
+   "sha256": "39c129e3b9e026d128a52a6abfd76d6801f1ffe04cbd6364aa7fce90fdad889e"
+  },
+  {
+   "path": "examples/g/c_obj.png",
+   "bytes": 3471112,
+   "sha256": "e07d48edaa084b7144084728e6959e181a32572765ae9945a59f48c261a43cfd"
+  },
+  {
+   "path": "examples/g/d_bg.jpg",
+   "bytes": 311155,
+   "sha256": "76a48d3beb21b884a9eb22d823423e8b545de1c93510deb7b90916f562f947a4"
+  },
+  {
+   "path": "examples/g/d_obj.png",
+   "bytes": 3736124,
+   "sha256": "7d5a1bcd8f85c9ba6a950df0a2f888b43b0de8a3b5dc2a69c8fc3ae5f22f31dc"
+  },
+  {
+   "path": "examples/g/e_bg.jpg",
+   "bytes": 261419,
+   "sha256": "1740ee3dae7b0931c8601537692d8cef729650c39f016b7e5093edaa27a1a5ba"
+  },
+  {
+   "path": "examples/g/e_obj.png",
+   "bytes": 3858440,
+   "sha256": "244c1c0e3e21b191a032fca6cce1199e76880b6947ae44d15eb3fd1ce0aacca4"
+  },
+  {
+   "path": "fonts/Anton-Regular.ttf",
+   "bytes": 170812,
+   "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab"
+  },
+  {
+   "path": "fonts/DelaGothicOne-Regular.ttf",
+   "bytes": 2508848,
+   "sha256": "4ff87a0965f1b0505e5a2c58424bc6ad3cff27e56a82f21c2fc9d6b0e3857ee2"
+  },
+  {
+   "path": "fonts/montserrat-500.ttf",
+   "bytes": 243180,
+   "sha256": "421f26b23e2be6b98373d32acd3cb2897b154d4bf0a77d26534ce476e4cbed53"
+  },
+  {
+   "path": "fonts/montserrat-600.ttf",
+   "bytes": 243816,
+   "sha256": "f227901ef48ac4d1fe4cc6ed0dbce99e6b38969babe5e05da2dfb33521b02944"
+  },
+  {
+   "path": "fonts/montserrat-800.ttf",
+   "bytes": 244868,
+   "sha256": "6e41d252cfde874e1c4680fa68d35b66c44881b15d0b3fe31775e9e3646f1837"
+  },
+  {
+   "path": "fonts/montserrat-900.ttf",
+   "bytes": 257552,
+   "sha256": "79468c1163c13d089fa7649c9035be262dce2572625b20b77bd6c6e20dc914b6"
+  },
+  {
+   "path": "fonts/NotoSansJP-VF.ttf",
+   "bytes": 9590844,
+   "sha256": "5113756f8a3b5d01b2211025e267c50121e3b36f465b7bbaf3cdaf4c3430bfd0"
+  },
+  {
+   "path": "fonts/OFL_Anton.txt",
+   "bytes": 4485,
+   "sha256": "04ea271a28dd994d62ee2ea1233ca35485034b07265a9c486f8a1c73f8fe35bf"
+  },
+  {
+   "path": "fonts/OFL_DelaGothicOne.txt",
+   "bytes": 4485,
+   "sha256": "fbf7c5cc8553d109ce170a443aecfb4250a1043cdc9781b3e086a92eaba548bf"
+  },
+  {
+   "path": "fonts/OFL_Montserrat.txt",
+   "bytes": 4486,
+   "sha256": "f604d5488a39d67682b13323570d68adbaa72843f242699c2f5a776e2e035f5c"
+  },
+  {
+   "path": "fonts/OFL_NotoSansJP.txt",
+   "bytes": 4475,
+   "sha256": "ddf09c1bffa9f37a044e488dce36d28603591e82f45b3f9557ed5d1221b36329"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 2353,
+   "sha256": "2f63a33e0302d1d7d1eb64c4f53050274f4804e1173a3751a8944fb1e89db3ba"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1482,
+   "sha256": "1cf2efb4ea22925aef2b8a8b8eb1e3cc9aaf1e3178b312eaba5adfbc4a6a9d2e"
+  },
+  {
+   "path": "PROMPTS.md",
+   "bytes": 7665,
+   "sha256": "4993f726ca3b90ac090aaf97dde4e6b8a47e4ad7dc6dec2c20eb41851f5f6b6e"
+  },
+  {
+   "path": "README.md",
+   "bytes": 5325,
+   "sha256": "5372822fba3f5cc0203bb983dab11aea7f4afe3e93855daa97f882308256fbfd"
+  },
+  {
+   "path": "STYLE.md",
+   "bytes": 8854,
+   "sha256": "bcf913825eb5f88d1f937ac00f95ed8bdd10e7b0c513ea7ff8ed527072492a80"
+  },
+  {
+   "path": "tools/check.json",
+   "bytes": 681,
+   "sha256": "74ed282f16d1013b058d90e4ccd53a45cd4dbebc2fec4e07a83c573e73039656"
+  },
+  {
+   "path": "tools/check.py",
+   "bytes": 3107,
+   "sha256": "2149a8af64583382b98c2c748d3b76e798e841303495188f42d92484344dfaae"
+  },
+  {
+   "path": "tools/grade.py",
+   "bytes": 4520,
+   "sha256": "9a03b35aaff962f022398bdae082103b5a62168dfae6c82228526ee9839b1f0f"
+  },
+  {
+   "path": "tools/key.py",
+   "bytes": 3378,
+   "sha256": "6ff8ff4a628d666093e6ab12c06ce2984418ccac83ffa08a065c8f472dd671bf"
+  },
+  {
+   "path": "tools/render.py",
+   "bytes": 4541,
+   "sha256": "dc266219e4f7370f899823e112747dc3163e879e9e30df68700ab12f8986df2a"
+  }
+ ]
+}

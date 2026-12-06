@@ -1,0 +1,117 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>赤と黒の夜更け線画（見本）</title>
+<link rel="stylesheet" href="../tools/base.css">
+<style>
+/* ds-0022 赤と黒の夜更け線画：赤・黒・白に金茶と灰の五色。傾いた市松の床、影絵・金の線・反転線画の差し替え、赤地の三つ並び。欧文は極端に細長く、和文は小さく */
+:root{--k:#050202;--r:#D4222B;--w:#FEFDFD;--au:#BBA671;--gr:#959595;--y:#F0D648}
+.nar{font:400 100px/1 "Times New Roman",serif;white-space:nowrap;transform-origin:0 0;letter-spacing:.02em}
+.jt{font:500 72px/1 nserif;white-space:nowrap;letter-spacing:.24em;color:var(--w)}
+.vt{writing-mode:vertical-rl;font:300 28px/1.9 "Yu Gothic","YuGothic",sans-serif;letter-spacing:.34em;color:var(--w);white-space:nowrap}
+.inf{font:400 22px/1 "Yu Gothic","YuGothic",sans-serif;letter-spacing:.22em;color:var(--w);white-space:nowrap}
+svg.deco{position:absolute;left:0;top:0;overflow:visible}
+</style>
+
+<!-- A サムネ：深夜の盤上ゲーム配信「次の一手」 傾いた市松と寝そべる人物 -->
+<section class="bd" data-b="A" data-w="1920" data-h="1080" data-name="thumb_boardgame" style="background:var(--k)">
+  <svg class="deco" id="A0" width="1920" height="1080"></svg>
+  <img src="g/a_girl.png" style="left:-30px;top:120px;width:1300px;filter:drop-shadow(30px 26px 0 #050202)">
+  <svg class="deco" id="A1" width="1920" height="1080"></svg>
+  <div style="left:1300px;top:0;width:620px;height:1080px;background:var(--k);clip-path:polygon(9% 0,100% 0,100% 100%,0 100%)"></div>
+  <div class="nar" style="left:1380px;top:70px;color:var(--r);font-size:520px;transform:scaleX(.28)"><span data-fit="480">GAMBIT</span></div>
+  <div class="jt" style="left:1390px;top:640px;font-size:76px">次の一手</div>
+  <div class="vt" style="left:1800px;top:740px;font-size:21px">深夜の盤上ゲーム配信</div>
+  <div class="vt" style="left:1746px;top:740px;font-size:21px;color:var(--au)">毎週金曜　二十三時から</div>
+  <div class="inf" style="left:1394px;top:760px;font-size:22px;color:var(--gr)">観戦も、参加も。</div>
+</section>
+
+<!-- B ポスター：仮面舞踏会 札の段組と立ち姿 -->
+<section class="bd" data-b="B" data-w="1080" data-h="1350" data-name="poster_masquerade" style="background:var(--k)">
+  <img src="g/b_red.png" style="left:300px;top:-260px;width:1100px;opacity:.85">
+  <div style="left:56px;top:64px;width:320px;height:760px;background:var(--r);overflow:hidden"><img src="g/b_white.png" style="position:absolute;left:-10px;top:30px;height:760px"></div>
+  <div style="left:408px;top:64px;width:260px;height:250px;border:1px solid var(--au);overflow:hidden"><img src="g/b_gold.png" style="position:absolute;left:-30px;top:-6px;width:320px"></div>
+  <svg class="deco" id="B0" width="1080" height="1350"></svg>
+  <div style="left:56px;top:978px;width:540px;height:110px;overflow:hidden;background:#140707"><img src="g/b_girl.png" style="position:absolute;left:-120px;top:-150px;width:780px;opacity:.5;filter:grayscale(1) brightness(.7)"></div>
+  <img src="g/b_girl.png" style="left:540px;top:180px;height:1020px">
+  <div class="nar" style="left:930px;top:70px;color:var(--au);font-size:330px;transform:scaleX(.16)"><span data-fit="120">MASQUE</span></div>
+  <div class="vt" style="left:410px;top:360px;font-size:26px">素顔を隠して　踊るだけ</div>
+  <div class="vt" style="left:466px;top:400px;font-size:26px;color:var(--au)">朝が来るまで　名乗らない</div>
+  <div class="jt" style="left:56px;top:1150px;font-size:84px;letter-spacing:.2em">仮面舞踏会</div>
+  <div class="inf" style="left:60px;top:1268px">10月31日　午後7時開宴　旧公会堂</div>
+</section>
+
+<!-- D ストーリー：朗読劇「呼び出し音」 黒白反転の線画と赤い線 -->
+<section class="bd" data-b="D" data-w="1080" data-h="1920" data-name="story_ringing" style="background:var(--k)">
+  <div class="nar" style="left:60px;top:430px;color:var(--r);font-size:980px;transform:scaleX(.15)">RINGING</div>
+  <img src="g/d_line.png" style="left:-120px;top:240px;width:1320px;filter:drop-shadow(0 0 .7px #fff)">
+  <svg class="deco" id="D0" width="1080" height="1920"></svg>
+  <div class="vt" style="right:60px;top:90px;font-size:28px">受話器を取って</div>
+  <div class="vt" style="right:116px;top:150px;font-size:24px;color:var(--gr)">名前を呼ばれるまで</div>
+  <div class="nar" style="left:440px;top:1500px;color:var(--w);font-size:120px;transform:scaleX(.5)">to answer or not</div>
+  <div style="left:0;right:0;top:1680px;height:240px;background:var(--k)"></div>
+  <div class="jt" style="left:60px;top:1712px;font-size:64px;letter-spacing:.16em">朗読劇「呼び出し音」</div>
+  <div class="inf" style="left:64px;top:1830px;font-size:22px">2月14日　18時開演　小劇場こもれび</div>
+</section>
+
+<!-- E 横長（絵無し）：でんきを消す夜 赤地の三つの器 -->
+<section class="bd" data-b="E" data-w="1920" data-h="1080" data-name="banner_candlenight_graphic" style="background:#E10A0E">
+  <svg class="deco" id="E0" width="1920" height="1080"></svg>
+  <div class="inf" style="left:570px;top:560px;font-size:34px;letter-spacing:.4em">消して</div>
+  <div class="inf" style="left:1180px;top:560px;font-size:34px;letter-spacing:.4em">みようか</div>
+  <div class="jt" style="left:0;right:0;top:940px;text-align:center;font-size:40px;letter-spacing:.5em;padding-left:.5em">でんきを消す夜</div>
+  <div class="inf" style="left:0;right:0;top:1010px;text-align:center;font-size:21px;letter-spacing:.3em">6月21日　20時から　駅前ひろば　ろうそく配布</div>
+</section>
+
+<!-- F ポスター：深夜の座談会 黒白反転の線画と赤い線 -->
+<section class="bd" data-b="F" data-w="1080" data-h="1350" data-name="poster_midnight_talk" style="background:var(--k)">
+  <div class="nar" style="left:40px;top:80px;color:var(--r);font-size:760px;transform:scaleX(.16)">MIDNIGHT</div>
+  <img src="g/f_line.png" style="left:-40px;top:120px;width:1180px;filter:drop-shadow(0 0 .7px #fff)">
+  <svg class="deco" id="F0" width="1080" height="1350"></svg>
+  <div class="vt" style="right:56px;top:60px;font-size:30px">終電のあとに話すこと</div>
+  <div class="vt" style="right:116px;top:120px;font-size:24px;color:var(--gr)">聞くだけでも　かまわない</div>
+  <div style="left:0;right:0;top:1010px;height:340px;background:linear-gradient(to bottom,transparent,#050202 22%)"></div>`n  <div class="nar" style="left:56px;top:1060px;color:var(--w);font-size:90px;transform:scaleX(.5)">after the last train</div>
+  <div class="jt" style="left:56px;top:1160px;font-size:76px;letter-spacing:.18em">深夜の座談会</div>
+  <div class="inf" style="left:60px;top:1276px">3月28日　23時30分から　喫茶ひるね堂</div>
+</section>
+
+
+
+<script>
+let sd = 13; const r = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+const set = (id, s) => document.getElementById(id).innerHTML = s;
+// 傾いた市松（黒の太い目地）。赤と金茶は隣り合わないように選ぶ
+function floor(W, H, cell, rot, gap) {
+  const cols = ['#D4222B', '#BBA671', '#959595', '#FEFDFD', '#050202'];
+  let s = `<g transform="rotate(${rot} ${W / 2} ${H / 2})">`, prev = {};
+  for (let j = -6; j < H / cell + 6; j++) for (let i = -6; i < W / cell + 6; i++) {
+    let c; do { c = cols[(r() * cols.length) | 0]; } while ((c === '#D4222B' && (prev[i - 1 + ',' + j] === '#BBA671' || prev[i + ',' + (j - 1)] === '#BBA671')) || (c === '#BBA671' && (prev[i - 1 + ',' + j] === '#D4222B' || prev[i + ',' + (j - 1)] === '#D4222B')));
+    prev[i + ',' + j] = c;
+    s += `<rect x="${i * cell + gap / 2}" y="${j * cell + gap / 2}" width="${cell - gap}" height="${cell - gap}" fill="${c}"/>`;
+  }
+  return s + '</g>';
+}
+const disc = (x, y, R) => `<g transform="translate(${x} ${y})"><circle r="${R}" fill="#D4222B" stroke="#BBA671" stroke-width="${R * .08}"/><circle r="${R * .45}" fill="none" stroke="#050202" stroke-width="${R * .05}"/><circle r="${R * .1}" fill="#050202"/></g>`;
+const die = (x, y, s, rot) => `<g transform="translate(${x} ${y}) rotate(${rot})"><rect x="${-s / 2}" y="${-s / 2}" width="${s}" height="${s}" rx="${s * .14}" fill="#FEFDFD" stroke="#050202" stroke-width="5"/>${[[-.25, -.25], [.25, .25], [0, 0], [-.25, .25], [.25, -.25]].map(([a, b]) => `<circle cx="${a * s}" cy="${b * s}" r="${s * .08}" fill="#050202"/>`).join('')}</g>`;
+const pawn = (x, y, s, col, rot) => `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s / 100})"><path d="M0 -60a18 18 0 1 1 .1 0zM-14 -30h28l6 44h-40zM-30 14h60v16h-60z" fill="${col}" stroke="#050202" stroke-width="6"/></g>`;
+// 階段状の線
+function steps(x0, y0, x1, ys, col, w) { let p = `M${x0} ${y0}`, x = x0; const n = ys.length, dx = (x1 - x0) / n; for (const y of ys) { p += `V${y}H${x += dx}`; } return `<path d="${p}" fill="none" stroke="${col}" stroke-width="${w}"/>`; }
+const shard = (x, y, s, rot, fill) => `<path d="M${x} ${y}l${s} ${-s * .3}l${s * .5} ${s * .8}l${-s * .9} ${s * .5}z" transform="rotate(${rot} ${x} ${y})" fill="${fill || 'none'}" stroke="#FEFDFD" stroke-width="2"/>`;
+
+set('A0', floor(1920, 1080, 150, -7, 14));
+set('A1', disc(250, 40, 80) + disc(1180, 930, 90) + die(700, 90, 90, 14) + die(160, 930, 100, -10) + pawn(90, 200, 120, '#FEFDFD', -12) + pawn(1010, 140, 110, '#050202', 8) +
+  `<path d="M760 760l80 -30l30 60z" fill="#D4222B"/><path d="M380 70l60 20l-50 40z" fill="#D4222B"/>`);
+// B：水玉の帯と小さな印
+{ let s = '<rect x="56" y="858" width="540" height="96" fill="#FEFDFD"/><g fill="#050202">'; for (let y = 870; y < 950; y += 26) for (let x = 70 + ((y - 870) / 26 % 2) * 13; x < 596; x += 26) s += `<circle cx="${x}" cy="${y}" r="9"/>`; set('B0', s + '</g>' + disc(380, 860, 40)); }
+// D：白い面の欠片、階段状の赤い線、破片の輪郭
+set('D0', `<path d="M0 1120L260 1060L300 1240L40 1300Z" fill="#FEFDFD"/><path d="M820 1400L1080 1330V1520L880 1560Z" fill="#FEFDFD"/>` +
+  steps(0, 520, 1080, [520, 470, 470, 430, 400, 400, 450, 420, 380, 380, 340, 300], '#D4222B', 7) + steps(0, 1460, 1080, [1460, 1440, 1480, 1480, 1430, 1450, 1400, 1420, 1380, 1400, 1370, 1390], '#D4222B', 7) +
+  shard(80, 120, 50, 20) + shard(420, 180, 40, -30) + shard(900, 980, 60, 10) + shard(180, 1580, 50, 40));
+// E：三つの電球（暗い赤の縁を持つ黒い形）と上のろうそく
+{ let s = ''; for (const cx of [380, 960, 1540]) s += `<g transform="translate(${cx} 470)"><path d="M0 -300C170 -300 230 -170 210 -60C190 40 120 90 110 170H-110C-120 90 -190 40 -210 -60C-230 -170 -170 -300 0 -300Z" fill="#050202" stroke="#9E0F15" stroke-width="26"/><path d="M-130 -200Q-90 -250 -30 -260" fill="none" stroke="#D4222B" stroke-width="10" stroke-linecap="round"/><path d="M-40 160V80L-20 40L0 80L20 40L40 80V160" fill="none" stroke="#9E0F15" stroke-width="8"/>${[190, 222, 254, 286].map(y => `<rect x="-90" y="${y}" width="180" height="20" rx="10" fill="#050202"/>`).join('')}</g>`;
+  set('E0', s + `<g transform="translate(960 40)" fill="none" stroke="#FEFDFD" stroke-width="4"><path d="M0 0Q16 22 0 44Q-16 22 0 0Z"/><rect x="-14" y="52" width="28" height="44"/><path d="M-40 96H40"/></g>`); }
+// F
+set('F0', `<path d="M760 760L1080 700V900L840 940Z" fill="#FEFDFD"/><path d="M0 1010L180 970L210 1060L0 1090Z" fill="#FEFDFD"/>` +
+  steps(0, 400, 1080, [400, 360, 360, 330, 300, 320, 280, 280, 330, 300, 340, 360], '#D4222B', 6) + steps(0, 960, 1080, [960, 930, 980, 940, 920, 960, 900, 920, 880, 900, 940, 920], '#D4222B', 6) +
+  shard(840, 470, 50, 15) + shard(110, 560, 40, -20) + shard(620, 300, 30, 30));
+</script>
+<script src="../tools/base.js"></script>

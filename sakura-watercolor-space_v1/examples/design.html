@@ -1,0 +1,70 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>桜色の水彩余白（見本）</title>
+<link rel="stylesheet" href="../tools/base_mv.css"><script src="../tools/base_mv.js"></script>
+<style>
+section{background:#fff;color:#35122c}
+.m{position:absolute;font-family:yumin;white-space:nowrap;line-height:1.2;letter-spacing:.12em}
+.m b{font-weight:inherit;font-size:1.42em;letter-spacing:.04em}
+.mid{left:50%;transform:translateX(-50%)}
+.t{position:absolute;font-family:serif;font-weight:700;white-space:nowrap;line-height:1.2;letter-spacing:-.02em;display:flex;align-items:baseline}
+.t i{font-style:normal;display:block}
+.glow{text-shadow:0 0 14px #fff,0 0 8px #fff,0 0 28px rgba(255,255,255,.9)}
+.petal{position:absolute;left:0;top:0}
+</style>
+
+<!-- A 人物と題：淡い空と桜、左の人物、右の濃い赤紫の弾む題 -->
+<section data-b="A" data-w="1920" data-h="1080" data-name="thumb_letter">
+ <img src="art/a1_f.png" style="position:absolute;left:-384px;top:0;width:2304px">
+ <div class="fill" style="background:linear-gradient(90deg,transparent 46%,rgba(255,255,255,.42) 62%,rgba(255,255,255,.28))"></div>
+ <canvas class="petal" width="1920" height="1080" data-n="46" data-seed="5"></canvas>
+ <div class="t glow" data-t="春へ、返事" data-s="146" style="left:972px;top:416px"></div>
+ <div class="m glow" style="left:1118px;top:664px;font-size:40px">手紙を読む配信　3.28 SAT</div>
+</section>
+
+<!-- B 水彩の窓：白地に水彩の不定形で風景が現れ、余白に一文 -->
+<section data-b="B" data-w="1080" data-h="1350" data-name="poster_exhibit">
+ <img src="art/b1_w.png" class="fill">
+ <canvas class="petal" width="1080" height="1350" data-n="30" data-seed="9"></canvas>
+ <div class="m" style="left:78px;top:92px;font-size:44px"><b>淡</b>い<b>日々</b>を<b>描</b>く</div>
+ <div class="m" style="right:76px;top:1118px;font-size:34px"><b>水彩教室</b>の<b>作品展</b></div>
+ <div class="m" style="right:76px;top:1206px;font-size:28px">4.3 FRI — 4.12 SUN　川辺の小さな画廊</div>
+</section>
+
+<!-- C 桜色の一文：淡い桜色のにじみの面と中央の小さな二行 -->
+<section data-b="C" data-w="1080" data-h="1080" data-name="sns_sweets">
+ <img src="art/c_wash.png" class="fill">
+ <canvas class="petal" width="1080" height="1080" data-n="16" data-seed="21"></canvas>
+ <div class="m mid" style="top:430px;font-size:46px"><b>桜餅</b>、はじめました</div>
+ <div class="m mid" style="top:560px;font-size:28px">和菓子の<b>小春堂</b>　一つ二百円</div>
+</section>
+
+<!-- D 空と遠景：縦に広い空と枝、電線、下の小さな人影、左の一文 -->
+<section data-b="D" data-w="1080" data-h="1920" data-name="story_newtown">
+ <img src="art/d1_f.png" class="fill">
+ <div class="fill" style="background:radial-gradient(ellipse 62% 17% at 30% 52%,rgba(255,255,255,.78),transparent 100%)"></div>
+ <canvas class="petal" width="1080" height="1920" data-n="60" data-seed="14"></canvas>
+ <div class="m glow" style="left:76px;top:870px;font-size:52px">この<b>町</b>で、</div>
+ <div class="m glow" style="left:76px;top:984px;font-size:52px"><b>新</b>しく<b>暮</b>らす</div>
+ <div class="m glow" style="left:80px;top:1136px;font-size:30px">春の<b>部屋</b>さがし相談会　3.7 — 3.29</div>
+ <div class="m glow" style="left:80px;top:1196px;font-size:30px">坂下通りの<b>住</b>まい<b>案内所</b></div>
+</section>
+
+<!-- E 白地の一文（絵無しに近い）：広い白と隅の水彩の枝、中央の一行 -->
+<section data-b="E" data-w="1920" data-h="1080" data-name="banner_library_graphic">
+ <img src="art/e_win.png" class="fill">
+ <canvas class="petal" width="1920" height="1080" data-n="22" data-seed="31"></canvas>
+ <div class="m mid" style="top:446px;font-size:62px"><b>三月</b>で、<b>図書室</b>は<b>引</b>っ<b>越</b>します</div>
+ <div class="m mid" style="top:618px;font-size:30px">貸し出しは三月十三日まで　新しい部屋は東棟の二階です</div>
+</section>
+
+
+
+<script>
+window.draw=(s,b)=>{
+ s.querySelectorAll('.t').forEach(e=>{const q=rnd(88),S=+e.dataset.s;[...e.dataset.t].forEach(ch=>{const i=document.createElement('i'),kana=/[ぁ-んァ-ヶ、]/.test(ch);i.textContent=ch;i.style.fontSize=S*(kana?.82:1.08)+'px';i.style.transform=`translateY(${(q()-.5)*S*.12}px) rotate(${(q()-.5)*6}deg)`;e.appendChild(i)})});
+ const c=s.querySelector('.petal');if(!c)return;const x=c.getContext('2d'),q=rnd(+c.dataset.seed*613);
+ for(let k=0;k<+c.dataset.n;k++){const px=q()*c.width,py=q()*c.height,r=5+q()*q()*22;x.save();x.translate(px,py);x.rotate(q()*6.28);x.scale(1,.45+q()*.5);
+  x.filter=`blur(${r>18?3:.6}px)`;x.beginPath();x.moveTo(0,-r);x.bezierCurveTo(r*1.1,-r*.7,r*.8,r*.7,r*.16,r);x.lineTo(0,r*.74);x.lineTo(-r*.16,r);x.bezierCurveTo(-r*.8,r*.7,-r*1.1,-r*.7,0,-r);
+  x.fillStyle=q()<.5?`rgba(252,214,234,${.5+q()*.4})`:`rgba(255,244,251,${.6+q()*.35})`;x.fill();x.restore()}
+};
+</script>
+</html>

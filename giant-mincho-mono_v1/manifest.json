@@ -1,0 +1,223 @@
+{
+ "format": "mystyle-dist/1",
+ "kind": "MyDesignStyle",
+ "style_id": "ds-0007",
+ "name": "巨大明朝のモノクロ",
+ "name_en": "Giant Mincho Mono",
+ "version": "1.0.0",
+ "created": "2026-12-06",
+ "status": "tested",
+ "entry": "README.md",
+ "spec": "STYLE.md",
+ "prompts": "PROMPTS.md",
+ "license": "CC-BY-4.0 (fonts excluded)",
+ "examples": [
+  "examples/A_thumb_nightwalk_reference.png",
+  "examples/B_poster_echo_reference.png",
+  "examples/C_sns_firsttrain_reference.png",
+  "examples/D_story_lasttrain_reference.png",
+  "examples/E_banner_silence_graphic_reference.png"
+ ],
+ "design": [
+  "examples/design.html"
+ ],
+ "tools": {
+  "prep": "tools/prep.py",
+  "render": "tools/render.py",
+  "check": "tools/check.py"
+ },
+ "requires": [
+  "python>=3.9",
+  "pillow",
+  "numpy",
+  "Chrome / Edge / Chromium（書き出し）"
+ ],
+ "summary": "魚眼で歪めた白黒の線画の空間に、画面を超える細い明朝と豆粒の縦書きを重ね、赤紫は瞳だけに置く。",
+ "files": [
+  {
+   "path": "examples/A_thumb_nightwalk_reference.png",
+   "bytes": 1623716,
+   "sha256": "ba12512cb50be0309b011b1d43e931bc3dda090ad07b604a2e1592cbcaf255a6"
+  },
+  {
+   "path": "examples/art/bg1.png",
+   "bytes": 2008327,
+   "sha256": "137d0cd86350b0853eb31ce6e8a0aa4038f0547032c44bbbb638c1b3ff1cc512"
+  },
+  {
+   "path": "examples/art/bg2.png",
+   "bytes": 2203224,
+   "sha256": "9d3d8add6b0e7a267692fc2a858d866d4b0de73429333240ff259818d375b381"
+  },
+  {
+   "path": "examples/art/bg3.png",
+   "bytes": 1964063,
+   "sha256": "a79b1cf86a3768c2578b14877312939698951bd3a2d7d082ad3982204e4fa4b6"
+  },
+  {
+   "path": "examples/art/ch1.png",
+   "bytes": 1235578,
+   "sha256": "cf38ad820da18878aa9e39b0f2232f70c4f35dc186a2b0d7c4a8b94d30748074"
+  },
+  {
+   "path": "examples/art/ch2.png",
+   "bytes": 1151880,
+   "sha256": "2270b32a86e4201d28df71ac20c310b8501c0e83a245524c9aa8a1791ca7152b"
+  },
+  {
+   "path": "examples/B_poster_echo_reference.png",
+   "bytes": 633884,
+   "sha256": "28fc006e98bbb00a0ae4322288f54289c3dded05aac3c0ff1106006d586186ca"
+  },
+  {
+   "path": "examples/C_sns_firsttrain_reference.png",
+   "bytes": 713956,
+   "sha256": "f0f3033388eaa2283213e62952eef7d74e8985dd892bed05011b2755b162b28f"
+  },
+  {
+   "path": "examples/D_story_lasttrain_reference.png",
+   "bytes": 2413982,
+   "sha256": "775a7b83ab260ada4d170f67fbef446a74dfa0efc814e6957c7367d001303335"
+  },
+  {
+   "path": "examples/design.html",
+   "bytes": 7330,
+   "sha256": "ba7cd60f810af5e43e22b86cb3dd9b06d910cb4150163991072418f32a6ca919"
+  },
+  {
+   "path": "examples/E_banner_silence_graphic_reference.png",
+   "bytes": 1887041,
+   "sha256": "e8e3a441bd3fa8664be1f43f56139b9cdc53901fe1216c7ead5930501c109038"
+  },
+  {
+   "path": "examples/g/a_bg.jpg",
+   "bytes": 642193,
+   "sha256": "012b14500a52308448e30afd344ace36c805bd04af781d70e09c8336798a3990"
+  },
+  {
+   "path": "examples/g/a_ch.png",
+   "bytes": 930986,
+   "sha256": "4054691f29fd5cbb4771bd8eb85b336a27965beef012c28b970f17a0f32d0c9a"
+  },
+  {
+   "path": "examples/g/b_win.jpg",
+   "bytes": 255806,
+   "sha256": "251d64e14cb384baa1f1cfe1ea76f374203c7a9505e61816ac2487aa5a0d2e1f"
+  },
+  {
+   "path": "examples/g/c_ch.png",
+   "bytes": 956167,
+   "sha256": "d885a79a1b999f7478e7a8f721e8e0dd70d2c65c4d27e383d63e3c975f6cccdf"
+  },
+  {
+   "path": "examples/g/d_bg.jpg",
+   "bytes": 526209,
+   "sha256": "88ef2f8dcc9935e6c65ca5d27d85f88192b970f2ee3167c0007b1c6563760bec"
+  },
+  {
+   "path": "fonts/montserrat-300.ttf",
+   "bytes": 242068,
+   "sha256": "e0feb97ab7fdca79ccdfcc7df7b629f86705e33b7687b7463b388b003ffef865"
+  },
+  {
+   "path": "fonts/montserrat-500.ttf",
+   "bytes": 243180,
+   "sha256": "421f26b23e2be6b98373d32acd3cb2897b154d4bf0a77d26534ce476e4cbed53"
+  },
+  {
+   "path": "fonts/montserrat-600.ttf",
+   "bytes": 243816,
+   "sha256": "f227901ef48ac4d1fe4cc6ed0dbce99e6b38969babe5e05da2dfb33521b02944"
+  },
+  {
+   "path": "fonts/montserrat-700.ttf",
+   "bytes": 244468,
+   "sha256": "c8289a870d238aa042bdfd09364fe6dea524bcd1ea485341878d8c75a32ab444"
+  },
+  {
+   "path": "fonts/montserrat-800.ttf",
+   "bytes": 244868,
+   "sha256": "6e41d252cfde874e1c4680fa68d35b66c44881b15d0b3fe31775e9e3646f1837"
+  },
+  {
+   "path": "fonts/montserrat-900.ttf",
+   "bytes": 257552,
+   "sha256": "79468c1163c13d089fa7649c9035be262dce2572625b20b77bd6c6e20dc914b6"
+  },
+  {
+   "path": "fonts/NotoSerifJP-VF.ttf",
+   "bytes": 13577804,
+   "sha256": "b7e0d299a21bd2009eff27aca5e9508c75ab494de222f96bd0bbe355a8d8ced5"
+  },
+  {
+   "path": "fonts/OFL_Montserrat.txt",
+   "bytes": 4486,
+   "sha256": "f604d5488a39d67682b13323570d68adbaa72843f242699c2f5a776e2e035f5c"
+  },
+  {
+   "path": "fonts/OFL_NotoSerifJP.txt",
+   "bytes": 4441,
+   "sha256": "5521685780c67f7df2e0c7cfd425d9636ad9458efbb24acf6e2acf2a19a5e978"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 779,
+   "sha256": "d4a063d24d3daaa5af574117dd1657eada1254acc2f46bf834556ec449cd8fee"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1482,
+   "sha256": "1cf2efb4ea22925aef2b8a8b8eb1e3cc9aaf1e3178b312eaba5adfbc4a6a9d2e"
+  },
+  {
+   "path": "PROMPTS.md",
+   "bytes": 3606,
+   "sha256": "189eded51d5d753f2e9745b4291d3cd6f2ede366b1e4c7d44cadefeadb757a7e"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4704,
+   "sha256": "54a0923121a6ffcda92bea3278b70b3bb8e22086f8b298c53f3092f9b2ba1ce4"
+  },
+  {
+   "path": "STYLE.md",
+   "bytes": 5583,
+   "sha256": "9c0a514359c73036a8822e24adc14ab01e3ae8825250bd8cf58f29592ea2542f"
+  },
+  {
+   "path": "tools/base.css",
+   "bytes": 1051,
+   "sha256": "6328c5b02941e11851de09e20379cd5f2bfc2d117a77a448efd3f9c06c2db234"
+  },
+  {
+   "path": "tools/base.js",
+   "bytes": 941,
+   "sha256": "74f4e6b40866df031b8b0e7bb5c35938626cfd0cac6d5863e9952cd598b24c58"
+  },
+  {
+   "path": "tools/check.json",
+   "bytes": 449,
+   "sha256": "b86b803bff5ccd62cf55b07d1ac0300af6b073ffbb93aa20199062f78a9709f3"
+  },
+  {
+   "path": "tools/check.py",
+   "bytes": 3107,
+   "sha256": "2149a8af64583382b98c2c748d3b76e798e841303495188f42d92484344dfaae"
+  },
+  {
+   "path": "tools/imgtools.py",
+   "bytes": 5257,
+   "sha256": "8d79f420ece444335d02876ffdff0c59548a4d710d99a8033c233f8c46e1ced0"
+  },
+  {
+   "path": "tools/prep.py",
+   "bytes": 2952,
+   "sha256": "24445736373097cfaa10fe0e9fecfc8f6795c15b8188727950424606180a221c"
+  },
+  {
+   "path": "tools/render.py",
+   "bytes": 4941,
+   "sha256": "22c7f1a2f0a9bc689dc0a543732b803d4176758c37c1ee8ad755b167e99f0ce0"
+  }
+ ]
+}

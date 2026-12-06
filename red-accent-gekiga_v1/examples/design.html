@@ -1,0 +1,103 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>赤差しモノクロ劇画（見本）</title>
+<link rel="stylesheet" href="../tools/base.css">
+<style>
+/* ds-0006 赤差しモノクロ劇画：墨と紙だけ、赤は瞳だけ。文字は右端の縦書きと欧文の斜体の題、情報は明朝で静かに */
+:root{--ink:#120F0E;--paper:#FBFAF7;--warm:#221E1C}
+.ttl{font:italic 700 100px/1 Georgia,serif;letter-spacing:-.01em;color:var(--paper);-webkit-text-stroke:10px var(--ink);paint-order:stroke fill;text-shadow:10px 10px 0 var(--ink)}
+.ttl.ink{color:var(--ink);-webkit-text-stroke:10px var(--paper);text-shadow:none}
+.vt{writing-mode:vertical-rl;white-space:nowrap;font:400 56px/1.25 kyoka,serif;letter-spacing:.12em;color:var(--paper);text-shadow:0 0 6px var(--ink),0 0 2px var(--ink),3px 3px 0 var(--ink)}
+.vt.ink{color:var(--ink);text-shadow:0 0 6px var(--paper),0 0 2px var(--paper)}
+.info{font:300 26px/1.6 "Yu Mincho","YuMincho",serif;letter-spacing:.22em;color:var(--paper);white-space:nowrap}
+.info.ink{color:var(--ink);font-family:nserif;font-weight:500}
+.panel{border:6px solid var(--ink);box-shadow:0 0 0 3px var(--paper),0 0 0 4px var(--ink)}
+.panel img{display:block;width:100%;height:100%}
+.rule{height:2px;background:currentColor}
+</style>
+
+<!-- A サムネ：深夜の原稿作業配信 -->
+<section class="bd" data-b="A" data-w="1920" data-h="1080" data-name="thumb_deadline" style="background:var(--ink)">
+  <img class="full" src="g/a_main.png">
+  <div class="full" style="background:linear-gradient(to left,rgba(18,15,14,.92) 0,rgba(18,15,14,.6) 230px,transparent 420px)"></div>
+  <div class="full" style="background:radial-gradient(ellipse 900px 360px at 520px 860px,rgba(18,15,14,.85),transparent 75%)"></div>
+  <div class="panel" style="left:64px;top:60px;width:560px;height:330px;transform:rotate(-2deg)"><img src="g/a_eye.png"></div>
+  <div class="ttl" style="left:58px;bottom:118px"><span data-fit="1020">Deadline</span></div>
+  <div class="vt" style="right:70px;top:64px;font-size:64px">締切まで、あと三時間。</div>
+  <div class="vt" style="right:178px;top:250px;font-size:36px">起きてる人だけ、集合。</div>
+  <div style="left:0;right:0;bottom:0;height:92px;background:var(--ink)"></div>
+  <div class="info" style="left:64px;bottom:26px">深夜の原稿作業配信</div>
+  <div class="info" style="left:610px;bottom:26px">十二月二十日（土）　二十三時から</div>
+  <div class="info" style="right:70px;bottom:26px">進捗報告、歓迎。</div>
+</section>
+
+<!-- B ポスター：まなざし展 -->
+<section class="bd" data-b="B" data-w="1080" data-h="1350" data-name="poster_gaze" style="background:var(--paper)">
+  <div class="panel" style="left:42px;top:44px;width:996px;height:1006px;transform:rotate(-.8deg)"><img src="g/b_eye.png"></div>
+  <div class="vt" style="right:76px;top:86px;font-size:50px">見ているのは、どちらでしょう。</div>
+  <div class="ttl ink" style="left:50px;top:1046px;text-shadow:7px 7px 0 rgba(18,15,14,.18)"><span data-fit="470">Gaze</span></div>
+  <div style="left:560px;top:1104px;font:600 54px/1 nserif;letter-spacing:.32em;color:var(--ink)">まなざし展</div>
+  <div style="left:563px;top:1180px;font:500 17px/1 nserif;letter-spacing:.36em;color:var(--ink);opacity:.7">EXHIBITION OF GAZES</div>
+  <div class="rule" style="left:60px;right:60px;top:1236px;color:var(--ink)"></div>
+  <div class="info ink" style="left:60px;top:1258px;font-size:22px">一月十日（土）― 二十五日（日）　ギャラリー灯台守　入場無料</div>
+</section>
+
+<!-- C SNS：推理小説読書会 -->
+<section class="bd" data-b="C" data-w="1080" data-h="1080" data-name="sns_mystery" style="background:var(--ink)">
+  <div style="left:-20px;top:236px;width:1120px;height:576px;background:var(--paper);transform:rotate(-1.2deg)"></div>
+  <img style="left:0;top:244px;width:1080px;height:560px;transform:rotate(-1.2deg)" src="g/c_face.png">
+  <div class="ttl" style="left:48px;top:58px"><span data-fit="560">Who?</span></div>
+  <div style="right:60px;top:92px;font:500 24px/1 nserif;letter-spacing:.5em;color:var(--paper)">第七回</div>
+  <div style="right:60px;top:132px;font:500 13px/1 nserif;letter-spacing:.42em;color:var(--paper);opacity:.6">BOOK CLUB No.07</div>
+  <div class="vt" style="right:64px;top:300px;font-size:48px">犯人は、この中にいる。</div>
+  <div style="left:0;right:0;top:868px;text-align:center;font:500 56px/1 nserif;letter-spacing:.5em;color:var(--paper);padding-left:.5em">推理小説読書会</div>
+  <div class="info" style="left:0;right:0;top:966px;text-align:center;font-size:23px">二月七日（土）十八時　喫茶ふくろう二階　定員八名</div>
+</section>
+
+<!-- D ストーリー：市民陸上記録会 -->
+<section class="bd" data-b="D" data-w="1080" data-h="1920" data-name="story_sprint" style="background:var(--paper)">
+  <div class="panel" style="left:40px;top:44px;width:1000px;height:520px;transform:rotate(-1.4deg)"><img src="g/d_eyes.png"></div>
+  <div class="panel" style="left:40px;top:604px;width:1000px;height:1040px;transform:rotate(.9deg);overflow:hidden;background:var(--paper)">
+    <canvas id="speed" width="1000" height="1040" style="position:absolute;left:0;top:0"></canvas>
+    <img src="g/d_run.png" style="position:absolute;left:0;top:0">
+  </div>
+  <div class="vt ink" style="right:66px;top:70px;font-size:40px;background:var(--paper);border:3px solid var(--ink);padding:16px 10px;text-shadow:none;transform:rotate(-1.4deg)">もう、迷わない。</div>
+  <div class="vt ink" style="right:92px;top:880px;font-size:52px">息を止めて、前だけ。</div>
+  <div class="ttl ink" style="left:44px;top:1400px;-webkit-text-stroke:12px var(--paper);text-shadow:8px 8px 0 rgba(18,15,14,.15)"><span data-fit="900">Sprint</span></div>
+  <div style="left:0;right:0;top:1772px;text-align:center;font:600 52px/1 nserif;letter-spacing:.4em;color:var(--ink);padding-left:.4em">市民陸上記録会</div>
+  <div class="info ink" style="left:0;right:0;top:1852px;text-align:center;font-size:22px">四月二十九日（水・祝）　あおぞら運動公園　参加受付中</div>
+</section>
+
+<!-- F ポスター：図書室の蔵書放出会 -->
+<section class="bd" data-b="F" data-w="1080" data-h="1350" data-name="poster_library" style="background:var(--ink)">
+  <img class="full" src="g/f_lib.png">
+  <div class="full" style="background:linear-gradient(to bottom,rgba(18,15,14,.92) 0,rgba(18,15,14,.55) 230px,transparent 380px)"></div>
+  <div class="full" style="background:linear-gradient(to left,rgba(18,15,14,.9) 0,rgba(18,15,14,.7) 200px,transparent 380px)"></div>
+  <div class="ttl" style="left:52px;top:46px"><span data-fit="720">Silence</span></div>
+  <div class="vt" style="right:60px;top:300px;font-size:50px">借りられなかった本から、一冊。</div>
+  <div class="vt" style="right:138px;top:540px;font-size:28px">持ち帰りは、自由です。</div>
+  <div style="left:0;right:0;bottom:0;height:186px;background:var(--ink)"></div>
+  <div style="left:0;right:0;bottom:92px;text-align:center;font:500 50px/1 nserif;letter-spacing:.42em;color:var(--paper);padding-left:.42em">図書室の蔵書放出会</div>
+  <div class="info" style="left:0;right:0;bottom:34px;text-align:center;font-size:22px">三月二十一日（土）十時 ― 十五時　西館三階　どなたでも</div>
+</section>
+
+
+
+<script>
+// 走者のコマの集中線（右の奥から左へ流れる線）。墨の細い楔を放射状に描く
+window.after = async () => {
+  const cv = document.getElementById('speed'); if (!cv) return;
+  const g = cv.getContext('2d'), W = cv.width, H = cv.height, cx = 1150, cy = 430;
+  let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  g.fillStyle = '#120F0E';
+  for (let i = 0; i < 260; i++) {
+    const a = Math.PI * (.62 + r() * .76), w = .002 + r() * .006, r0 = 520 + r() * 420, r1 = 1900;
+    g.beginPath();
+    g.moveTo(cx + Math.cos(a) * r0, cy + Math.sin(a) * r0);
+    g.lineTo(cx + Math.cos(a - w) * r1, cy + Math.sin(a - w) * r1);
+    g.lineTo(cx + Math.cos(a + w) * r1, cy + Math.sin(a + w) * r1);
+    g.closePath(); g.fill();
+  }
+};
+</script>
+<script src="../tools/base.js"></script>

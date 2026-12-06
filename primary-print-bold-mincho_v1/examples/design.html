@@ -1,0 +1,159 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>原色版画と太明朝（見本）</title>
+<link rel="stylesheet" href="../tools/base.css">
+<style>
+/* ds-0033 墨の線画と一色刷りの紙面：色は一場面一組。漆黒の回は紙色の線画と読み仮名付きの縦書き明朝、
+   版画の回は同じ幅の縦長三枚と丸札、夕景は水彩、紅の回は時刻の数字を主役に */
+.mn{font-family:nserif;white-space:nowrap}
+rt{font-size:.3em;letter-spacing:.1em;font-weight:500}
+canvas{position:absolute;left:0;top:0}
+.paper{color:#F2DEE6}
+.tag{display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;border:4px solid #0B070A;border-radius:40px;font:800 30px/1 nserif;letter-spacing:.08em;color:#0B070A;padding:16px 6px;box-shadow:4px 4px 0 #0B070A}
+.pn{border:8px solid #0B070A;overflow:hidden;box-shadow:6px 6px 0 #0B070A}
+.pn>*{position:absolute}
+</style>
+
+<!-- B ポスター：若手の寄席　漆黒の地に紙色の線画と読み仮名付き縦書き -->
+<section class="bd" data-b="B" data-w="1080" data-h="1350" data-name="poster_rakugo" style="background:#0B070A">
+  <canvas id="B0" width="1080" height="1350"></canvas>
+  <img src="g/b_paper.png" style="left:20px;top:380px;height:970px">
+  <div class="mn v paper" style="left:888px;top:70px;font-size:112px;font-weight:700;line-height:1.3"><ruby>噺<rt>はなし</rt></ruby>ひとつで</div>
+  <div class="mn v paper" style="left:770px;top:140px;font-size:66px;font-weight:600;line-height:1.3"><ruby>夜<rt>よる</rt></ruby>が<ruby>転<rt>ころ</rt></ruby>がる</div>
+  <div class="mn v paper" style="left:70px;top:70px;font-size:88px;font-weight:700;line-height:1.3"><ruby>若手<rt>わかて</rt></ruby>の<ruby>寄席<rt>よせ</rt></ruby></div>
+  <div style="left:56px;top:640px;width:1.5px;height:300px;background:rgba(242,222,230,.4)"></div>
+  <div style="left:1030px;top:70px;width:1.5px;height:560px;background:rgba(242,222,230,.4)"></div>
+  <div style="left:0;top:1120px;width:1080px;height:230px;background:linear-gradient(rgba(11,7,10,0),#0B070A 52%)"></div>
+  <div class="mn paper" style="left:0;width:100%;text-align:center;top:1196px;font-size:38px;font-weight:700;letter-spacing:.1em">三月九日　十九時開演　町の寄席</div>
+  <div class="mn" style="left:0;width:100%;text-align:center;top:1264px;font-size:20px;font-weight:500;letter-spacing:.3em;color:#A9939D">木戸銭　千円　四人が高座に上がります</div>
+</section>
+
+<!-- C SNS：ふしぎ生物標本展　緑地と黄の版画、同じ幅の縦長三枚と丸札 -->
+<section class="bd" data-b="C" data-w="1080" data-h="1080" data-name="sns_specimen" style="background:#2FB352">
+  <canvas id="C0" width="1080" height="1080"></canvas>
+  <div class="mn" style="left:0;width:100%;text-align:center;top:40px;font-size:96px;font-weight:900;letter-spacing:.02em;color:#F6E84A;-webkit-text-stroke:5px #0B070A;paint-order:stroke fill;text-shadow:6px 6px 0 #0B070A">ふしぎ生物標本展</div>
+  <div class="pn" style="left:52px;top:200px;width:308px;height:720px;background:#0E3B1E"><canvas id="C1" width="292" height="704"></canvas><img src="g/c_rex.png" style="left:-150px;top:150px;height:620px"></div>
+  <div class="pn" style="left:386px;top:200px;width:308px;height:720px;background:#3A1A0C"><canvas id="C2" width="292" height="704"></canvas><img src="g/c_jelly.png" style="left:-50px;top:66px;height:620px"></div>
+  <div class="pn" style="left:720px;top:200px;width:308px;height:720px;background:#0D3A3A"><canvas id="C3" width="292" height="704"></canvas><img src="g/c_angler.png" style="left:-30px;top:120px;height:520px"></div>
+  <div class="tag" style="left:262px;top:170px;background:#F6923A">太古の顎</div>
+  <div class="tag" style="left:604px;top:170px;background:#2EE0D0">漂う傘</div>
+  <div class="tag" style="left:930px;top:170px;background:#61EF98">深海の灯</div>
+  <div class="mn" style="left:0;width:100%;text-align:center;top:964px;font-size:38px;font-weight:800;letter-spacing:.14em;color:#0B070A">市立科学館　七月十二日から九月一日まで</div>
+</section>
+
+<!-- D ストーリー：夏の終わりの写真展　桃赤の水彩の夕景、全身を中央、字は右上の縦書き -->
+<section class="bd" data-b="D" data-w="1080" data-h="1920" data-name="story_photo_exhibit" style="background:#D66080">
+  <img src="g/d_sky.jpg" style="left:0;top:0;width:1080px">
+  <canvas id="D0" width="1080" height="1920"></canvas>
+  <img src="g/d_girl.png" style="left:200px;top:470px;height:1180px;filter:drop-shadow(0 0 2px rgba(255,230,220,.6))">
+  <canvas id="D1" width="1080" height="1920"></canvas>
+  <div style="left:0;top:1500px;width:1080px;height:420px;background:linear-gradient(rgba(51,40,80,0),rgba(40,22,60,.92) 50%)"></div>
+  <div class="mn v" style="left:944px;top:80px;font-size:86px;font-weight:800;color:#FFF3EE;text-shadow:5px 5px 0 #5C126E">夏の終わりの</div>
+  <div class="mn v" style="left:820px;top:200px;font-size:116px;font-weight:900;color:#FFF3EE;text-shadow:6px 6px 0 #5C126E">写真展</div>
+  <div class="mn" style="left:0;width:100%;text-align:center;top:1724px;font-size:44px;font-weight:800;letter-spacing:.16em;color:#FFF3EE">海辺の小さな画廊</div>
+  <div class="mn" style="left:0;width:100%;text-align:center;top:1806px;font-size:24px;font-weight:600;letter-spacing:.3em;color:#F2C4D2">八月二十四日から三十一日　入場無料</div>
+</section>
+
+<!-- E 横長（絵無し）：年越しの秒読み会　紅の水彩の地と時計盤、時刻の数字 -->
+<section class="bd" data-b="E" data-w="1920" data-h="1080" data-name="banner_countdown_graphic" style="background:#910C1F">
+  <img src="g/e_red.jpg" style="left:0;top:0;width:1920px">
+  <canvas id="E0" width="1920" height="1080"></canvas>
+  <div class="mn" style="left:960px;top:426px;transform:translateX(-50%);font-size:172px;font-weight:900;letter-spacing:-.01em;color:#910C1F;line-height:1;text-shadow:5px 5px 0 rgba(11,7,10,.85)">23:59:50</div>
+  <div class="mn v" style="left:1560px;top:120px;font-size:112px;font-weight:900;color:#F2DEE6;text-shadow:6px 6px 0 #0B070A">年を越す十秒</div>
+  <div class="mn v" style="left:200px;top:180px;font-size:66px;font-weight:700;color:#F2DEE6;text-shadow:4px 4px 0 #0B070A">みんなで数える夜</div>
+  <div class="mn" style="left:960px;transform:translateX(-50%);top:970px;font-size:36px;font-weight:800;letter-spacing:.14em;color:#F2DEE6;background:#0B070A;padding:12px 34px">十二月三十一日　二十三時開場　港の広場</div>
+</section>
+
+<!-- G ポスター：海月の朗読会　漆黒の地に紙色のクラゲ、読み仮名付き縦書き -->
+<section class="bd" data-b="G" data-w="1080" data-h="1350" data-name="poster_jellyreading" style="background:#0B070A">
+  <canvas id="G0" width="1080" height="1350"></canvas>
+  <img src="g/g_jelly.png" style="left:290px;top:360px;height:800px">
+  <div class="mn v paper" style="left:888px;top:70px;font-size:108px;font-weight:700;line-height:1.3"><ruby>水底<rt>みなそこ</rt></ruby>で<ruby>聴<rt>き</rt></ruby>く</div>
+  <div class="mn v paper" style="left:772px;top:110px;font-size:60px;font-weight:600;line-height:1.3"><ruby>声<rt>こえ</rt></ruby>のない<ruby>夜<rt>よる</rt></ruby></div>
+  <div class="mn v paper" style="left:70px;top:70px;font-size:84px;font-weight:700;line-height:1.3"><ruby>海月<rt>くらげ</rt></ruby>の<ruby>朗読会<rt>ろうどくかい</rt></ruby></div>
+  <div style="left:56px;top:830px;width:1.5px;height:240px;background:rgba(242,222,230,.4)"></div>
+  <div style="left:1030px;top:70px;width:1.5px;height:560px;background:rgba(242,222,230,.4)"></div>
+  <div class="mn paper" style="left:0;width:100%;text-align:center;top:1196px;font-size:38px;font-weight:700;letter-spacing:.1em">七月五日　十九時開演　水族館の地階</div>
+  <div class="mn" style="left:0;width:100%;text-align:center;top:1264px;font-size:20px;font-weight:500;letter-spacing:.3em;color:#A9939D">入場料　八百円　席は三十まで</div>
+</section>
+
+
+
+<script>
+function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function glow(ctx, x, y, r, col, a) {
+  const g = ctx.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, `rgba(${col},${a})`); g.addColorStop(1, `rgba(${col},0)`);
+  ctx.fillStyle = g; ctx.fillRect(x - r, y - r, r * 2, r * 2);
+}
+function dust(ctx, R, n, w, h, col, rmax = 1.6) { for (let i = 0; i < n; i++) { ctx.fillStyle = `rgba(${col},${.15 + R() * .5})`; ctx.beginPath(); ctx.arc(R() * w, R() * h, .4 + R() * rmax, 0, 7); ctx.fill(); } }
+// 飛沫：中心の滴と、まわりに散る小さな滴
+function splat(ctx, R, x, y, r, col) {
+  ctx.fillStyle = col; ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill();
+  for (let i = 0; i < 14; i++) { const a = R() * 6.28, d = r * (1.1 + R() * 2.6), rr = r * (.08 + R() * .3); ctx.beginPath(); ctx.arc(x + Math.cos(a) * d, y + Math.sin(a) * d, rr, 0, 7); ctx.fill(); }
+}
+function halftone(ctx, w, h, step, col, f) {
+  ctx.fillStyle = col;
+  for (let y = 0; y < h + step; y += step) for (let x = (y / step % 2) * step / 2; x < w + step; x += step) { const r = f(x, y) * step * .5; if (r > .3) { ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); } }
+}
+
+window.after = async () => {
+  /* B・G：漆黒の地のかすかな光と塵 */
+  for (const [id, x, y, col, seed] of [['B0', 560, 560, '242,222,230', 4], ['G0', 540, 640, '160,120,200', 6]]) {
+    const c = document.getElementById(id).getContext('2d'), R = rng(seed);
+    glow(c, x, y, 520, col, .1); glow(c, x, y - 40, 240, col, .08);
+    dust(c, R, 160, 1080, 1350, '242,222,230', 1.4);
+  }
+  { // G：水中の泡
+    const c = G0.getContext('2d'), R = rng(12); c.strokeStyle = 'rgba(242,222,230,.35)'; c.lineWidth = 1.4;
+    for (let i = 0; i < 26; i++) { const x = 260 + R() * 560, y = 260 + R() * 860, r = 2 + R() * 7; c.beginPath(); c.arc(x, y, r, 0, 7); c.stroke(); }
+  }
+
+  /* C：緑地の網点と、三枚の版の地 */
+  {
+    const c = C0.getContext('2d');
+    halftone(c, 1080, 1080, 18, 'rgba(14,90,40,.35)', (x, y) => .25 + .6 * (y / 1080));
+    const p1 = C1.getContext('2d'), R = rng(2);
+    p1.strokeStyle = 'rgba(97,239,152,.32)'; p1.lineWidth = 2;
+    for (let i = 0; i < 90; i++) { const x = R() * 360, y = R() * 760, l = 40 + R() * 120; p1.beginPath(); p1.moveTo(x, y); p1.lineTo(x - l * .5, y + l); p1.stroke(); }
+    const p2 = C2.getContext('2d'); halftone(p2, 292, 704, 16, 'rgba(212,178,28,.42)', (x, y) => .2 + .7 * (1 - y / 704));
+    const p3 = C3.getContext('2d'); halftone(p3, 292, 704, 12, 'rgba(46,224,208,.3)', (x, y) => .25 + .55 * (y / 704));
+    glow(p3, 230, 70, 120, '250,238,114', .35);
+  }
+
+  /* D：夕景の光の粒と飛沫 */
+  {
+    const c = D0.getContext('2d'), R = rng(9);
+    glow(c, 560, 930, 380, '255,240,220', .45);
+    const t = D1.getContext('2d');
+    for (let i = 0; i < 60; i++) { const x = R() * 1080, y = 120 + R() * 1400, r = 1 + R() * 3; t.save(); t.shadowColor = '#fff'; t.shadowBlur = r * 4; t.fillStyle = 'rgba(255,246,240,.85)'; t.beginPath(); t.arc(x, y, r, 0, 7); t.fill(); t.restore(); }
+    splat(t, R, 96, 320, 10, 'rgba(92,18,110,.55)'); splat(t, R, 160, 1380, 8, 'rgba(255,210,194,.6)'); splat(t, R, 760, 1460, 12, 'rgba(92,18,110,.45)');
+  }
+
+  /* E：時計盤（紙色の面、内側の集中線、目盛と針）と、白い速度の線、墨の飛沫 */
+  {
+    const c = E0.getContext('2d'), R = rng(23), cx = 960, cy = 512, r = 420;
+    c.save(); c.shadowColor = 'rgba(11,7,10,.6)'; c.shadowBlur = 30; c.shadowOffsetY = 10;
+    c.fillStyle = '#F2DEE6'; c.beginPath(); c.arc(cx, cy, r, 0, 7); c.fill(); c.restore();
+    // 紙の面の網点（外へ行くほど濃い）
+    c.save(); c.beginPath(); c.arc(cx, cy, r, 0, 7); c.clip();
+    halftone(c, 1920, 1080, 11, 'rgba(164,56,107,.28)', (x, y) => Math.max(0, (Math.hypot(x - cx, y - cy) / r - .55) * 1.6));
+    c.strokeStyle = 'rgba(11,7,10,.55)';
+    for (let i = 0; i < 260; i++) { const a = R() * 6.283, r0 = r * (.62 + R() * .25); c.lineWidth = .6 + R() * 2.4; c.beginPath(); c.moveTo(cx + Math.cos(a) * r0, cy + Math.sin(a) * r0); c.lineTo(cx + Math.cos(a) * r, cy + Math.sin(a) * r); c.stroke(); }
+    c.restore();
+    c.lineWidth = 16; c.strokeStyle = '#0B070A'; c.beginPath(); c.arc(cx, cy, r, 0, 7); c.stroke();
+    c.lineWidth = 3; c.beginPath(); c.arc(cx, cy, r - 22, 0, 7); c.stroke();
+    for (let i = 0; i < 60; i++) { const a = i / 60 * 6.283 - 1.5708, big = i % 5 === 0, r1 = r - 30, r0 = r1 - (big ? 44 : 18); c.lineWidth = big ? 10 : 3; c.beginPath(); c.moveTo(cx + Math.cos(a) * r0, cy + Math.sin(a) * r0); c.lineTo(cx + Math.cos(a) * r1, cy + Math.sin(a) * r1); c.stroke(); }
+    const hand = (frac, len, w, col) => { const a = frac * 6.283 - 1.5708; c.strokeStyle = col; c.lineWidth = w; c.lineCap = 'round'; c.beginPath(); c.moveTo(cx - Math.cos(a) * 40, cy - Math.sin(a) * 40); c.lineTo(cx + Math.cos(a) * len, cy + Math.sin(a) * len); c.stroke(); };
+    hand((11 + 59.8 / 60) / 12, r * .5, 18, '#0B070A'); hand(59.83 / 60, r * .78, 11, '#0B070A'); hand(50 / 60, r * .86, 4, '#910C1F');
+    c.fillStyle = '#0B070A'; c.beginPath(); c.arc(cx, cy, 18, 0, 7); c.fill();
+    // 下から走る白い線
+    c.strokeStyle = 'rgba(255,240,244,.75)';
+    for (let i = 0; i < 40; i++) { const x = cx + (R() - .5) * 900, y0 = 1080, y1 = 860 - R() * 200; c.lineWidth = 1 + R() * 3; c.beginPath(); c.moveTo(x, y0); c.lineTo(x + (x - cx) * .18, y1); c.stroke(); }
+    c.strokeStyle = 'rgba(255,230,236,.22)'; c.lineWidth = 2;
+    for (let i = 0; i < 50; i++) { const x = R() * 1920, y = R() * 1080, l = 60 + R() * 140; c.beginPath(); c.moveTo(x, y); c.lineTo(x + l, y + l * .42); c.stroke(); }
+    splat(c, R, 1440, 840, 28, '#0B070A'); splat(c, R, 1520, 760, 14, '#0B070A'); splat(c, R, 380, 860, 12, '#0B070A');
+    for (let i = 0; i < 40; i++) { c.fillStyle = `rgba(242,222,230,${.3 + R() * .5})`; c.beginPath(); c.arc(140 + R() * 300, 60 + R() * 260, 2 + R() * 16, 0, 7); c.fill(); }
+  }
+};
+</script>
+<script src="../tools/base.js"></script>

@@ -1,0 +1,11 @@
+/* 書体：同梱のものは fonts/、同梱していないものは fonts/ に置くか OS の標準の場所から読む（fonts/README.md） */
+@font-face{font-family:"Anton";src:url("../fonts/Anton-Regular.ttf")}
+@font-face{font-family:"Dela Gothic One";src:url("../fonts/DelaGothicOne-Regular.ttf")}
+@font-face{font-family:"Otomanopee One";src:url("../fonts/OtomanopeeOne-Regular.ttf")}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#222}
+.bd{position:relative;overflow:hidden;display:none}
+.bd.on{display:block}
+.bd>*{position:absolute}
+.full{left:0;top:0;width:100%;height:100%}
+.v{writing-mode:vertical-rl;text-orientation:mixed;white-space:nowrap}

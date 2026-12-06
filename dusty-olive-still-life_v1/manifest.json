@@ -1,0 +1,219 @@
+{
+ "format": "mystyle-dist/1",
+ "kind": "MyDesignStyle",
+ "style_id": "ds-0034",
+ "name": "くすみオリーブの静物明朝",
+ "name_en": "Dusty Olive Still Life",
+ "version": "1.0.0",
+ "created": "2026-12-06",
+ "status": "tested",
+ "entry": "README.md",
+ "spec": "STYLE.md",
+ "prompts": "PROMPTS.md",
+ "license": "CC-BY-4.0 (fonts excluded)",
+ "examples": [
+  "examples/A_thumb_windowdesk_reference.png",
+  "examples/B_poster_smallscreening_reference.png",
+  "examples/C_sns_choirroom_reference.png",
+  "examples/D_story_furniture_reference.png",
+  "examples/E_banner_nightlibrary_graphic_reference.png"
+ ],
+ "design": [
+  "examples/design.html"
+ ],
+ "tools": {
+  "prep": "tools/prep.py",
+  "render": "tools/render.py",
+  "check": "tools/check.py"
+ },
+ "requires": [
+  "python>=3.9",
+  "pillow",
+  "numpy",
+  "scipy",
+  "Chrome / Edge / Chromium（書き出し）"
+ ],
+ "summary": "くすんだオリーブ灰にそろえた静かな部屋と物の絵に、斜めの手描き線と紙の目を足し、細い白の二重枠と白い明朝だけを置く。",
+ "files": [
+  {
+   "path": "examples/A_thumb_windowdesk_reference.png",
+   "bytes": 2782071,
+   "sha256": "a32ab1b29f5e6311dc041ac40597bd7d274c7c6c70446417695424c506b533ba"
+  },
+  {
+   "path": "examples/art/r1.png",
+   "bytes": 1630148,
+   "sha256": "0c854b73a31ec03fa373e11fb7d36af9166da2d5255856c90528413d4d1327e1"
+  },
+  {
+   "path": "examples/art/r2.png",
+   "bytes": 1198686,
+   "sha256": "4f3d96002f3f2ab3b041f8be4267dcb930a762b42575d041f73e999a856bb303"
+  },
+  {
+   "path": "examples/art/r3.png",
+   "bytes": 1549891,
+   "sha256": "e94c04969b08d919f6343b62f93dfcf5bf37207dbd989301ab9ce3a5c769e328"
+  },
+  {
+   "path": "examples/art/r4.png",
+   "bytes": 1409060,
+   "sha256": "9e036b3bdbf4af46041565a6b39961dd2f8ac782df2d77c99b32a36f34138412"
+  },
+  {
+   "path": "examples/B_poster_smallscreening_reference.png",
+   "bytes": 2053593,
+   "sha256": "a089020cd801ee3ec4b1d6d9d9e00d47133db96b8c6ed66ade6af59e343e60ae"
+  },
+  {
+   "path": "examples/C_sns_choirroom_reference.png",
+   "bytes": 1771158,
+   "sha256": "e76269faa5c11d686814ca647de134b64b0fa89592f5a689adf0768126faa22d"
+  },
+  {
+   "path": "examples/D_story_furniture_reference.png",
+   "bytes": 3006113,
+   "sha256": "2cd581afedd05a8198511a5c337b55e05c12e73a4a12310bc9c86fbe612d4816"
+  },
+  {
+   "path": "examples/design.html",
+   "bytes": 13045,
+   "sha256": "f4835e33cffb679077ad160523b4800fec24405cd6988b8d09357945747f3b68"
+  },
+  {
+   "path": "examples/E_banner_nightlibrary_graphic_reference.png",
+   "bytes": 2510128,
+   "sha256": "05c4f2bef99558740d8fcf4206f36508c3da6213ae915e3074358b3143372a87"
+  },
+  {
+   "path": "examples/g/a_desk.jpg",
+   "bytes": 522539,
+   "sha256": "cb1cfe54408694a987bb5c1754b245a4063430105f4589f63e605fa6ba94c3c7"
+  },
+  {
+   "path": "examples/g/b_proj.jpg",
+   "bytes": 422519,
+   "sha256": "d6452f61faf17a50cdc27009b41bd1e115bb7894c33d00ed311ee2d72a72636a"
+  },
+  {
+   "path": "examples/g/c_room.jpg",
+   "bytes": 370347,
+   "sha256": "02218be8f8529bf929ef73b72e959cd7e58fd85c8156ec9d1729b27aafe2949c"
+  },
+  {
+   "path": "examples/g/d_chair.jpg",
+   "bytes": 658259,
+   "sha256": "b9c7df42bb077d1df7a614e0d4c63d8464c8073e6692f5cb6bdedb8430f9e245"
+  },
+  {
+   "path": "examples/g/paper.png",
+   "bytes": 2706366,
+   "sha256": "41c84f9ce677b8b2a7422af11c9e63f2169ae0007c7d3a30fbb70e26a5fcea52"
+  },
+  {
+   "path": "fonts/montserrat-300.ttf",
+   "bytes": 242068,
+   "sha256": "e0feb97ab7fdca79ccdfcc7df7b629f86705e33b7687b7463b388b003ffef865"
+  },
+  {
+   "path": "fonts/montserrat-500.ttf",
+   "bytes": 243180,
+   "sha256": "421f26b23e2be6b98373d32acd3cb2897b154d4bf0a77d26534ce476e4cbed53"
+  },
+  {
+   "path": "fonts/montserrat-600.ttf",
+   "bytes": 243816,
+   "sha256": "f227901ef48ac4d1fe4cc6ed0dbce99e6b38969babe5e05da2dfb33521b02944"
+  },
+  {
+   "path": "fonts/montserrat-700.ttf",
+   "bytes": 244468,
+   "sha256": "c8289a870d238aa042bdfd09364fe6dea524bcd1ea485341878d8c75a32ab444"
+  },
+  {
+   "path": "fonts/montserrat-800.ttf",
+   "bytes": 244868,
+   "sha256": "6e41d252cfde874e1c4680fa68d35b66c44881b15d0b3fe31775e9e3646f1837"
+  },
+  {
+   "path": "fonts/montserrat-900.ttf",
+   "bytes": 257552,
+   "sha256": "79468c1163c13d089fa7649c9035be262dce2572625b20b77bd6c6e20dc914b6"
+  },
+  {
+   "path": "fonts/NotoSerifJP-VF.ttf",
+   "bytes": 13577804,
+   "sha256": "b7e0d299a21bd2009eff27aca5e9508c75ab494de222f96bd0bbe355a8d8ced5"
+  },
+  {
+   "path": "fonts/OFL_Montserrat.txt",
+   "bytes": 4486,
+   "sha256": "f604d5488a39d67682b13323570d68adbaa72843f242699c2f5a776e2e035f5c"
+  },
+  {
+   "path": "fonts/OFL_NotoSerifJP.txt",
+   "bytes": 4441,
+   "sha256": "5521685780c67f7df2e0c7cfd425d9636ad9458efbb24acf6e2acf2a19a5e978"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 779,
+   "sha256": "d4a063d24d3daaa5af574117dd1657eada1254acc2f46bf834556ec449cd8fee"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1482,
+   "sha256": "1cf2efb4ea22925aef2b8a8b8eb1e3cc9aaf1e3178b312eaba5adfbc4a6a9d2e"
+  },
+  {
+   "path": "PROMPTS.md",
+   "bytes": 3488,
+   "sha256": "40d7503849088fde5ccb849084ac0fe9ee54409cd51ba2a12b54c284bd6d3c5a"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4836,
+   "sha256": "432313a113f171b8b13a4e83142b8dcc452de037faec583d888ef771e73d7c06"
+  },
+  {
+   "path": "STYLE.md",
+   "bytes": 5243,
+   "sha256": "db0c445c48d10ade9166b00fb246a055642c415c7ded344e38639ba8799d5b9c"
+  },
+  {
+   "path": "tools/base.css",
+   "bytes": 1051,
+   "sha256": "6328c5b02941e11851de09e20379cd5f2bfc2d117a77a448efd3f9c06c2db234"
+  },
+  {
+   "path": "tools/base.js",
+   "bytes": 941,
+   "sha256": "74f4e6b40866df031b8b0e7bb5c35938626cfd0cac6d5863e9952cd598b24c58"
+  },
+  {
+   "path": "tools/check.json",
+   "bytes": 456,
+   "sha256": "71160580fd22da0d44043b42bfa73f35f7d3c35c440110278bebc07924a59f93"
+  },
+  {
+   "path": "tools/check.py",
+   "bytes": 3107,
+   "sha256": "2149a8af64583382b98c2c748d3b76e798e841303495188f42d92484344dfaae"
+  },
+  {
+   "path": "tools/imgtools.py",
+   "bytes": 5257,
+   "sha256": "8d79f420ece444335d02876ffdff0c59548a4d710d99a8033c233f8c46e1ced0"
+  },
+  {
+   "path": "tools/prep.py",
+   "bytes": 3275,
+   "sha256": "660ec17d6cc0c52d456e0c3f565757500e1d955fc73bcc8582ff7220bcdacdd6"
+  },
+  {
+   "path": "tools/render.py",
+   "bytes": 4941,
+   "sha256": "22c7f1a2f0a9bc689dc0a543732b803d4176758c37c1ee8ad755b167e99f0ce0"
+  }
+ ]
+}

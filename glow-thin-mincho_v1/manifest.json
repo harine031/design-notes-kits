@@ -1,0 +1,199 @@
+{
+ "format": "mystyle-dist/1",
+ "kind": "MyDesignStyle",
+ "style_id": "ds-0027",
+ "name": "にじむ光と細明朝",
+ "name_en": "Glow Thin Mincho",
+ "version": "1.0.0",
+ "created": "2026-12-06",
+ "status": "tested",
+ "entry": "README.md",
+ "spec": "STYLE.md",
+ "prompts": "PROMPTS.md",
+ "license": "CC-BY-4.0 (fonts excluded)",
+ "examples": [
+  "examples/A_thumb_solotrip_reference.png",
+  "examples/C_sns_onephoto_reference.png",
+  "examples/D_story_lightup_reference.png",
+  "examples/E_banner_reunion_graphic_reference.png",
+  "examples/F_poster_eveningbench_reference.png"
+ ],
+ "design": [
+  "examples/design.html"
+ ],
+ "tools": {
+  "prep": "tools/prep.py",
+  "render": "tools/render.py",
+  "check": "tools/check.py"
+ },
+ "requires": [
+  "python>=3.9",
+  "pillow",
+  "numpy",
+  "scipy",
+  "Chrome / Edge / Chromium（書き出し）"
+ ],
+ "summary": "場面ごとに一色の光で画面を包み、細い明朝を金の小書き、縦長の題、升目の一字、散らした大字と組み替える。",
+ "files": [
+  {
+   "path": "examples/A_thumb_solotrip_reference.png",
+   "bytes": 1618329,
+   "sha256": "946f30a44684efc7788e9a081233537ed42913a1d905eb9a34b58d08244be57f"
+  },
+  {
+   "path": "examples/art/a6.png",
+   "bytes": 272051,
+   "sha256": "4717c3a7865f09cce19117dba34cefdeb4eafcf42eed3fbe41e19b17c8c906fc"
+  },
+  {
+   "path": "examples/art/c3.png",
+   "bytes": 918909,
+   "sha256": "f9d991800d43aa32789ab0e8578e16ce39b2f2628631cb0755a599a464f13ebd"
+  },
+  {
+   "path": "examples/art/d4.png",
+   "bytes": 564970,
+   "sha256": "3991d61e46ed666e569f1e384d204fa1094a7562bcfa967bca207d37e739a415"
+  },
+  {
+   "path": "examples/art/f3.png",
+   "bytes": 1144531,
+   "sha256": "6483a7e241b454b03cc49a69140f7b9e2a1453cccdb8b44e57b5a1f688e54003"
+  },
+  {
+   "path": "examples/art/s1.png",
+   "bytes": 1572357,
+   "sha256": "f1ae5584933858742de98264545549ec23ce414b5cb9b1142ed510eb33ede959"
+  },
+  {
+   "path": "examples/C_sns_onephoto_reference.png",
+   "bytes": 899245,
+   "sha256": "075c33a6a958bcc0c5bf36ff7a254509649cf8229742408ed46c1d3c8db9d29d"
+  },
+  {
+   "path": "examples/D_story_lightup_reference.png",
+   "bytes": 1360739,
+   "sha256": "257617916043a04f33fdda076c3b538051fd44eeb8fa03576486a95f5465a1d8"
+  },
+  {
+   "path": "examples/design.html",
+   "bytes": 17670,
+   "sha256": "92500fa002b4826e6b89986e73ed4565bdfd54d75b0d6d856d9a19ae5d6bcc9a"
+  },
+  {
+   "path": "examples/E_banner_reunion_graphic_reference.png",
+   "bytes": 477806,
+   "sha256": "f2fc70d99cdbd94341c2e71cd5f596d76394cce71eee5867094e2ab70ce376a1"
+  },
+  {
+   "path": "examples/F_poster_eveningbench_reference.png",
+   "bytes": 1660643,
+   "sha256": "27042b024206ea80d0fb3df72e077cbc407f0c96f419dea1e3c24225ce62ac2e"
+  },
+  {
+   "path": "examples/g/a_back.png",
+   "bytes": 336717,
+   "sha256": "2fa1714db440283e83760a2f074ef2be777aa77418bc43c1db41d583b670d2ec"
+  },
+  {
+   "path": "examples/g/a_rim.png",
+   "bytes": 34521,
+   "sha256": "e282fd963f09683c0bbfc3e224e5c0a862e08d587f21a6ecd9dfc5ea79121476"
+  },
+  {
+   "path": "examples/g/c_girl.png",
+   "bytes": 872985,
+   "sha256": "dfefb92eb1528673298d5c3441ef0989e3abe1f8ae796b6f63c4976280a9465c"
+  },
+  {
+   "path": "examples/g/c_town.jpg",
+   "bytes": 49062,
+   "sha256": "016ee7585bfa55e7a02a0d3f25fd6f2344c969cb02cd84f1b02e8ca61af8526d"
+  },
+  {
+   "path": "examples/g/d_girl.png",
+   "bytes": 616047,
+   "sha256": "0caa16ac3becdc5eff77b95a5ba418c0ce618c3bd2fe7716e7697739023ac025"
+  },
+  {
+   "path": "examples/g/d_rim.png",
+   "bytes": 30825,
+   "sha256": "78c32299640e7ac51b7ce258f06e521438d9e2bcfafc730e401ac49d11125c77"
+  },
+  {
+   "path": "examples/g/f_beach.jpg",
+   "bytes": 235908,
+   "sha256": "17623e3151ed0c717f7584fac900f059bd3cd4ee6d474e6fee809dac5c31925e"
+  },
+  {
+   "path": "fonts/NotoSerifJP-VF.ttf",
+   "bytes": 13577804,
+   "sha256": "b7e0d299a21bd2009eff27aca5e9508c75ab494de222f96bd0bbe355a8d8ced5"
+  },
+  {
+   "path": "fonts/OFL_NotoSerifJP.txt",
+   "bytes": 4441,
+   "sha256": "5521685780c67f7df2e0c7cfd425d9636ad9458efbb24acf6e2acf2a19a5e978"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 506,
+   "sha256": "9136b5023c4ffd31c18e1e5cdd57882d5bcac41ac30d306b82c38669e86996b8"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1482,
+   "sha256": "1cf2efb4ea22925aef2b8a8b8eb1e3cc9aaf1e3178b312eaba5adfbc4a6a9d2e"
+  },
+  {
+   "path": "PROMPTS.md",
+   "bytes": 3832,
+   "sha256": "d945b339a60dbb09c62a68cf194b776df343d3690fe5d421473ca6ece82451f7"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4476,
+   "sha256": "6b373e8bfc95dcf009a3231cd59cfe11160be57bd3cbc86764b3646a2c5051fd"
+  },
+  {
+   "path": "STYLE.md",
+   "bytes": 6271,
+   "sha256": "0e9b6d341cf0c3a22e7bb14e312d6d9e015214b0b6557bbb2412502ca2a6258b"
+  },
+  {
+   "path": "tools/base.css",
+   "bytes": 529,
+   "sha256": "f4222b0db6cb0e3de736d89d4bf1732f128fe0e114bcf056755088275024d136"
+  },
+  {
+   "path": "tools/base.js",
+   "bytes": 941,
+   "sha256": "74f4e6b40866df031b8b0e7bb5c35938626cfd0cac6d5863e9952cd598b24c58"
+  },
+  {
+   "path": "tools/check.json",
+   "bytes": 499,
+   "sha256": "14747c6e336aa2cb7f35a7bda79186cfbdf25364b9ae0414b5148217f83c739c"
+  },
+  {
+   "path": "tools/check.py",
+   "bytes": 3107,
+   "sha256": "2149a8af64583382b98c2c748d3b76e798e841303495188f42d92484344dfaae"
+  },
+  {
+   "path": "tools/imgtools.py",
+   "bytes": 5257,
+   "sha256": "8d79f420ece444335d02876ffdff0c59548a4d710d99a8033c233f8c46e1ced0"
+  },
+  {
+   "path": "tools/prep.py",
+   "bytes": 4447,
+   "sha256": "62476d36ea407d50150ebbbdef10d91b3fd1af8e50538f23fb377e7c3a0e7c16"
+  },
+  {
+   "path": "tools/render.py",
+   "bytes": 4941,
+   "sha256": "22c7f1a2f0a9bc689dc0a543732b803d4176758c37c1ee8ad755b167e99f0ce0"
+  }
+ ]
+}

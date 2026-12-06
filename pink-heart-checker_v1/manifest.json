@@ -1,0 +1,219 @@
+{
+ "format": "mystyle-dist/1",
+ "kind": "MyDesignStyle",
+ "style_id": "ds-0014",
+ "name": "桃色ハートの市松",
+ "name_en": "Pink Heart Checker",
+ "version": "1.0.0",
+ "created": "2026-12-06",
+ "status": "tested",
+ "entry": "README.md",
+ "spec": "STYLE.md",
+ "prompts": "PROMPTS.md",
+ "license": "CC-BY-4.0 (fonts excluded)",
+ "examples": [
+  "examples/A_thumb_birthday_reference.png",
+  "examples/B_poster_strawberry_reference.png",
+  "examples/C_sns_ribbonshop_reference.png",
+  "examples/D_story_pajama_reference.png",
+  "examples/E_banner_chocolate_graphic_reference.png"
+ ],
+ "design": [
+  "examples/design.html"
+ ],
+ "tools": {
+  "prep": "tools/prep.py",
+  "render": "tools/render.py",
+  "check": "tools/check.py"
+ },
+ "requires": [
+  "python>=3.9",
+  "pillow",
+  "numpy",
+  "scipy",
+  "Chrome / Edge / Chromium（書き出し）"
+ ],
+ "summary": "白と桃の濃淡に、傾いた市松と三種類のハートを重ね、太い黒の一行と極小の英訳を添える。",
+ "files": [
+  {
+   "path": "examples/A_thumb_birthday_reference.png",
+   "bytes": 1443206,
+   "sha256": "26849428a219cb1e459b13b2c92afe5929506895e7faa59ce251fb5cbdebf20f"
+  },
+  {
+   "path": "examples/art/a4.png",
+   "bytes": 761942,
+   "sha256": "394c966d9e1c0f2e138e6dc2aa2bf2ea7824f565a48f4f45de11e78f6b3d51fe"
+  },
+  {
+   "path": "examples/art/b1.png",
+   "bytes": 1540592,
+   "sha256": "50b2cba0909f35c8599b9998ab5c5dbd9cf7347335de4663c9512016dfe89aa0"
+  },
+  {
+   "path": "examples/art/c1.png",
+   "bytes": 873951,
+   "sha256": "5bce2fd52c4f37a93556ce8db2f03b230d825581fd389c97f9e5c5f078311a8f"
+  },
+  {
+   "path": "examples/art/d1.png",
+   "bytes": 720101,
+   "sha256": "8be100a96efcfc4041e2121efe171d7a30f715fcf0cab0eadf5d23e6746462c8"
+  },
+  {
+   "path": "examples/B_poster_strawberry_reference.png",
+   "bytes": 1108937,
+   "sha256": "3d9921478866dec3833a51d49f10cf9424f793b64d27e033767ccdbff577699b"
+  },
+  {
+   "path": "examples/C_sns_ribbonshop_reference.png",
+   "bytes": 644397,
+   "sha256": "5b8a79f070cfb23c2308c2ce87ec1aa90dc5d4d229e7b4a2a3f9ae87e9d64159"
+  },
+  {
+   "path": "examples/D_story_pajama_reference.png",
+   "bytes": 507868,
+   "sha256": "2f2498b97e4c633a03113ce075be1052a75a228af20c2d9912a0a74c1d0b4bc1"
+  },
+  {
+   "path": "examples/design.html",
+   "bytes": 14092,
+   "sha256": "04f5c707579e77af4008502e0d3b8c3c874ad0c25bce844181f514d7c39d8825"
+  },
+  {
+   "path": "examples/E_banner_chocolate_graphic_reference.png",
+   "bytes": 258259,
+   "sha256": "672a17cf497eea364280c46e71d35e41e530fa5248c87928c1afb92f65affe6d"
+  },
+  {
+   "path": "examples/g/a_girl.png",
+   "bytes": 664946,
+   "sha256": "471ae37e3d51a46b7093ed0f6babd9e325d1719e7fdfe3cbd446a6d92217f17c"
+  },
+  {
+   "path": "examples/g/a_shadow.png",
+   "bytes": 14563,
+   "sha256": "c77c6030f13b11dfe0a580908cbe1df112abac2b3010e7f6ca4f504dcbc4d229"
+  },
+  {
+   "path": "examples/g/b_girl.png",
+   "bytes": 1656765,
+   "sha256": "1b70534f508936a5d9ca33644c9bf1be11f5e25975403bd55047bf1530ca726a"
+  },
+  {
+   "path": "examples/g/c_face.jpg",
+   "bytes": 183529,
+   "sha256": "6efcb2e1e3ee59a65ac94398d1ca548c16a75d0e8676d8d759fc6358c69da2b6"
+  },
+  {
+   "path": "examples/g/d_girl.png",
+   "bytes": 801232,
+   "sha256": "e2313047345cffc11c0f43457ebbe857b47bb90e68cae63065de842918ec5276"
+  },
+  {
+   "path": "fonts/DelaGothicOne-Regular.ttf",
+   "bytes": 2508848,
+   "sha256": "4ff87a0965f1b0505e5a2c58424bc6ad3cff27e56a82f21c2fc9d6b0e3857ee2"
+  },
+  {
+   "path": "fonts/montserrat-300.ttf",
+   "bytes": 242068,
+   "sha256": "e0feb97ab7fdca79ccdfcc7df7b629f86705e33b7687b7463b388b003ffef865"
+  },
+  {
+   "path": "fonts/montserrat-500.ttf",
+   "bytes": 243180,
+   "sha256": "421f26b23e2be6b98373d32acd3cb2897b154d4bf0a77d26534ce476e4cbed53"
+  },
+  {
+   "path": "fonts/montserrat-600.ttf",
+   "bytes": 243816,
+   "sha256": "f227901ef48ac4d1fe4cc6ed0dbce99e6b38969babe5e05da2dfb33521b02944"
+  },
+  {
+   "path": "fonts/montserrat-700.ttf",
+   "bytes": 244468,
+   "sha256": "c8289a870d238aa042bdfd09364fe6dea524bcd1ea485341878d8c75a32ab444"
+  },
+  {
+   "path": "fonts/montserrat-800.ttf",
+   "bytes": 244868,
+   "sha256": "6e41d252cfde874e1c4680fa68d35b66c44881b15d0b3fe31775e9e3646f1837"
+  },
+  {
+   "path": "fonts/montserrat-900.ttf",
+   "bytes": 257552,
+   "sha256": "79468c1163c13d089fa7649c9035be262dce2572625b20b77bd6c6e20dc914b6"
+  },
+  {
+   "path": "fonts/OFL_DelaGothicOne.txt",
+   "bytes": 4485,
+   "sha256": "fbf7c5cc8553d109ce170a443aecfb4250a1043cdc9781b3e086a92eaba548bf"
+  },
+  {
+   "path": "fonts/OFL_Montserrat.txt",
+   "bytes": 4486,
+   "sha256": "f604d5488a39d67682b13323570d68adbaa72843f242699c2f5a776e2e035f5c"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 1245,
+   "sha256": "3627bb71d62fb1f41d6b9a555c6dcf968a2e0a6b97224fbebd45c775d68d775f"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1482,
+   "sha256": "1cf2efb4ea22925aef2b8a8b8eb1e3cc9aaf1e3178b312eaba5adfbc4a6a9d2e"
+  },
+  {
+   "path": "PROMPTS.md",
+   "bytes": 3891,
+   "sha256": "d1b470f1712ba64a2ce8e20ac9b670f4bca8a0889390aff4c89fee3a63f502e1"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4608,
+   "sha256": "74615d630a7796371efa1a5ab99d086118d9ee9d4f581a62c1937cb16c617670"
+  },
+  {
+   "path": "STYLE.md",
+   "bytes": 5236,
+   "sha256": "0eff77396de9a74a9549dc3b3cd371b8d75b11bd895bafd6ccf8800560e92fb3"
+  },
+  {
+   "path": "tools/base.css",
+   "bytes": 1047,
+   "sha256": "337386ba0f94073909db6944468e92ee6cef29c4a3d03b3fb7dc69f8b1d408b6"
+  },
+  {
+   "path": "tools/base.js",
+   "bytes": 941,
+   "sha256": "74f4e6b40866df031b8b0e7bb5c35938626cfd0cac6d5863e9952cd598b24c58"
+  },
+  {
+   "path": "tools/check.json",
+   "bytes": 443,
+   "sha256": "f611d7fd1cbe7cc82c3dabfc7d77e0fa25958c0541af187173f03cfc1ee3ebec"
+  },
+  {
+   "path": "tools/check.py",
+   "bytes": 3107,
+   "sha256": "2149a8af64583382b98c2c748d3b76e798e841303495188f42d92484344dfaae"
+  },
+  {
+   "path": "tools/imgtools.py",
+   "bytes": 5257,
+   "sha256": "8d79f420ece444335d02876ffdff0c59548a4d710d99a8033c233f8c46e1ced0"
+  },
+  {
+   "path": "tools/prep.py",
+   "bytes": 3575,
+   "sha256": "5593e04add2e3447fe583367d31976a56a9b5be2044d1cf6b1c72d9fecb5752f"
+  },
+  {
+   "path": "tools/render.py",
+   "bytes": 4941,
+   "sha256": "22c7f1a2f0a9bc689dc0a543732b803d4176758c37c1ee8ad755b167e99f0ce0"
+  }
+ ]
+}

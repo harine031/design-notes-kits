@@ -1,0 +1,194 @@
+{
+ "format": "mystyle-dist/1",
+ "kind": "MyDesignStyle",
+ "style_id": "ds-0022",
+ "name": "赤と黒の夜更け線画",
+ "name_en": "Red & Black Night Lineart",
+ "version": "1.0.0",
+ "created": "2026-12-06",
+ "status": "tested",
+ "entry": "README.md",
+ "spec": "STYLE.md",
+ "prompts": "PROMPTS.md",
+ "license": "CC-BY-4.0 (fonts excluded)",
+ "examples": [
+  "examples/A_thumb_boardgame_reference.png",
+  "examples/B_poster_masquerade_reference.png",
+  "examples/D_story_ringing_reference.png",
+  "examples/E_banner_candlenight_graphic_reference.png",
+  "examples/F_poster_midnight_talk_reference.png"
+ ],
+ "design": [
+  "examples/design.html"
+ ],
+ "tools": {
+  "prep": "tools/prep.py",
+  "render": "tools/render.py",
+  "check": "tools/check.py"
+ },
+ "requires": [
+  "python>=3.9",
+  "pillow",
+  "numpy",
+  "scipy",
+  "Chrome / Edge / Chromium（書き出し）"
+ ],
+ "summary": "赤・黒・白に金茶を足し、傾いた市松の床と、影絵・線画の差し替え、静かな三つ並びを切り替える。",
+ "files": [
+  {
+   "path": "examples/A_thumb_boardgame_reference.png",
+   "bytes": 740095,
+   "sha256": "10a705f63c217edc977223857327f1d64b91827be86da9fb19d81bab6cf8a2cf"
+  },
+  {
+   "path": "examples/art/f2.png",
+   "bytes": 856575,
+   "sha256": "b64ef05d75c7af3d1616da6b296259fd8bfe5b3b0b042d663079f623aa5ab7f6"
+  },
+  {
+   "path": "examples/art/r1.png",
+   "bytes": 606930,
+   "sha256": "80df4506b4daab9ba924b1e3c5cc78b943a419118867f4855f66ca78ec18e9df"
+  },
+  {
+   "path": "examples/art/s2.png",
+   "bytes": 671386,
+   "sha256": "f01a457d724ee70e05ebf7fb2eb6aa3bb022eb089aca8f8754a3dc3f8f476d01"
+  },
+  {
+   "path": "examples/art/t3.png",
+   "bytes": 908465,
+   "sha256": "d82d1756d02684818370f710d326a7ca3cd4f2ac0f6a7faae3582150b1f516cd"
+  },
+  {
+   "path": "examples/B_poster_masquerade_reference.png",
+   "bytes": 731553,
+   "sha256": "2ba29198407cb6bbbbb55c3b20b49cabd51cddad0c43c14b86af308b5c55bb9a"
+  },
+  {
+   "path": "examples/D_story_ringing_reference.png",
+   "bytes": 705014,
+   "sha256": "4301b952351da6caab5d51281d43b4e0d35404139ddadd5927f92cd137a82cfb"
+  },
+  {
+   "path": "examples/design.html",
+   "bytes": 11794,
+   "sha256": "da9318eb405cadc1be197a9e030e811ab78863bbf8630ccdbef50f956d997b3e"
+  },
+  {
+   "path": "examples/E_banner_candlenight_graphic_reference.png",
+   "bytes": 60802,
+   "sha256": "28cbdeb3818e44884f2027927079e38d445652b7830b512fdda5274d67c60309"
+  },
+  {
+   "path": "examples/F_poster_midnight_talk_reference.png",
+   "bytes": 297811,
+   "sha256": "cde5a7db24e70379e06f70154f49c8af780beb3917645ac6f00f3f5eb8af04a8"
+  },
+  {
+   "path": "examples/g/a_girl.png",
+   "bytes": 643125,
+   "sha256": "3465838fa7aaa9d0247b3e4884401c28637dc35f0bbac38022c65c0a97c47cbf"
+  },
+  {
+   "path": "examples/g/b_girl.png",
+   "bytes": 703307,
+   "sha256": "42e4f8a20f6144147beb5f8a2113cef47466098faff11538f8dff73ef438913e"
+  },
+  {
+   "path": "examples/g/b_gold.png",
+   "bytes": 25150,
+   "sha256": "44aa3c9bd7476e76b90ca613d43c36712c4e998b06e17bf8ef2c57b96fd9f7b6"
+  },
+  {
+   "path": "examples/g/b_red.png",
+   "bytes": 137343,
+   "sha256": "b9b718f919d1e52ce229fb16b4b926a30dd85cfdf865be250b0af0a4b6d888a8"
+  },
+  {
+   "path": "examples/g/b_white.png",
+   "bytes": 20758,
+   "sha256": "4dcbf53d0bde56f5707eb927f5ec48af223faefee3d342844f6d21b1696e66e4"
+  },
+  {
+   "path": "examples/g/d_line.png",
+   "bytes": 215639,
+   "sha256": "d252746d8db82b167fba2b0be84dc8786118ec22ccc32b0e37eec693b48446f9"
+  },
+  {
+   "path": "examples/g/f_line.png",
+   "bytes": 101004,
+   "sha256": "a822a384687caced19b29e8dead45dc2cfb87aec193fe45c346828259d9c066b"
+  },
+  {
+   "path": "fonts/NotoSerifJP-VF.ttf",
+   "bytes": 13577804,
+   "sha256": "b7e0d299a21bd2009eff27aca5e9508c75ab494de222f96bd0bbe355a8d8ced5"
+  },
+  {
+   "path": "fonts/OFL_NotoSerifJP.txt",
+   "bytes": 4441,
+   "sha256": "5521685780c67f7df2e0c7cfd425d9636ad9458efbb24acf6e2acf2a19a5e978"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 1174,
+   "sha256": "24b772ed4da5998b808de8fe5272ba5d7842bb5c923b753fb1ae070ac59feae6"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1482,
+   "sha256": "1cf2efb4ea22925aef2b8a8b8eb1e3cc9aaf1e3178b312eaba5adfbc4a6a9d2e"
+  },
+  {
+   "path": "PROMPTS.md",
+   "bytes": 4025,
+   "sha256": "86bfd02a33c1583b6115b28c10d8ec884dd44e725440e38dd0e5f863f345aeca"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4627,
+   "sha256": "6af5f8ffaf3007309c23d938242c9194756f54859f78b4e85f296f4021e21b76"
+  },
+  {
+   "path": "STYLE.md",
+   "bytes": 5334,
+   "sha256": "1b58dff0dc37be48584e63e9f2afcee95bc25ca838a158061c6d3bcd6307edb6"
+  },
+  {
+   "path": "tools/base.css",
+   "bytes": 529,
+   "sha256": "f4222b0db6cb0e3de736d89d4bf1732f128fe0e114bcf056755088275024d136"
+  },
+  {
+   "path": "tools/base.js",
+   "bytes": 941,
+   "sha256": "74f4e6b40866df031b8b0e7bb5c35938626cfd0cac6d5863e9952cd598b24c58"
+  },
+  {
+   "path": "tools/check.json",
+   "bytes": 449,
+   "sha256": "3ca12428bf355862e5c22e010c902886ed4844ec3aeeb7acdca5537427e792dc"
+  },
+  {
+   "path": "tools/check.py",
+   "bytes": 3107,
+   "sha256": "2149a8af64583382b98c2c748d3b76e798e841303495188f42d92484344dfaae"
+  },
+  {
+   "path": "tools/imgtools.py",
+   "bytes": 5257,
+   "sha256": "8d79f420ece444335d02876ffdff0c59548a4d710d99a8033c233f8c46e1ced0"
+  },
+  {
+   "path": "tools/prep.py",
+   "bytes": 3094,
+   "sha256": "5a2a0f88f0236d24f7a58c47dbf464ec8d385b50353e333ffb7a6e38dd7030f5"
+  },
+  {
+   "path": "tools/render.py",
+   "bytes": 4941,
+   "sha256": "22c7f1a2f0a9bc689dc0a543732b803d4176758c37c1ee8ad755b167e99f0ce0"
+  }
+ ]
+}

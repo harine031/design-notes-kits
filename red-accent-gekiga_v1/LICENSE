@@ -1,0 +1,32 @@
+Copyright (c) 2026 harine031 (HARINE NOTES)
+
+This repository is licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0), except as noted below.
+https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to share and adapt the material for any purpose, even
+commercially, as long as you give appropriate credit, provide a link to the
+license, and indicate if changes were made.
+
+Suggested credit: "DESIGN NOTES by harine031 (HARINE NOTES), CC BY 4.0"
+
+Exceptions:
+- Font files in the `fonts/` folders (*.ttf) are NOT covered by CC BY 4.0.
+  They are third-party fonts distributed under the SIL Open Font License 1.1.
+  See the OFL_*.txt file next to each font.
+
+----
+
+このリポジトリは、下の例外を除き、クリエイティブ・コモンズ 表示 4.0 国際
+（CC BY 4.0）で公開しています。
+https://creativecommons.org/licenses/by/4.0/deed.ja
+
+作者の表示（例：「DESIGN NOTES by harine031 (HARINE NOTES), CC BY 4.0」）と
+ライセンスへのリンク、変更した場合はその旨を示せば、商用を含めて自由に使い、
+改変し、再配布できます。
+
+例外：
+- 各パッケージの `fonts/` にあるフォント（*.ttf）は CC BY 4.0 の対象外です。
+  他者のフォントで、SIL Open Font License 1.1 で配布しています。
+  条件は同じフォルダーの OFL_*.txt を参照してください。

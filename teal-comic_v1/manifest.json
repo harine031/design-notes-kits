@@ -1,0 +1,158 @@
+{
+ "format": "mystyle-dist/1",
+ "kind": "MyDesignStyle",
+ "style_id": "ds-0002",
+ "name": "ティールコミック",
+ "name_en": "Teal Comic",
+ "version": "1.0.0",
+ "created": "2026-12-06",
+ "status": "tested",
+ "entry": "README.md",
+ "spec": "STYLE.md",
+ "prompts": "PROMPTS.md",
+ "license": "CC-BY-4.0 (fonts excluded)",
+ "examples": [
+  "examples/A2_thumb_radio_fix_reference.png",
+  "examples/A_thumb_radio_reference.png",
+  "examples/B_poster_club_reference.png",
+  "examples/C_sns_cleanup_reference.png",
+  "examples/D_sns_umbrella_reference.png"
+ ],
+ "design": [],
+ "tools": {
+  "make": [
+   "tools/make.py",
+   "tools/make_fix.py",
+   "tools/make_umbrella.py"
+  ],
+  "check": "tools/check.py"
+ },
+ "requires": [
+  "python>=3.9",
+  "pillow",
+  "numpy"
+ ],
+ "summary": "くすんだティールの地に、レンガ赤と生成りの3色で「叫び」を描く。題名の英字を背景いっぱいに敷き、ギザギザの吹き出しと赤い拡声器（トゥーン調3D）が声の代わりになる。",
+ "files": [
+  {
+   "path": "examples/A2_thumb_radio_fix_reference.png",
+   "bytes": 625795,
+   "sha256": "9ba29c68869ea9f39be2c52bc0d7b6706589112a3cd05271e59a095fba484853"
+  },
+  {
+   "path": "examples/A_thumb_radio_reference.png",
+   "bytes": 535555,
+   "sha256": "c4b191d7dd15e26c97a5d1fd40e146bc4b6d7d631b1dc48f04ae3b13585fd791"
+  },
+  {
+   "path": "examples/art/src_mic_toon.jpg",
+   "bytes": 443160,
+   "sha256": "a4adf61aee24bd1ad826e941bb7e71f81290f5d6cae54abc2a857cdbfb5f341b"
+  },
+  {
+   "path": "examples/art/src_umbrella_toon.jpg",
+   "bytes": 369668,
+   "sha256": "f124bc14616314e7c5b03da5e3fdfa5059b2ca862997915efb7d645c48247941"
+  },
+  {
+   "path": "examples/B_poster_club_reference.png",
+   "bytes": 125918,
+   "sha256": "2346807cb4833225d521dca0bdd3631a98862c90f533dd6c42af04ff27360f39"
+  },
+  {
+   "path": "examples/C_sns_cleanup_reference.png",
+   "bytes": 131871,
+   "sha256": "0fb053bbae74c82b83973bb39e4325a21cabdd8054ee52f8796e247840389088"
+  },
+  {
+   "path": "examples/D_sns_umbrella_reference.png",
+   "bytes": 424182,
+   "sha256": "0d82d3b601bd699093ad18aa00a513239a0a8b724714ffd964dad56de2f85709"
+  },
+  {
+   "path": "fonts/DelaGothicOne-Regular.ttf",
+   "bytes": 2508848,
+   "sha256": "4ff87a0965f1b0505e5a2c58424bc6ad3cff27e56a82f21c2fc9d6b0e3857ee2"
+  },
+  {
+   "path": "fonts/montserrat-900.ttf",
+   "bytes": 257552,
+   "sha256": "79468c1163c13d089fa7649c9035be262dce2572625b20b77bd6c6e20dc914b6"
+  },
+  {
+   "path": "fonts/NotoSansJP-VF.ttf",
+   "bytes": 9590844,
+   "sha256": "5113756f8a3b5d01b2211025e267c50121e3b36f465b7bbaf3cdaf4c3430bfd0"
+  },
+  {
+   "path": "fonts/OFL_DelaGothicOne.txt",
+   "bytes": 4485,
+   "sha256": "fbf7c5cc8553d109ce170a443aecfb4250a1043cdc9781b3e086a92eaba548bf"
+  },
+  {
+   "path": "fonts/OFL_Montserrat.txt",
+   "bytes": 4486,
+   "sha256": "f604d5488a39d67682b13323570d68adbaa72843f242699c2f5a776e2e035f5c"
+  },
+  {
+   "path": "fonts/OFL_NotoSansJP.txt",
+   "bytes": 4475,
+   "sha256": "ddf09c1bffa9f37a044e488dce36d28603591e82f45b3f9557ed5d1221b36329"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 822,
+   "sha256": "409f709f835d0cf2e2c9ef0c4b6864d4c04f1514c73cb9e1ff92399b3103bed5"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1482,
+   "sha256": "1cf2efb4ea22925aef2b8a8b8eb1e3cc9aaf1e3178b312eaba5adfbc4a6a9d2e"
+  },
+  {
+   "path": "PROMPTS.md",
+   "bytes": 2006,
+   "sha256": "5b3fdbce3b7c6263827a1e4895a5b24e5d60aa07fa67761bb9f67ca248409546"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4328,
+   "sha256": "7d14b36745738e02258ef1a5214d0250df31925efee2e62f059ccf94a243d3f3"
+  },
+  {
+   "path": "STYLE.md",
+   "bytes": 10943,
+   "sha256": "042d7e0d19ec11014d5b49734b0526e73d37ab636dc63baa5cf4b1912a775070"
+  },
+  {
+   "path": "tools/check.json",
+   "bytes": 504,
+   "sha256": "37dcf65398cdbafccea7887e851d008d0b36556bbf87ec016871c80f66c81e03"
+  },
+  {
+   "path": "tools/check.py",
+   "bytes": 3107,
+   "sha256": "2149a8af64583382b98c2c748d3b76e798e841303495188f42d92484344dfaae"
+  },
+  {
+   "path": "tools/make.py",
+   "bytes": 8647,
+   "sha256": "aa1a3eea4e65abc189a15b10567b5134fcd46185a1871f899e5480678c4cd967"
+  },
+  {
+   "path": "tools/make_fix.py",
+   "bytes": 3366,
+   "sha256": "216c9440dda6ce75b325ec83787194abd39293d5d76c395bb2a6593dddda840f"
+  },
+  {
+   "path": "tools/make_umbrella.py",
+   "bytes": 3593,
+   "sha256": "9d6a8112dae142940dfcb8b37231663402ff28fffb4fc4e9eaa4a85d079f8e7e"
+  },
+  {
+   "path": "tools/tcp.py",
+   "bytes": 12438,
+   "sha256": "367e07de46643260cf8cfe94a70351717a88a3cf614c39d8a9948011b3d2dbd6"
+  }
+ ]
+}

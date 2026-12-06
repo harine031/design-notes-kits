@@ -1,0 +1,320 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>黒帯と白地の切り絵（見本）</title>
+<link rel="stylesheet" href="../tools/base.css">
+<style>
+/* ds-0024 黒帯と白地の切り絵：上下に高さ13%の黒帯。白地に切り絵の街（窓は同じ寸法）、一場面一図形。
+   黄緑は光としてだけ使う（にじむ円・光の粒）。題は黒から黄緑への移り、欧文は題の4割。床に長い落ち影 */
+:root{--w:#FEFEFD;--k:#030303;--ol:#4B4836;--mo:#88816B;--pg:#DCDCD4}
+.band{background:var(--k);left:0;width:100%}
+.bt{color:#F4F4EE;font:700 30px/1 nsans;letter-spacing:.3em;white-space:nowrap;text-align:center;left:0;width:100%}
+.lab{color:#D9D8CC;font:700 20px/1 mont;letter-spacing:.42em;white-space:nowrap}
+.ttl{font:900 120px/1.08 nsans;letter-spacing:.04em;white-space:nowrap;background:linear-gradient(90deg,#0b0b09 0%,#23221a 38%,#4B4836 62%,#88816B 100%);-webkit-background-clip:text;color:transparent}
+.en{font:400 50px/1 Anton;letter-spacing:.06em;white-space:nowrap;color:#2a2921}
+.en b{font-weight:400;color:var(--mo)}
+canvas{position:absolute;left:0;top:0}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;background:#B9B38F;box-shadow:0 0 10px 2px rgba(185,179,143,.8);margin-right:14px;vertical-align:2px}
+</style>
+
+<!-- A サムネ：朝の改札ラジオ　白地の切り絵の街と歩く影の群れ、色付きの二人が向かい合う -->
+<section class="bd" data-b="A" data-w="1920" data-h="1080" data-name="thumb_morninggate" style="background:var(--w)">
+  <canvas id="A0" width="1920" height="1080"></canvas>
+  <img id="A_a1" src="g/a1.png" style="left:752px;top:418px;height:500px">
+  <img id="A_a2" src="g/a2.png" style="left:984px;top:362px;height:556px;transform:scaleX(-1)">
+  <canvas id="A1" width="1920" height="1080"></canvas>
+  <div class="ttl" style="left:0;width:100%;text-align:center;top:214px">朝の改札ラジオ</div>
+  <div class="en" style="left:0;width:100%;text-align:center;top:160px;font-size:48px">MORNING <b>GATE</b> RADIO</div>
+  <div class="band" style="top:0;height:140px"></div>
+  <div class="band" style="top:940px;height:140px"></div>
+  <div class="lab" style="left:70px;top:60px"><span class="dot"></span>ON AIR</div>
+  <div class="lab" style="right:70px;top:60px">WEEKDAYS 7:00</div>
+  <div class="bt" style="top:992px;font-size:34px">平日あさ7時から　通勤のお供に</div>
+</section>
+
+<!-- C SNS：写真展「すれちがい」　白い壁の太い黒の額、額の中に影の群れ、後ろ姿が額の下の縁をまたぐ -->
+<section class="bd" data-b="C" data-w="1080" data-h="1080" data-name="sns_photoexhibit" style="background:#E4E5E4">
+  <canvas id="C0" width="1080" height="1080"></canvas>
+  <div class="ttl" style="left:0;width:100%;text-align:center;top:176px;font-size:62px;letter-spacing:.06em">写真展「すれちがい」</div>
+  <img src="g/b1_grey.png" style="left:450px;top:498px;height:430px">
+  <div style="left:842px;top:842px;width:150px;padding:10px 12px;background:#FAFAF7;box-shadow:0 2px 5px rgba(0,0,0,.12);font:500 13px/1.5 nsans;color:#3a392f;letter-spacing:.06em">No.12<br><b style="font-size:16px">すれちがい</b><br><span style="font:500 11px mont;letter-spacing:.1em;color:#88816B">GELATIN SILVER</span></div>
+  <div class="band" style="top:0;height:140px"></div>
+  <div class="band" style="top:940px;height:140px"></div>
+  <div class="lab" style="left:0;width:100%;text-align:center;top:60px;font-size:22px">PHOTO EXHIBITION</div>
+  <div class="bt" style="top:994px;font-size:30px">4月5日から20日まで　喫茶ギャラリー灯</div>
+</section>
+
+<!-- E 横長（絵無し）：地球まるごとクイズ大会　白地に針金の球を一つ、旗と床の網の影 -->
+<section class="bd" data-b="E" data-w="1920" data-h="1080" data-name="banner_geoquiz_graphic" style="background:var(--w)">
+  <canvas id="E0" width="1920" height="1080"></canvas>
+  <svg id="E1" width="1920" height="1080" style="left:0;top:0;overflow:visible"></svg>
+  <div class="en" style="left:1080px;top:300px;font-size:62px">WORLD <b>QUIZ</b> DAY</div>
+  <div class="ttl" style="left:1076px;top:384px;font-size:112px;line-height:1.16">地球まるごと<br>クイズ大会</div>
+  <div style="left:1082px;top:668px;width:620px;height:4px;background:#23221a"></div>
+  <div style="left:1082px;top:690px;font:600 20px/1 mont;letter-spacing:.38em;color:#88816B;white-space:nowrap">GEOGRAPHY · FLAGS · CAPITALS</div>
+  <div class="band" style="top:0;height:140px"></div>
+  <div class="band" style="top:940px;height:140px"></div>
+  <div class="lab" style="left:70px;top:60px">QUIZ No.11</div>
+  <div class="lab" style="right:70px;top:60px">ALL AGES WELCOME</div>
+  <div class="bt" style="top:992px;font-size:34px">11月9日　13時から　市立図書館2階</div>
+</section>
+
+<!-- F ポスター：始発の朝市　白い切り絵の街、電柱と架線、黒い路面電車の影 -->
+<section class="bd" data-b="F" data-w="1080" data-h="1350" data-name="poster_firsttram" style="background:var(--w)">
+  <canvas id="F0" width="1080" height="1350"></canvas>
+  <div class="en" style="left:0;width:100%;text-align:center;top:214px;font-size:46px">FIRST <b>TRAM</b> MARKET</div>
+  <div class="ttl" style="left:0;width:100%;text-align:center;top:268px;font-size:118px">始発の朝市</div>
+  <div class="band" style="top:0;height:176px"></div>
+  <div class="band" style="top:1174px;height:176px"></div>
+  <div class="lab" style="left:0;width:100%;text-align:center;top:80px;font-size:20px"><span class="dot"></span>SUNDAY 6:00 AM</div>
+  <div class="bt" style="top:1246px;font-size:32px">日曜あさ6時　停留所前ひろば</div>
+</section>
+
+<!-- G ストーリー：写真展「街の輪郭」　白い壁の額に白黒の夜の街・月・橋・水面 -->
+<section class="bd" data-b="G" data-w="1080" data-h="1920" data-name="story_cityoutline" style="background:#E4E5E4">
+  <canvas id="G0" width="1080" height="1920"></canvas>
+  <div class="ttl" style="left:0;width:100%;text-align:center;top:318px;font-size:70px;letter-spacing:.06em">写真展「街の輪郭」</div>
+  <div style="left:0;width:100%;text-align:center;top:420px;font:600 20px/1 mont;letter-spacing:.5em;color:#88816B;white-space:nowrap">THE OUTLINE OF A CITY</div>
+  <div style="left:796px;top:1548px;width:170px;padding:12px 14px;background:#FAFAF7;box-shadow:0 2px 5px rgba(0,0,0,.12);font:500 14px/1.5 nsans;color:#3a392f;letter-spacing:.06em">No.01<br><b style="font-size:18px">川沿いの夜</b><br><span style="font:500 11px mont;letter-spacing:.1em;color:#88816B">SILVER PRINT</span></div>
+  <div class="band" style="top:0;height:250px"></div>
+  <div class="band" style="top:1670px;height:250px"></div>
+  <div class="lab" style="left:0;width:100%;text-align:center;top:114px;font-size:24px">PHOTO EXHIBITION</div>
+  <div class="bt" style="top:1776px;font-size:36px">6月7日から30日まで　川沿いの小画廊</div>
+</section>
+
+
+
+<script>
+const load = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = s; });
+function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function tint(img, col) {
+  const c = document.createElement('canvas'); c.width = img.width; c.height = img.height;
+  const x = c.getContext('2d'); x.drawImage(img, 0, 0); x.globalCompositeOperation = 'source-in'; x.fillStyle = col; x.fillRect(0, 0, c.width, c.height); return c;
+}
+// 足元（fx, fy）に高さ h で立たせる。flip で左右反転
+function stand(ctx, im, fx, fy, h, flip) {
+  const w = im.width * h / im.height; ctx.save(); ctx.translate(fx, fy); if (flip) ctx.scale(-1, 1);
+  ctx.drawImage(im, -w / 2, -h, w, h); ctx.restore();
+}
+// 床の長い落ち影：足元から後ろ左へ寝かせる
+function shadow(ctx, im, fx, fy, h, flip, col, skew = .95, sy = .2) {
+  const s = tint(im, col), w = im.width * h / im.height; ctx.save(); ctx.translate(fx, fy); ctx.transform(1, 0, skew, sy, 0, 0);
+  if (flip) ctx.scale(-1, 1); ctx.filter = 'blur(1.5px)'; ctx.drawImage(s, -w / 2, -h, w, h); ctx.restore();
+}
+// 切り絵の街：同じ寸法の窓を抜いた高層の列
+function skyline(ctx, R, x0, x1, base, hmin, hmax, col, win, ww = 14, wh = 18, gx = 12, gy = 14) {
+  let x = x0;
+  while (x < x1) {
+    const bw = 70 + R() * 110, bh = hmin + R() * (hmax - hmin), top = base - bh;
+    ctx.fillStyle = col; ctx.fillRect(x, top, bw, bh);
+    if (R() < .3) ctx.fillRect(x + bw * .42, top - 30 - R() * 30, 5, 40);            // 屋上の棒
+    if (win) {
+      ctx.fillStyle = win; const n = Math.floor((bw - 16) / (ww + gx)), off = (bw - (n * (ww + gx) - gx)) / 2;
+      for (let y = top + 18; y + wh < base - 14; y += wh + gy) for (let i = 0; i < n; i++) if (R() > .1) ctx.fillRect(x + off + i * (ww + gx), y, ww, wh);
+    }
+    x += bw + 4 + R() * 16;
+  }
+}
+function glow(ctx, x, y, r, col, a) {
+  const g = ctx.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, `rgba(${col},${a})`); g.addColorStop(1, `rgba(${col},0)`);
+  ctx.fillStyle = g; ctx.fillRect(x - r, y - r, r * 2, r * 2);
+}
+function sparks(ctx, R, n, x0, y0, x1, y1, rmax = 4) {
+  for (let i = 0; i < n; i++) {
+    const x = x0 + R() * (x1 - x0), y = y0 + R() * (y1 - y0), r = 1 + R() * rmax;
+    ctx.save(); ctx.shadowColor = 'rgba(255,255,250,.95)'; ctx.shadowBlur = r * 3; ctx.fillStyle = '#FFFFFC';
+    ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); ctx.restore();
+  }
+}
+
+window.after = async () => {
+  const [k1, k2, kb, kd, c1, c2] = await Promise.all(['g/a1_k.png', 'g/a2_k.png', 'g/b1_k.png', 'g/d2_k.png', 'g/a1.png', 'g/a2.png'].map(load));
+  const walkers = [k1, k2, kb, k1, k2];
+
+  /* ---------- A ---------- */
+  {
+    const ctx = A0.getContext('2d'), R = rng(24);
+    glow(ctx, 960, 560, 760, '136,129,107', .30);
+    glow(ctx, 960, 600, 360, '200,196,160', .35);
+    skyline(ctx, R, -20, 1940, 880, 260, 470, '#E9E9E2', '#FEFEFD');
+    skyline(ctx, R, -40, 1940, 880, 150, 300, '#DCDCD4', '#F6F6F1', 12, 16, 12, 14);
+    const fl = ctx.createLinearGradient(0, 860, 0, 940); fl.addColorStop(0, '#F7F7F2'); fl.addColorStop(1, '#ECECE4');
+    ctx.fillStyle = fl; ctx.fillRect(0, 870, 1920, 70);
+    // 奥の列（くすんだ黄緑の淡い影）
+    for (let x = 20; x < 1920; x += 52 + R() * 26) stand(ctx, tint(walkers[Math.floor(R() * 5)], 'rgba(136,129,107,.42)'), x, 880, 250 + R() * 30, R() < .5);
+    // 中の列（墨の黄緑）
+    for (let x = -10; x < 1940; x += 78 + R() * 40) {
+      if (x > 840 && x < 1080) continue;
+      stand(ctx, tint(walkers[Math.floor(R() * 5)], '#4B4836'), x, 900, 360 + R() * 40, R() < .5);
+    }
+    // 落ち影（主役の二人）
+    shadow(ctx, c1, 849, 918, 500, false, 'rgba(75,72,54,.22)');
+    shadow(ctx, c2, 1083, 918, 556, true, 'rgba(75,72,54,.22)');
+    // 手前の列（黒の影絵、中央はあける）
+    const front = [[60, 560, 0], [210, 520, 1], [360, 600, 2], [520, 540, 1], [660, 500, 0], [1290, 520, 4], [1430, 590, 2], [1590, 540, 0], [1740, 610, 1], [1880, 530, 3]];
+    for (const [x, h, i] of front) { shadow(ctx, walkers[i], x, 930, h, x > 960, 'rgba(3,3,3,.16)'); }
+    for (const [x, h, i] of front) stand(ctx, tint(walkers[i], '#141410'), x, 932, h, x > 960);
+    const t = A1.getContext('2d'); sparks(t, rng(7), 46, 0, 320, 1920, 900, 3.6);
+  }
+
+  /* ---------- C ---------- */
+  {
+    const ctx = C0.getContext('2d'), R = rng(5);
+    glow(ctx, 540, 520, 620, '255,255,250', .8);
+    // 床
+    const fl = ctx.createLinearGradient(0, 860, 0, 940); fl.addColorStop(0, '#D8D9D6'); fl.addColorStop(1, '#CFD0CC'); ctx.fillStyle = fl; ctx.fillRect(0, 880, 1080, 60);
+    ctx.fillStyle = '#C4C5C1'; ctx.fillRect(0, 878, 1080, 3);
+    // 額の影と額
+    const X = 90, Y = 276, W = 900, H = 556;
+    ctx.save(); ctx.shadowColor = 'rgba(0,0,0,.35)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 18; ctx.fillStyle = '#050505'; ctx.fillRect(X, Y, W, H); ctx.restore();
+    ctx.fillStyle = '#F6F6F2'; ctx.fillRect(X + 24, Y + 24, W - 48, H - 48);
+    const px = X + 62, py = Y + 62, pw = W - 124, ph = H - 124;
+    ctx.save(); ctx.beginPath(); ctx.rect(px, py, pw, ph); ctx.clip();
+    const sk = ctx.createLinearGradient(0, py, 0, py + ph); sk.addColorStop(0, '#7d7c72'); sk.addColorStop(.35, '#3e3d35'); sk.addColorStop(1, '#16160f'); ctx.fillStyle = sk; ctx.fillRect(px, py, pw, ph);
+    glow(ctx, px + pw * .72, py - 40, 420, '220,218,196', .55);
+    // 遠近の列で並ぶ影の群れ、長い落ち影は左下へ
+    const rows = [[py + 120, 46], [py + 170, 58], [py + 232, 72], [py + 306, 90], [py + 392, 112]];
+    rows.forEach(([fy, h], ri) => {
+      for (let x = px + 20 + R() * 60; x < px + pw; x += h * (1.5 + R() * 1.1)) {
+        const im = walkers[Math.floor(R() * 5)], fl = R() < .5;
+        shadow(ctx, im, x, fy, h, fl, 'rgba(0,0,0,.45)', -1.6, .3);
+        stand(ctx, tint(im, ri < 2 ? '#2b2a22' : '#0e0e0a'), x, fy, h, fl);
+      }
+    });
+    ctx.restore();
+    ctx.strokeStyle = 'rgba(0,0,0,.25)'; ctx.lineWidth = 2; ctx.strokeRect(px, py, pw, ph);
+    // 後ろ姿の落ち影
+    shadow(ctx, kb, 554, 928, 430, false, 'rgba(60,60,52,.22)', 1.4, .16);
+    sparks(ctx, R, 18, 100, 160, 980, 880, 2.6);
+  }
+
+  /* ---------- E ---------- */
+  {
+    const ctx = E0.getContext('2d'), R = rng(11);
+    glow(ctx, 560, 560, 520, '136,129,107', .32);
+    glow(ctx, 520, 520, 260, '210,206,170', .4);
+    const fl = ctx.createLinearGradient(0, 840, 0, 940); fl.addColorStop(0, 'rgba(236,236,228,0)'); fl.addColorStop(1, '#ECECE4'); ctx.fillStyle = fl; ctx.fillRect(0, 840, 1920, 100);
+    sparks(ctx, R, 34, 60, 170, 1900, 900, 3);
+    // 針金の球（SVG）
+    const S = 'http://www.w3.org/2000/svg', svg = E1, cx = 540, cy = 560, r = 300;
+    const el = (n, a, p = svg) => { const e = document.createElementNS(S, n); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; };
+    const defs = el('defs', {});
+    const rg = el('radialGradient', { id: 'gl', cx: '.38', cy: '.34', r: '.75' }, defs);
+    el('stop', { offset: '0', 'stop-color': '#FFFFFC', 'stop-opacity': '.9' }, rg); el('stop', { offset: '.7', 'stop-color': '#E2E0CF', 'stop-opacity': '.55' }, rg); el('stop', { offset: '1', 'stop-color': '#88816B', 'stop-opacity': '.45' }, rg);
+    const wire = (g, col, sw) => {
+      el('circle', { cx: 0, cy: 0, r, fill: 'none', stroke: col, 'stroke-width': sw + 4 }, g);
+      for (let a = 15; a < 180; a += 22.5) {                    // 経線
+        const rx = Math.abs(r * Math.cos(a * Math.PI / 180)); if (rx < 2) { el('line', { x1: 0, y1: -r, x2: 0, y2: r, stroke: col, 'stroke-width': sw }, g); continue; }
+        el('ellipse', { cx: 0, cy: 0, rx, ry: r, fill: 'none', stroke: col, 'stroke-width': sw }, g);
+      }
+      for (let la = -67.5; la <= 67.5; la += 22.5) {             // 緯線
+        const y = r * Math.sin(la * Math.PI / 180), rx = r * Math.cos(la * Math.PI / 180);
+        el('ellipse', { cx: 0, cy: y, rx, ry: rx * .2, fill: 'none', stroke: col, 'stroke-width': sw }, g);
+      }
+    };
+    // 床の網の影（球をつぶして寝かせる）
+    const sh = el('g', { transform: `translate(${cx - 60},${cy + r + 22}) scale(1.25,.17) rotate(-18)`, opacity: .22 });
+    el('circle', { cx: 0, cy: 0, r, fill: '#4B4836', opacity: .5 }, sh); wire(sh, '#4B4836', 16);
+    const g = el('g', { transform: `translate(${cx},${cy}) rotate(-18)` });
+    el('circle', { cx: 0, cy: 0, r, fill: 'url(#gl)' }, g);
+    wire(g, '#1c1b15', 9);
+    el('ellipse', { cx: -96, cy: -120, rx: 70, ry: 34, fill: '#fff', opacity: .55, transform: 'rotate(-30 -96 -120)' }, g);
+    // 旗（黄緑は光の側だけ。一本だけ黒）
+    const flags = [[150, 905, 120, '#88816B'], [236, 880, 96, '#4B4836'], [880, 900, 150, '#0c0c09'], [960, 918, 104, '#88816B']];
+    for (const [x, y, h, c] of flags) {
+      el('ellipse', { cx: x - 14, cy: y + 2, rx: 34, ry: 6, fill: 'rgba(75,72,54,.18)' });
+      el('line', { x1: x, y1: y, x2: x, y2: y - h, stroke: '#141410', 'stroke-width': 5 });
+      el('circle', { cx: x, cy: y - h, r: 6, fill: '#141410' });
+      el('path', { d: `M${x + 2},${y - h + 6} L${x + 74},${y - h + 26} L${x + 2},${y - h + 46}Z`, fill: c });
+      if (c === '#0c0c09') el('text', { x: x + 16, y: y - h + 37, fill: '#fff', 'font-family': 'Anton', 'font-size': 22 }).textContent = '?';
+    }
+  }
+
+  /* ---------- F ---------- */
+  {
+    const ctx = F0.getContext('2d'), R = rng(3);
+    glow(ctx, 760, 760, 560, '136,129,107', .34);
+    glow(ctx, 760, 720, 240, '220,216,180', .5);
+    skyline(ctx, R, -20, 1100, 1060, 330, 560, '#ECECE5', '#FEFEFD', 13, 17, 11, 13);
+    skyline(ctx, R, -30, 1100, 1060, 180, 330, '#DCDCD4', '#F5F5F0', 12, 15, 11, 12);
+    // 地面とレール
+    ctx.fillStyle = '#F1F1EA'; ctx.fillRect(0, 1040, 1080, 134);
+    ctx.fillStyle = '#C9C8BC'; for (let x = -10; x < 1090; x += 34) ctx.fillRect(x, 1082, 18, 12);
+    ctx.fillStyle = '#23221a'; ctx.fillRect(0, 1072, 1080, 7); ctx.fillRect(0, 1104, 1080, 7);
+    // 電柱と架線
+    const pole = (x, h) => { ctx.fillStyle = '#141410'; ctx.fillRect(x - 6, 1090 - h, 12, h); ctx.fillRect(x - 44, 1090 - h + 22, 88, 8); ctx.fillRect(x - 32, 1090 - h + 52, 64, 6);
+      for (const d of [-40, -16, 16, 40]) ctx.fillRect(x + d - 3, 1090 - h + 14, 6, 10); };
+    pole(70, 560); pole(1010, 560);
+    ctx.strokeStyle = '#1c1b15'; ctx.lineWidth = 2.5;
+    for (const [y0, sag] of [[544, 34], [574, 28], [596, 40]]) { ctx.beginPath(); ctx.moveTo(-20, y0 + 10); ctx.quadraticCurveTo(540, y0 + sag * 2.2, 1100, y0 + 10); ctx.stroke(); }
+    // 万国旗の飾り（市の気配）
+    const bunt = (y0, sag) => { for (let i = 0; i < 17; i++) { const t0 = i / 17, t1 = (i + .7) / 17, f = t => [70 + t * 940, y0 + 4 * sag * t * (1 - t)];
+      const [ax, ay] = f(t0), [bx, by] = f(t1); ctx.fillStyle = i % 3 === 1 ? '#88816B' : i % 3 === 2 ? '#C9C6B2' : '#4B4836';
+      ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(bx, by); ctx.lineTo((ax + bx) / 2 + 2, (ay + by) / 2 + 30); ctx.fill(); } };
+    ctx.strokeStyle = '#4B4836'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(70, 650); ctx.quadraticCurveTo(540, 650 + 2 * 60, 1010, 650); ctx.stroke(); bunt(650, 60);
+    // 路面電車（黒の影絵）の落ち影
+    ctx.save(); ctx.translate(540, 1062); ctx.transform(1, 0, 1.1, .18, 0, 0); ctx.fillStyle = 'rgba(75,72,54,.2)'; ctx.filter = 'blur(2px)';
+    ctx.beginPath(); ctx.roundRect(-380, -240, 760, 240, 40); ctx.fill(); ctx.restore();
+    // 車体
+    const tx = 160, ty = 820, tw = 760, th = 218;
+    ctx.fillStyle = '#0e0e0b'; ctx.beginPath(); ctx.roundRect(tx, ty, tw, th, [46, 46, 14, 14]); ctx.fill();
+    ctx.fillRect(tx + 250, ty - 16, 260, 18);                                        // 屋根の箱
+    ctx.strokeStyle = '#0e0e0b'; ctx.lineWidth = 7; ctx.beginPath();                 // パンタグラフ
+    ctx.moveTo(tx + 330, ty - 16); ctx.lineTo(tx + 400, ty - 140); ctx.lineTo(tx + 450, ty - 16); ctx.moveTo(tx + 350, ty - 140); ctx.lineTo(tx + 470, ty - 140); ctx.stroke();
+    ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(tx + 400, ty - 140); ctx.lineTo(tx + 400, 640); ctx.stroke();
+    // 窓（同じ寸法で並べ、光は黄緑のにじみ）
+    const n = 6, ww = 90, wh = 76, gap = (tw - 80 - n * ww) / (n - 1);
+    for (let i = 0; i < n; i++) {
+      const x = tx + 40 + i * (ww + gap), y = ty + 34, gr = ctx.createLinearGradient(0, y, 0, y + wh);
+      gr.addColorStop(0, '#FFFFFB'); gr.addColorStop(1, '#E3E1CB'); ctx.fillStyle = gr; ctx.beginPath(); ctx.roundRect(x, y, ww, wh, 8); ctx.fill();
+    }
+    ctx.fillStyle = '#88816B'; ctx.fillRect(tx + 26, ty + 140, tw - 52, 8);
+    ctx.fillStyle = '#FEFEFD'; ctx.beginPath(); ctx.roundRect(tx + tw - 96, ty + 160, 46, 14, 7); ctx.fill();     // 前照灯
+    glow(ctx, tx + tw - 60, ty + 168, 70, '255,255,240', .6);
+    ctx.fillStyle = '#0e0e0b'; for (const x of [tx + 120, tx + 200, tx + tw - 200, tx + tw - 120]) { ctx.beginPath(); ctx.arc(x, ty + th + 14, 24, 0, 7); ctx.fill(); }
+    ctx.fillStyle = '#5a5848'; for (const x of [tx + 120, tx + 200, tx + tw - 200, tx + tw - 120]) { ctx.beginPath(); ctx.arc(x, ty + th + 14, 8, 0, 7); ctx.fill(); }
+    sparks(ctx, R, 30, 20, 420, 1060, 1150, 3);
+  }
+
+  /* ---------- G ---------- */
+  {
+    const ctx = G0.getContext('2d'), R = rng(9);
+    glow(ctx, 540, 900, 760, '255,255,250', .85);
+    ctx.fillStyle = '#D3D4D0'; ctx.fillRect(0, 1640, 1080, 30); ctx.fillStyle = '#C2C3BF'; ctx.fillRect(0, 1638, 1080, 3);
+    const X = 110, Y = 486, W = 860, H = 1040;
+    ctx.save(); ctx.shadowColor = 'rgba(0,0,0,.35)'; ctx.shadowBlur = 36; ctx.shadowOffsetY = 22; ctx.fillStyle = '#050505'; ctx.fillRect(X, Y, W, H); ctx.restore();
+    ctx.fillStyle = '#F6F6F2'; ctx.fillRect(X + 28, Y + 28, W - 56, H - 56);
+    const px = X + 74, py = Y + 74, pw = W - 148, ph = H - 148;
+    ctx.save(); ctx.beginPath(); ctx.rect(px, py, pw, ph); ctx.clip();
+    const sk = ctx.createLinearGradient(0, py, 0, py + ph * .62); sk.addColorStop(0, '#131310'); sk.addColorStop(1, '#55544a'); ctx.fillStyle = sk; ctx.fillRect(px, py, pw, ph);
+    // 月
+    const mx = px + pw * .7, my = py + 150; glow(ctx, mx, my, 220, '230,230,220', .35);
+    ctx.fillStyle = '#EEEEE6'; ctx.beginPath(); ctx.arc(mx, my, 70, 0, 7); ctx.fill();
+    ctx.fillStyle = 'rgba(160,158,140,.35)'; for (const [dx, dy, rr] of [[-20, -14, 14], [18, 10, 10], [-4, 26, 8]]) { ctx.beginPath(); ctx.arc(mx + dx, my + dy, rr, 0, 7); ctx.fill(); }
+    // 鳥
+    ctx.strokeStyle = '#d8d8d0'; ctx.lineWidth = 2.4; for (const [bx, by, s] of [[px + 120, py + 170, 14], [px + 160, py + 200, 10], [px + 96, py + 214, 9]]) { ctx.beginPath(); ctx.moveTo(bx - s, by - 4); ctx.quadraticCurveTo(bx - s / 2, by - s * .6, bx, by); ctx.quadraticCurveTo(bx + s / 2, by - s * .6, bx + s, by - 4); ctx.stroke(); }
+    const base = py + ph * .63;
+    skyline(ctx, R, px - 10, px + pw + 10, base, 200, 360, '#6f6e63', 'rgba(210,208,190,.5)', 9, 12, 9, 10);
+    skyline(ctx, R, px - 10, px + pw + 10, base, 100, 230, '#2c2b25', 'rgba(236,234,212,.75)', 9, 12, 9, 10);
+    // 橋（アーチ）
+    ctx.fillStyle = '#0b0b08'; ctx.fillRect(px, base - 34, pw, 16);
+    ctx.strokeStyle = '#0b0b08'; ctx.lineWidth = 9; ctx.beginPath(); ctx.moveTo(px + 30, base - 20); ctx.quadraticCurveTo(px + pw / 2, base - 190, px + pw - 30, base - 20); ctx.stroke();
+    ctx.lineWidth = 3; for (let i = 1; i < 14; i++) { const t = i / 14, x = px + 30 + t * (pw - 60), y = (1 - t) * (1 - t) * (base - 20) + 2 * t * (1 - t) * (base - 190) + t * t * (base - 20); ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x, base - 30); ctx.stroke(); }
+    for (const x of [px + 30, px + pw - 30]) ctx.fillRect(x - 12, base - 26, 24, 60);
+    // 水面と映り込み
+    const wg = ctx.createLinearGradient(0, base, 0, py + ph); wg.addColorStop(0, '#1b1b16'); wg.addColorStop(1, '#070706'); ctx.fillStyle = wg; ctx.fillRect(px, base + 10, pw, py + ph - base);
+    ctx.fillStyle = '#0b0b08'; ctx.fillRect(px, base - 18, pw, 30);
+    for (let i = 0; i < 160; i++) {
+      const y = base + 40 + Math.pow(R(), 1.3) * (py + ph - base - 50), x = px + R() * pw, l = 10 + R() * 50;
+      ctx.fillStyle = `rgba(230,228,210,${.12 + R() * .4})`; ctx.fillRect(x, y, l, 2 + R() * 2);
+    }
+    for (let y = base + 30; y < py + ph; y += 12) { ctx.fillStyle = `rgba(238,238,228,${.5 - (y - base) / 900})`; ctx.fillRect(mx - 30 + (R() - .5) * 24, y, 60 * (1 - (y - base) / 800) + R() * 20, 3); }
+    ctx.restore();
+    ctx.strokeStyle = 'rgba(0,0,0,.25)'; ctx.lineWidth = 2; ctx.strokeRect(px, py, pw, ph);
+    // 長椅子（床の影ごと）
+    ctx.save(); ctx.translate(540, 1652); ctx.transform(1, 0, 1.2, .2, 0, 0); ctx.fillStyle = 'rgba(60,60,52,.2)'; ctx.filter = 'blur(2px)'; ctx.fillRect(-190, -60, 380, 60); ctx.restore();
+    ctx.fillStyle = '#121210'; ctx.fillRect(340, 1590, 400, 22); ctx.fillRect(356, 1612, 14, 44); ctx.fillRect(710, 1612, 14, 44);
+    sparks(ctx, R, 18, 60, 270, 1020, 1640, 2.6);
+  }
+};
+</script>
+<script src="../tools/base.js"></script>

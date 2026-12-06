@@ -1,0 +1,169 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>青の網点図形コラージュ（見本）</title>
+<link rel="stylesheet" href="../tools/base.css">
+<style>
+/* ds-0011 青の網点図形コラージュ：上下12%の白帯、中の窓に図形（帯・点線・網点・立体）を端へ寄せ、中央を空ける。字は小さく斜め、字間広く */
+:root{--w:#FEFFFF;--cy:#14CDFB;--cy2:#14FDFF;--bl:#0A74F5;--ul:#0633D6;--lime:#ECFF08;--ink:#13233F}
+.win{overflow:hidden}
+.win>*{position:absolute}
+.cap{font:500 28px/1 "Yu Gothic","YuGothic",sans-serif;letter-spacing:.22em;white-space:nowrap;transform:skewX(-12deg);color:var(--ink)}
+.ttl{font:500 140px/1 "Yu Gothic","YuGothic",sans-serif;letter-spacing:.12em;white-space:nowrap;transform:skewX(-12deg);color:var(--ink)}
+.box{background:var(--ul);color:var(--w);padding:10px 22px 12px 28px}
+.lat{font:500 24px/1 mont;letter-spacing:.3em;white-space:nowrap;transform:skewX(-12deg);color:var(--ink)}
+svg.deco{position:absolute;left:0;top:0;overflow:visible}
+</style>
+
+<!-- A サムネ：演奏配信「叩いてみた」 白地の人物 -->
+<section class="bd" data-b="A" data-w="1920" data-h="1080" data-name="thumb_drum" style="background:var(--w)">
+  <div class="win" style="left:0;top:130px;width:1920px;height:820px">
+    <svg class="deco" id="dA" width="1920" height="820"></svg>
+    <img src="g/a_shadow.png" style="left:52px;top:28px;width:1060px">
+    <img src="g/a_drum.png" style="left:0;top:0;width:1060px">
+  </div>
+  <div class="cap" style="left:0;right:0;top:52px;text-align:center;font-size:26px">drum cover live</div>
+  <div class="ttl" style="left:1120px;top:360px"><span data-fit="700">叩いてみた</span></div>
+  <div class="cap box" style="left:1150px;top:540px;font-size:30px">初見で三曲、通します</div>
+  <div class="cap" style="left:0;right:0;top:1000px;text-align:center;font-size:30px">12.20 SAT 21:00 から配信します</div>
+</section>
+
+<!-- C SNS：スケート用品店「板、入りました」 ベタ影 -->
+<section class="bd" data-b="C" data-w="1080" data-h="1080" data-name="sns_skate" style="background:var(--w)">
+  <div class="win" style="left:0;top:130px;width:1080px;height:820px">
+    <div style="left:-260px;top:40px;width:760px;height:760px;border-radius:50%;background:var(--cy)"></div>
+    <svg class="deco" id="dC" width="1080" height="820"></svg>
+    <img src="g/c_shadow.png" style="left:316px;top:60px;width:660px">
+    <img src="g/c_sil.png" style="left:280px;top:30px;width:660px">
+  </div>
+  <div class="cap" style="left:0;right:0;top:52px;text-align:center;font-size:24px">new arrival</div>
+  <div class="ttl" style="left:150px;top:760px;font-size:96px;color:var(--ul);text-shadow:0 0 0 var(--w)"><span style="background:var(--w);padding:6px 18px 10px">板、入りました</span></div>
+  <div class="cap" style="left:0;right:0;top:1000px;text-align:center;font-size:24px">スケート用品の店 かどや　3.7 開店</div>
+</section>
+
+<!-- E 横長（絵無し）：工作部の見学会「部室を、開けます」 図形の乱舞 -->
+<section class="bd" data-b="E" data-w="1920" data-h="1080" data-name="banner_openclub_graphic" style="background:var(--w)">
+  <div class="win" style="left:0;top:130px;width:1920px;height:820px"><svg class="deco" id="dE" width="1920" height="820"></svg></div>
+  <div class="cap" style="left:0;right:0;top:52px;text-align:center;font-size:26px">open club room</div>
+  <div class="ttl" style="left:0;right:0;top:420px;text-align:center;font-size:128px;padding-left:.12em">部室を、開けます</div>
+  <div class="cap" style="left:0;right:0;top:600px;text-align:center;font-size:30px">工作部の見学会　作りかけも触れます</div>
+  <div class="cap" style="left:0;right:0;top:1000px;text-align:center;font-size:30px">4.10 金曜の放課後　旧校舎二階 つきあたり</div>
+</section>
+
+<!-- F ポスター：写真さんぽ「町を一枚ずつ」 同心円 -->
+<section class="bd" data-b="F" data-w="1080" data-h="1350" data-name="poster_photowalk" style="background:var(--w)">
+  <div class="win" style="left:0;top:162px;width:1080px;height:1026px">
+    <svg class="deco" id="dF" width="1080" height="1026"></svg>
+    <img src="g/f_cam.png" style="left:150px;top:80px;width:800px">
+  </div>
+  <div class="cap" style="left:0;right:0;top:66px;text-align:center;font-size:26px">4.26 日曜　午後一時から</div>
+  <div class="lat" style="left:56px;top:200px;font-size:17px;line-height:1.6;color:var(--ul)">PHOTO WALK<br>PHOTO WALK<br>PHOTO WALK</div>
+  <div class="lat" style="right:56px;top:200px;font-size:17px;line-height:1.6;color:var(--ul);text-align:right">ISO 400　F 5.6<br>1 / 250</div>
+  <div class="ttl" style="left:0;right:0;top:930px;text-align:center;font-size:92px;padding-left:.12em"><span style="background:var(--w);padding:4px 20px 10px">町を一枚ずつ</span></div>
+  <div style="left:0;right:0;top:1062px;text-align:center"><span class="cap box" style="display:inline-block;position:relative;font-size:28px">写真さんぽ　参加者募集</span></div>
+  <div class="cap" style="left:0;right:0;top:1250px;text-align:center;font-size:24px">川沿いの古い商店街　カメラは何でも</div>
+</section>
+
+<!-- G ストーリー：聴きくらべ会 黄緑の斜め帯 -->
+<section class="bd" data-b="G" data-w="1080" data-h="1920" data-name="story_headphones" style="background:var(--w)">
+  <div class="win" style="left:0;top:230px;width:1080px;height:1460px">
+    <svg class="deco" id="dG" width="1080" height="1460"></svg>
+    <img src="g/g_hp.png" style="left:300px;top:150px;width:480px">
+  </div>
+  <div class="cap" style="left:0;right:0;top:100px;text-align:center;font-size:26px">listening day</div>
+  <div class="ttl" style="left:80px;top:1250px;font-size:120px"><span style="background:var(--w);padding:6px 20px 12px">聴きくらべ会</span></div>
+  <div class="cap box" style="left:100px;top:1420px;font-size:30px">好きな一台を見つける午後</div>
+  <div class="cap" style="left:0;right:0;top:1760px;text-align:center;font-size:30px">5.17 SUN　13:00 — 18:00</div>
+  <div class="cap" style="left:0;right:0;top:1820px;text-align:center;font-size:21px">駅前ビル二階の貸し会議室　出入り自由</div>
+</section>
+
+
+
+<script>
+// 図形の部品（SVG の文字列を返す）。座標は窓の中
+let seed = 3; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const C = {cy:'#14CDFB', cy2:'#14FDFF', bl:'#0A74F5', ul:'#0633D6', lime:'#ECFF08', w:'#FEFFFF'};
+// 縁のぎざぎざした網点の塊：丸い点の格子を、揺れた輪郭の中だけ描く
+function blob(cx, cy, r, col, p = 15, dot = .36) {
+  const k = 7, ph = [...Array(k)].map(() => rnd() * 6.28), am = [...Array(k)].map(() => .06 + rnd() * .1);
+  const R = a => r * (1 + ph.reduce((s, q, i) => s + Math.sin(a * (i + 2) + q) * am[i] * .5, 0));
+  let s = '';
+  for (let y = cy - r * 1.4; y < cy + r * 1.4; y += p) for (let x = cx - r * 1.4; x < cx + r * 1.4; x += p) {
+    const xx = x + ((Math.round((y - cy) / p) % 2) ? p / 2 : 0), d = Math.hypot(xx - cx, y - cy), a = Math.atan2(y - cy, xx - cx);
+    if (d < R(a)) s += `<circle cx="${xx.toFixed(1)}" cy="${y.toFixed(1)}" r="${(p * dot).toFixed(1)}"/>`;
+  }
+  return `<g fill="${col}">${s}</g>`;
+}
+// 四角の網点の面
+function sqdots(x, y, w, h, col, p = 14, f = .5) {
+  let s = ''; for (let j = 0; j < h; j += p) for (let i = 0; i < w; i += p) s += `<rect x="${x + i}" y="${y + j}" width="${p * f}" height="${p * f}"/>`;
+  return `<g fill="${col}">${s}</g>`;
+}
+// 等角の箱
+function cube(x, y, s, rot = 0) {
+  const h = s * .5, top = `M${x} ${y - h}L${x + s * .87} ${y}L${x} ${y + h}L${x - s * .87} ${y}Z`;
+  const l = `M${x - s * .87} ${y}L${x} ${y + h}L${x} ${y + h + s}L${x - s * .87} ${y + s}Z`, r = `M${x + s * .87} ${y}L${x} ${y + h}L${x} ${y + h + s}L${x + s * .87} ${y + s}Z`;
+  return `<g transform="rotate(${rot} ${x} ${y})"><path d="${top}" fill="${C.cy2}"/><path d="${l}" fill="${C.cy}"/><path d="${r}" fill="${C.bl}"/></g>`;
+}
+const band = (x1, y1, x2, y2, w, col) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${col}" stroke-width="${w}"/>`;
+// 二列の点線
+function dotline(x1, y1, x2, y2, col, r = 6, gap = 22) {
+  const L = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / L, uy = (y2 - y1) / L; let s = '';
+  for (let t = 0; t < L; t += gap) for (const o of [-1, 1]) s += `<circle cx="${(x1 + ux * t - uy * o * gap * .45 + (o > 0 ? ux * gap / 2 : 0)).toFixed(1)}" cy="${(y1 + uy * t + ux * o * gap * .45 + (o > 0 ? uy * gap / 2 : 0)).toFixed(1)}" r="${r}"/>`;
+  return `<g fill="${col}">${s}</g>`;
+}
+const ring = (x, y, rx, ry, w, col, rot = 0) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="none" stroke="${col}" stroke-width="${w}" transform="rotate(${rot} ${x} ${y})"/>`;
+const ball = (x, y, r, col = C.cy2) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${col}"/>`;
+const tri = (x, y, s, col, rot = 0) => `<path d="M${x} ${y - s}L${x + s * .87} ${y + s / 2}L${x - s * .87} ${y + s / 2}Z" fill="${col}" transform="rotate(${rot} ${x} ${y})"/>`;
+const chev = (x, y, s, w, col) => `<path d="M${x - s} ${y + s * .6}L${x} ${y - s * .4}L${x + s} ${y + s * .6}" fill="none" stroke="${col}" stroke-width="${w}"/>`;
+const set = (id, s) => document.getElementById(id).innerHTML = s;
+
+// A：右側へ図形を寄せ、字の後ろは空ける
+set('dA',
+  band(1180, -60, 1980, 760, 110, C.cy) + band(1060, -60, 1900, 820, 10, C.bl) +
+  dotline(1400, 470, 1720, 800, C.ul, 6, 24) +
+  blob(1760, 130, 120, C.bl) + blob(1560, 700, 96, C.bl, 14) +
+  cube(1330, 70, 46, 0) + cube(1820, 520, 36, 0) +
+  ring(1010, 120, 40, 40, 9, C.cy) + ball(1460, 40, 26, C.cy2) + tri(1690, 330, 16, C.cy) +
+  `<g opacity=".9">${ring(440, 330, 330, 330, 2, C.cy)}${ring(440, 330, 380, 380, 1.5, C.cy)}</g>`
+);
+// C：左の大きな円＋人影、右下に網点の塊、右上に点線と箱
+seed = 11;
+set('dC',
+  blob(930, 650, 140, C.bl, 15) + sqdots(40, 600, 200, 200, C.ul, 14, .45) +
+  dotline(720, 40, 1060, 330, C.ul, 5, 20) + cube(980, 90, 40) + ring(170, 120, 44, 44, 9, C.cy) + tri(560, 760, 18, C.cy)
+);
+// E：四隅と端に図形、中央の字の回りは空ける
+seed = 21;
+set('dE',
+  band(-80, 560, 520, -40, 120, C.cy) + band(-60, 700, 640, -20, 10, C.bl) + band(1460, 880, 2020, 300, 120, C.cy) + band(1360, 860, 2000, 200, 10, C.bl) +
+  blob(150, 150, 120, C.bl) + blob(360, 690, 120, C.bl, 15) + blob(1610, 120, 100, C.cy, 14) + blob(1780, 640, 110, C.bl) + blob(740, 90, 60, C.bl, 13) + blob(1240, 760, 56, C.cy, 13) +
+  dotline(520, 720, 860, 820, C.ul, 5, 20) + dotline(1100, 30, 1420, 160, C.ul, 5, 20) +
+  cube(300, 330, 54, 0) + cube(1560, 360, 44, 0) + cube(980, 720, 34, 0) +
+  ring(1360, 130, 48, 64, 11, C.cy, 20) + ring(600, 690, 38, 50, 10, C.cy, -15) +
+  ball(560, 160, 34, C.cy2) + ball(1680, 760, 34, C.cy2) + ball(80, 420, 20, C.cy2) +
+  tri(1230, 220, 18, C.cy, 20) + tri(450, 470, 16, C.cy2, -10) + tri(1880, 420, 16, C.cy, 40) +
+  chev(960, 800, 80, 22, C.cy)
+);
+// F：同心円と照準線の上に写真機
+seed = 31;
+{
+  const cx = 540, cy = 540; let rings = '';
+  for (let i = 0; i < 6; i++) rings += ring(cx, cy, 130 + i * 70, 130 + i * 70, i % 2 ? 1.5 : 3, i < 3 ? C.cy : C.bl);
+  set('dF',
+    `<circle cx="${cx}" cy="${cy}" r="430" fill="#E8FAFF"/>` + rings +
+    `<circle cx="820" cy="250" r="190" fill="${C.ul}"/>` + sqdots(700, 140, 240, 240, '#FEFFFF', 12, .35) +
+    blob(220, 360, 140, C.bl, 15) + blob(860, 640, 110, C.cy, 14) +
+    band(0, cy, 1080, cy, 1.5, C.bl) + band(cx, 0, cx, 1026, 1.5, C.bl) + band(40, 1000, 1040, 80, 1.2, C.bl) +
+    band(0, 880, 260, 880, 12, C.cy) + band(0, 912, 180, 912, 6, C.cy) + band(820, 980, 1080, 980, 12, C.cy)
+  );
+}
+// G：黄緑の斜め帯と網点、立体の図形
+seed = 41;
+set('dG',
+  band(-200, 980, 1300, 120, 170, C.lime) + band(-200, 1180, 1300, 320, 14, C.lime) +
+  blob(140, 160, 120, C.bl, 15) + blob(940, 200, 100, C.lime, 15, .4) + blob(150, 820, 110, C.cy, 14) + blob(950, 860, 120, C.lime, 15, .4) +
+  dotline(560, 0, 1080, 380, C.ul, 5, 20) + dotline(0, 1050, 300, 1300, C.ul, 5, 20) +
+  cube(130, 560, 50) + cube(990, 1130, 40) + ring(860, 540, 40, 56, 10, C.cy, 20) + ball(330, 70, 26, C.cy2) + ball(940, 1400, 30, C.cy2) + tri(240, 1000, 18, C.bl)
+);
+</script>
+<script src="../tools/base.js"></script>

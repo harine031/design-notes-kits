@@ -1,0 +1,214 @@
+{
+ "format": "mystyle-dist/1",
+ "kind": "MyDesignStyle",
+ "style_id": "ds-0011",
+ "name": "青の網点図形コラージュ",
+ "name_en": "Blue Halftone Collage",
+ "version": "1.0.0",
+ "created": "2026-12-06",
+ "status": "tested",
+ "entry": "README.md",
+ "spec": "STYLE.md",
+ "prompts": "PROMPTS.md",
+ "license": "CC-BY-4.0 (fonts excluded)",
+ "examples": [
+  "examples/A_thumb_drum_reference.png",
+  "examples/C_sns_skate_reference.png",
+  "examples/E_banner_openclub_graphic_reference.png",
+  "examples/F_poster_photowalk_reference.png",
+  "examples/G_story_headphones_reference.png"
+ ],
+ "design": [
+  "examples/design.html"
+ ],
+ "tools": {
+  "prep": "tools/prep.py",
+  "render": "tools/render.py",
+  "check": "tools/check.py"
+ },
+ "requires": [
+  "python>=3.9",
+  "pillow",
+  "numpy",
+  "scipy",
+  "Chrome / Edge / Chromium（書き出し）"
+ ],
+ "summary": "白地に水色・青・蛍光の黄緑の図形と網点を飛ばし、同じ人物を淡色・影絵・単色の影に作り替えて、斜めの細いゴシックを添える。",
+ "files": [
+  {
+   "path": "examples/A_thumb_drum_reference.png",
+   "bytes": 848733,
+   "sha256": "d41551f2471b1d350828985354434565edbe75e07a4c6ad9ea2405b471f074ba"
+  },
+  {
+   "path": "examples/art/a2.png",
+   "bytes": 1199291,
+   "sha256": "8c38fb6bb050643bdf73eb299bfdd3bed8bef00c81d94aef10372fe48a488f4b"
+  },
+  {
+   "path": "examples/art/c1.png",
+   "bytes": 896506,
+   "sha256": "3f3519c0f5518900b4b3d6524aca12bdfa1e7134d399a300294514f64caffb0c"
+  },
+  {
+   "path": "examples/art/f1.png",
+   "bytes": 893295,
+   "sha256": "1414850ffc0f82fff3f04ae1b8699318b103933c7ca5a7d255e4f396d63d6922"
+  },
+  {
+   "path": "examples/art/f2.png",
+   "bytes": 464650,
+   "sha256": "0b4f42a601ca5b92abd8fcfbee3ebc248ec1cc5661bd127ac59ecc0b008dc38e"
+  },
+  {
+   "path": "examples/C_sns_skate_reference.png",
+   "bytes": 117447,
+   "sha256": "30b7431472709aebf9f92c8a806526fed223f669e2de077a2eb9e5c6b6f79a70"
+  },
+  {
+   "path": "examples/design.html",
+   "bytes": 12521,
+   "sha256": "8d8cb1f3ac52c4e0bff1ba2b977007590186fa7f0dcff66b59805186a735f420"
+  },
+  {
+   "path": "examples/E_banner_openclub_graphic_reference.png",
+   "bytes": 148436,
+   "sha256": "d2c1ad76064b182a206289b453380637dfbea458b3233e3f2d8b9af1ca62320d"
+  },
+  {
+   "path": "examples/F_poster_photowalk_reference.png",
+   "bytes": 268175,
+   "sha256": "db3020730a5d6b534f5c2b803e2c245aca9b3dd3133fadc0c4c3f2f8856c2058"
+  },
+  {
+   "path": "examples/g/a_drum.png",
+   "bytes": 895199,
+   "sha256": "7ab1e96f8e9e3e2691399694bc10bc9a0e10db2f2444b65f04045601937d4d2e"
+  },
+  {
+   "path": "examples/g/a_shadow.png",
+   "bytes": 25979,
+   "sha256": "801ea427e3b9913f43b09068173fa3722c286480238e437711c99cb22fd4ebfd"
+  },
+  {
+   "path": "examples/g/c_shadow.png",
+   "bytes": 14948,
+   "sha256": "bb081a702abdac7776cacbccbfcbea7c58a4ec966c73fd96846745a06d595bd5"
+  },
+  {
+   "path": "examples/g/c_sil.png",
+   "bytes": 22915,
+   "sha256": "065329ca42ab3fc222046e4696d4e30abfcbccc61b3d373384cfdba09ec2effb"
+  },
+  {
+   "path": "examples/g/f_cam.png",
+   "bytes": 178488,
+   "sha256": "60a65571e6978985c08e946a1dfc248d5d053cb1c299f7a07f07990390c28dc9"
+  },
+  {
+   "path": "examples/g/g_hp.png",
+   "bytes": 182662,
+   "sha256": "c3217354c2f2dfd01a6663292557a720d288ee7d4db27d947d61491085f09538"
+  },
+  {
+   "path": "examples/G_story_headphones_reference.png",
+   "bytes": 293349,
+   "sha256": "b83dfdeb09e419477b03c3eb2e7311283585d8b5610b4f3120710ee2cac265c5"
+  },
+  {
+   "path": "fonts/montserrat-300.ttf",
+   "bytes": 242068,
+   "sha256": "e0feb97ab7fdca79ccdfcc7df7b629f86705e33b7687b7463b388b003ffef865"
+  },
+  {
+   "path": "fonts/montserrat-500.ttf",
+   "bytes": 243180,
+   "sha256": "421f26b23e2be6b98373d32acd3cb2897b154d4bf0a77d26534ce476e4cbed53"
+  },
+  {
+   "path": "fonts/montserrat-600.ttf",
+   "bytes": 243816,
+   "sha256": "f227901ef48ac4d1fe4cc6ed0dbce99e6b38969babe5e05da2dfb33521b02944"
+  },
+  {
+   "path": "fonts/montserrat-700.ttf",
+   "bytes": 244468,
+   "sha256": "c8289a870d238aa042bdfd09364fe6dea524bcd1ea485341878d8c75a32ab444"
+  },
+  {
+   "path": "fonts/montserrat-800.ttf",
+   "bytes": 244868,
+   "sha256": "6e41d252cfde874e1c4680fa68d35b66c44881b15d0b3fe31775e9e3646f1837"
+  },
+  {
+   "path": "fonts/montserrat-900.ttf",
+   "bytes": 257552,
+   "sha256": "79468c1163c13d089fa7649c9035be262dce2572625b20b77bd6c6e20dc914b6"
+  },
+  {
+   "path": "fonts/OFL_Montserrat.txt",
+   "bytes": 4486,
+   "sha256": "f604d5488a39d67682b13323570d68adbaa72843f242699c2f5a776e2e035f5c"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 1113,
+   "sha256": "e3b2ff2cb4cad002480dfc860cee11156c8c8947a26c8aa6584194ad9393412d"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1482,
+   "sha256": "1cf2efb4ea22925aef2b8a8b8eb1e3cc9aaf1e3178b312eaba5adfbc4a6a9d2e"
+  },
+  {
+   "path": "PROMPTS.md",
+   "bytes": 2841,
+   "sha256": "84e9b301294cd9ef124a2486edf67918cb13316f46ee4df8a76b86828f6b305a"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4684,
+   "sha256": "b2c7ad33b06bfbdd417dd9d33f09f4a503826571d2d1254e5f0fa64c9c2ea3fe"
+  },
+  {
+   "path": "STYLE.md",
+   "bytes": 5149,
+   "sha256": "a5a2ed7ff2dd752f3e7f86dd72943a83adc31cf2dffdec0c7d927647b196b469"
+  },
+  {
+   "path": "tools/base.css",
+   "bytes": 958,
+   "sha256": "8aa7c3b2841187028dd70fe38fd343cb8969bb0ff3ea22b1bc905518f58b9464"
+  },
+  {
+   "path": "tools/base.js",
+   "bytes": 941,
+   "sha256": "74f4e6b40866df031b8b0e7bb5c35938626cfd0cac6d5863e9952cd598b24c58"
+  },
+  {
+   "path": "tools/check.json",
+   "bytes": 468,
+   "sha256": "3caa0030b6e26c5982c489d01a1c59e33b5816c189fc1e4a6a6f1d3fe58170f6"
+  },
+  {
+   "path": "tools/check.py",
+   "bytes": 3107,
+   "sha256": "2149a8af64583382b98c2c748d3b76e798e841303495188f42d92484344dfaae"
+  },
+  {
+   "path": "tools/imgtools.py",
+   "bytes": 5257,
+   "sha256": "8d79f420ece444335d02876ffdff0c59548a4d710d99a8033c233f8c46e1ced0"
+  },
+  {
+   "path": "tools/prep.py",
+   "bytes": 4878,
+   "sha256": "cb62076245a955e3da0ad6c1b74668aba447e7e23d31c0d0808a28e9a06ff427"
+  },
+  {
+   "path": "tools/render.py",
+   "bytes": 4941,
+   "sha256": "22c7f1a2f0a9bc689dc0a543732b803d4176758c37c1ee8ad755b167e99f0ce0"
+  }
+ ]
+}

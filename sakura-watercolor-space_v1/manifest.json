@@ -1,0 +1,191 @@
+{
+ "format": "mystyle-dist/1",
+ "kind": "MyDesignStyle",
+ "style_id": "ds-0012",
+ "name": "桜色の水彩余白",
+ "name_en": "Sakura Watercolor Space",
+ "version": "1.0.0",
+ "created": "2026-12-06",
+ "status": "tested",
+ "entry": "README.md",
+ "spec": "STYLE.md",
+ "prompts": "PROMPTS.md",
+ "license": "CC-BY-4.0 (fonts excluded)",
+ "examples": [
+  "examples/A_thumb_letter_reference.png",
+  "examples/B_poster_exhibit_reference.png",
+  "examples/C_sns_sweets_reference.png",
+  "examples/D_story_newtown_reference.png",
+  "examples/E_banner_library_graphic_reference.png"
+ ],
+ "design": [
+  "examples/design.html"
+ ],
+ "tools": {
+  "assets": [
+   "tools/assets.py"
+  ],
+  "render": "tools/render.py",
+  "check": "tools/check.py"
+ },
+ "requires": [
+  "python>=3.9",
+  "pillow",
+  "numpy",
+  "scipy",
+  "Chrome / Edge / Chromium（書き出し）"
+ ],
+ "summary": "藤色と薄桃に寄せた淡い水彩の絵を、にじみの形で白地に現し、濃い赤紫の明朝を一行だけ置く。",
+ "files": [
+  {
+   "path": "examples/A_thumb_letter_reference.png",
+   "bytes": 2199010,
+   "sha256": "9132ff3b64ebefadda8bf0c314eb55cc7584b19eb01013d6492505e4a152a58c"
+  },
+  {
+   "path": "examples/art/a1.png",
+   "bytes": 1804799,
+   "sha256": "c37e4649862d424f5145c3bd7a38cf4c052954fc2e2b34df6195217d78e8b84a"
+  },
+  {
+   "path": "examples/art/a1_f.png",
+   "bytes": 2670221,
+   "sha256": "717b1aa47b50936f9d16955313db6f5626529f0c0f21fa33871bcd93b1f024be"
+  },
+  {
+   "path": "examples/art/b1.png",
+   "bytes": 1908518,
+   "sha256": "fc1a505e8d6bd1049a150b48f33a4832a70eb11352ea677e8e978e3e0ec42ff7"
+  },
+  {
+   "path": "examples/art/b1_w.png",
+   "bytes": 1261532,
+   "sha256": "2ef8c4f14af287e68fe69d3dbbe5498620003fbb12402c8bc67d0132102cf64a"
+  },
+  {
+   "path": "examples/art/c_wash.png",
+   "bytes": 208341,
+   "sha256": "a8dad6526b5a34285fb69759561f5aa60121e0bd669b3edd60763b01f6e85403"
+  },
+  {
+   "path": "examples/art/d1.png",
+   "bytes": 1948239,
+   "sha256": "e88d1dffbc188212c334d94387ecb0c4272ddb10c2955f250bf4c25c395d83d9"
+  },
+  {
+   "path": "examples/art/d1_f.png",
+   "bytes": 2665738,
+   "sha256": "b8981f35413d69c363e12a78c0a6862dcc76fe92c2a5bfb226d03ddb64c057a0"
+  },
+  {
+   "path": "examples/art/e_win.png",
+   "bytes": 325896,
+   "sha256": "7e65890d208f1a3a684d261003b7196c69e3fde16cf8eefa2a55749973867bf9"
+  },
+  {
+   "path": "examples/art/x1.png",
+   "bytes": 1749102,
+   "sha256": "6b0f72f3ca5ed606e0ec063e7a83051b9e32c774d8ffcf7114ad21de74f23e2c"
+  },
+  {
+   "path": "examples/B_poster_exhibit_reference.png",
+   "bytes": 1312289,
+   "sha256": "a7fe9bd171f71fed6887c982bf7379434210b8f90fc804206cbafd4620051325"
+  },
+  {
+   "path": "examples/C_sns_sweets_reference.png",
+   "bytes": 244557,
+   "sha256": "847b95c8273d905d6f51f37de85e6f998e828da49a1f90bb16d8c71ec6205c56"
+  },
+  {
+   "path": "examples/D_story_newtown_reference.png",
+   "bytes": 2686837,
+   "sha256": "724bd69d3819565b5d75ec57d331d814f13169035576d874f869fb5265896523"
+  },
+  {
+   "path": "examples/design.html",
+   "bytes": 5044,
+   "sha256": "337b83d617be85bdcb691883a302b9080524bdb3ac5ee19d0fa3f8e5f1053546"
+  },
+  {
+   "path": "examples/E_banner_library_graphic_reference.png",
+   "bytes": 373450,
+   "sha256": "760a321d8ba6d068110fb75193ad26a0317dd45bafde3f423b4fc9444fcd73a7"
+  },
+  {
+   "path": "fonts/NotoSansJP-VF.ttf",
+   "bytes": 9590844,
+   "sha256": "5113756f8a3b5d01b2211025e267c50121e3b36f465b7bbaf3cdaf4c3430bfd0"
+  },
+  {
+   "path": "fonts/NotoSerifJP-VF.ttf",
+   "bytes": 13577804,
+   "sha256": "b7e0d299a21bd2009eff27aca5e9508c75ab494de222f96bd0bbe355a8d8ced5"
+  },
+  {
+   "path": "fonts/OFL_NotoSansJP.txt",
+   "bytes": 4475,
+   "sha256": "ddf09c1bffa9f37a044e488dce36d28603591e82f45b3f9557ed5d1221b36329"
+  },
+  {
+   "path": "fonts/OFL_NotoSerifJP.txt",
+   "bytes": 4441,
+   "sha256": "5521685780c67f7df2e0c7cfd425d9636ad9458efbb24acf6e2acf2a19a5e978"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 1290,
+   "sha256": "05cdd1956ed80a51f3fb35ac7e8044ce79ea8af5859318bbfcc655cd77c2c583"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1482,
+   "sha256": "1cf2efb4ea22925aef2b8a8b8eb1e3cc9aaf1e3178b312eaba5adfbc4a6a9d2e"
+  },
+  {
+   "path": "PROMPTS.md",
+   "bytes": 3919,
+   "sha256": "460aa020fbb3fbcad4497fed360d7c6ee0410f64e5db807cf9fd600319742a41"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4615,
+   "sha256": "599d5c72f05e18a1fcac55a0f3a4ee71b199c9810d5f2a5a51ef490b87826b09"
+  },
+  {
+   "path": "STYLE.md",
+   "bytes": 5544,
+   "sha256": "8e841e485b301ae59afc7e56236cff94cc092cb2eb1e392db41e104a88f01ada"
+  },
+  {
+   "path": "tools/assets.py",
+   "bytes": 4653,
+   "sha256": "f691fb02c8c3d803b9458a015cf24bea6d493fd973cf34f49389b067e6837cb3"
+  },
+  {
+   "path": "tools/base_mv.css",
+   "bytes": 1246,
+   "sha256": "87ad6f2db83b151cdb43534afb4197c0b1cde240745f4f7afd8644c61dbde769"
+  },
+  {
+   "path": "tools/base_mv.js",
+   "bytes": 1076,
+   "sha256": "1ae403c1544f3ed3fe727fc8f7ae8f721953d128a4aa36adaf6a49357d176761"
+  },
+  {
+   "path": "tools/check.json",
+   "bytes": 439,
+   "sha256": "dc945de4ca2b2108c1b5cff7f8b02d2125c56ee21201082a0c62c3f30cb565d7"
+  },
+  {
+   "path": "tools/check.py",
+   "bytes": 3107,
+   "sha256": "2149a8af64583382b98c2c748d3b76e798e841303495188f42d92484344dfaae"
+  },
+  {
+   "path": "tools/render.py",
+   "bytes": 5081,
+   "sha256": "ecb54bfb23701d76735a266c38dc63f121bb229e39c9d4c6d256cb81e9ec410a"
+  }
+ ]
+}

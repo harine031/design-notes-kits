@@ -1,0 +1,90 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>巨大明朝のモノクロ（見本）</title>
+<link rel="stylesheet" href="../tools/base.css">
+<style>
+/* ds-0007 巨大明朝のモノクロ：魚眼の線画の空間に、画面を超える細い明朝と、黒い短冊の豆粒の縦書き。中間の大きさを作らない */
+:root{--ink:#0E0A0C;--paper:#FAF9F8;--mag:#D14ABC}
+.big{font:300 100px/1 nserif;letter-spacing:0;white-space:nowrap}
+.strip{writing-mode:vertical-rl;white-space:nowrap;background:var(--ink);color:var(--paper);font:400 30px/1 nserif;letter-spacing:.22em;padding:22px 13px}
+.tag{background:var(--ink);color:var(--paper);font:400 26px/1 nserif;letter-spacing:.34em;padding:13px 10px 13px 20px;white-space:nowrap}
+.tag.w{background:var(--paper);color:var(--ink)}
+.scan{background:repeating-linear-gradient(to bottom,rgba(0,0,0,.28) 0 2px,transparent 2px 5px);mix-blend-mode:multiply}
+</style>
+
+<!-- A サムネ：深夜の散歩配信「夜間散歩」 魚眼通路 -->
+<section class="bd" data-b="A" data-w="1920" data-h="1080" data-name="thumb_nightwalk" style="background:var(--ink)">
+  <img class="full" src="g/a_bg.jpg">
+  <div class="full" style="background:radial-gradient(ellipse 70% 80% at 50% 50%,transparent 55%,rgba(14,10,12,.75))"></div>
+  <img style="left:880px;top:-40px;width:1060px" src="g/a_ch.png">
+  <!-- 逆の角度の黒帯2本。題は帯から上下にはみ出すほど大きく -->
+  <div style="left:-80px;top:150px;width:1180px;height:250px;background:var(--ink);transform:rotate(-7deg)"></div>
+  <div style="left:-60px;top:560px;width:1060px;height:250px;background:var(--ink);transform:rotate(5deg)"></div>
+  <div class="big" style="left:40px;top:70px;color:var(--paper);transform:rotate(-7deg);transform-origin:0 100%"><span data-fit="880">夜間</span></div>
+  <div class="big" style="left:120px;top:470px;color:var(--paper);transform:rotate(5deg);transform-origin:0 0"><span data-fit="860">散歩</span></div>
+  <div class="strip" style="left:1000px;top:320px;font-size:26px">だれもいない道を、選んで歩く</div>
+  <div class="strip" style="right:60px;top:560px;background:var(--paper);color:var(--ink);border:3px solid var(--ink);font-weight:600;font-size:40px;padding:24px 16px">深夜通行　足元注意</div>
+  <div class="tag" style="left:56px;bottom:56px">live:12.19 fri 25:00</div>
+</section>
+
+<!-- B ポスター：音の展示「残響を聴く展」 丸い魚眼の窓 -->
+<section class="bd" data-b="B" data-w="1080" data-h="1350" data-name="poster_echo" style="background:var(--ink)">
+  <div style="left:90px;top:265px;width:900px;height:900px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 2px var(--paper),0 0 0 14px var(--ink),0 0 0 15px rgba(250,249,248,.5)"><img src="g/b_win.jpg" style="position:absolute;left:-50px;top:-50px;width:1000px"></div>
+  <div class="big" style="left:24px;top:30px;color:#fff;mix-blend-mode:difference"><span data-fit="1032">残響を</span></div>
+  <div class="big" style="left:24px;top:1010px;color:#fff;mix-blend-mode:difference"><span data-fit="1032">聴く展</span></div>
+  <div class="strip" style="left:518px;top:560px;font-size:24px;padding:18px 11px">地下道の音を、集めました</div>
+  <div class="tag" style="right:30px;top:760px;font-size:22px">sound:2.13 — 2.22</div>
+  <div class="tag w" style="right:30px;top:818px;font-size:20px">旧まるや地下通路　入場無料</div>
+</section>
+
+<!-- C SNS：朝番組「始発」 白黒の巨大字 -->
+<section class="bd" data-b="C" data-w="1080" data-h="1080" data-name="sns_firsttrain" style="background:var(--paper)">
+  <div class="big" style="right:-6px;top:-34px;color:var(--ink);writing-mode:vertical-rl;font-size:540px;line-height:1;letter-spacing:-.04em">始発</div>
+  <img style="left:-130px;top:120px;width:860px" src="g/c_ch.png">
+  <div class="strip" style="left:648px;top:90px;font-size:26px">を待つ、眠れない人のための朝番組</div>
+  <div style="left:56px;top:56px;font:500 15px/1 mont;letter-spacing:.5em;color:var(--ink)">FIRST TRAIN</div>
+  <div style="left:56px;top:82px;width:120px;height:2px;background:var(--ink)"></div>
+  <div class="tag" style="left:56px;bottom:56px">radio:土曜 05:12</div>
+</section>
+
+<!-- D ストーリー：配信「まだ帰らない」 走査線と色ずれ -->
+<section class="bd" data-b="D" data-w="1080" data-h="1920" data-name="story_lasttrain" style="background:var(--ink)">
+  <img class="full" src="g/d_bg.jpg" style="filter:contrast(1.05)">
+  <img class="full" src="g/d_bg.jpg" style="mix-blend-mode:screen;opacity:.5;filter:sepia(1) hue-rotate(290deg) saturate(3);transform:translateX(-7px)">
+  <img class="full" src="g/d_bg.jpg" style="mix-blend-mode:screen;opacity:.35;filter:sepia(1) hue-rotate(150deg) saturate(3);transform:translateX(7px)">
+  <div class="full" style="background:radial-gradient(ellipse 62% 56% at 50% 52%,transparent 50%,var(--ink) 100%)"></div>
+  <div class="full scan"></div>
+  <div class="big" style="right:30px;top:50px;color:var(--paper);writing-mode:vertical-rl;font-size:400px;line-height:1.02;letter-spacing:-.02em;text-shadow:0 0 30px rgba(14,10,12,.9)">まだ<br>帰らない</div>
+  <div class="strip" style="left:60px;top:80px;font-size:24px;padding:18px 11px">終電を見送ってから、始める</div>
+  <div class="tag" style="left:50px;bottom:170px;font-size:24px">live:終電のあと</div>
+  <div class="tag w" style="left:50px;bottom:112px;font-size:22px">2月27日(金) 24:40</div>
+  <div class="tag" style="left:50px;bottom:54px;font-size:22px">channel:よあけ放送室</div>
+</section>
+
+<!-- E 横長告知（絵無し）：朗読公演「静寂」 二文字で画面を埋める -->
+<section class="bd" data-b="E" data-w="1920" data-h="1080" data-name="banner_silence_graphic" style="background:var(--ink)">
+  <canvas id="grain" class="full" width="1920" height="1080"></canvas>
+  <div class="full" style="background:radial-gradient(ellipse 22% 70% at 50% 46%,rgba(250,249,248,.38),transparent 70%)"></div>
+  <div class="big" style="left:-40px;top:-60px;color:var(--paper);font-size:1180px;line-height:1;letter-spacing:-.06em">静寂</div>
+  <div class="strip" style="left:942px;top:300px;font-size:28px">朗読と、ことばのない十分間</div>
+  <div class="tag w" style="left:56px;bottom:56px">朗読公演　3月14日(土) 19時</div>
+  <div class="tag w" style="right:56px;bottom:56px">place:北町小劇場</div>
+  <div class="tag" style="right:56px;top:56px;font-size:22px;border:1px solid var(--paper)">全席自由　二千円</div>
+</section>
+
+
+
+<script>
+window.after = async () => {
+  const cv = document.getElementById('grain'); if (!cv) return;
+  const g = cv.getContext('2d'), W = cv.width, H = cv.height, d = g.createImageData(W, H);
+  let s = 11; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  // 横に流れるざらつき（行ごとに明るさが揺れる走査のむら）
+  for (let y = 0; y < H; y++) {
+    const row = 18 + r() * 22;
+    for (let x = 0; x < W; x++) { const i = (y * W + x) * 4, v = row + (r() - .5) * 30; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; }
+  }
+  g.putImageData(d, 0, 0);
+};
+</script>
+<script src="../tools/base.js"></script>

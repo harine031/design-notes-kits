@@ -1,0 +1,204 @@
+{
+ "format": "mystyle-dist/1",
+ "kind": "MyDesignStyle",
+ "style_id": "ds-0033",
+ "name": "原色版画と太明朝",
+ "name_en": "Primary Print Bold Mincho",
+ "version": "1.0.0",
+ "created": "2026-12-06",
+ "status": "tested",
+ "entry": "README.md",
+ "spec": "STYLE.md",
+ "prompts": "PROMPTS.md",
+ "license": "CC-BY-4.0 (fonts excluded)",
+ "examples": [
+  "examples/B_poster_rakugo_reference.png",
+  "examples/C_sns_specimen_reference.png",
+  "examples/D_story_photo_exhibit_reference.png",
+  "examples/E_banner_countdown_graphic_reference.png",
+  "examples/G_poster_jellyreading_reference.png"
+ ],
+ "design": [
+  "examples/design.html"
+ ],
+ "tools": {
+  "prep": "tools/prep.py",
+  "render": "tools/render.py",
+  "check": "tools/check.py"
+ },
+ "requires": [
+  "python>=3.9",
+  "pillow",
+  "numpy",
+  "scipy",
+  "Chrome / Edge / Chromium（書き出し）"
+ ],
+ "summary": "墨の線画を土台に、紙と版の色を場面ごとに一組だけ差し替え、コマ枠と丸札と読み仮名付きの明朝で紙面そのものを画面にする。",
+ "files": [
+  {
+   "path": "examples/art/b.png",
+   "bytes": 1468602,
+   "sha256": "aaf985d6fb7e5aadccbf285190d04c6652f4945aedba284629bacf60000328ad"
+  },
+  {
+   "path": "examples/art/d.png",
+   "bytes": 550935,
+   "sha256": "dc9007daee68cd4fc50f8b7cb1aecc1bfa0109a86883c82c9ce15511199dc953"
+  },
+  {
+   "path": "examples/art/j.png",
+   "bytes": 858456,
+   "sha256": "fe3b2628c8b410fe64187bb95ee84d27a4d27b8df076f8c0a9e48bc4c4871960"
+  },
+  {
+   "path": "examples/art/k.png",
+   "bytes": 843331,
+   "sha256": "daabb8b6a67534a5e6363e6b73f29c8270add8b71e230ed579fafecc12ad42be"
+  },
+  {
+   "path": "examples/art/nx.png",
+   "bytes": 768463,
+   "sha256": "8fb4b57b66cecb62b810e992d28f71b723ded9d5d0b77f09fb79b2a8113f8895"
+  },
+  {
+   "path": "examples/B_poster_rakugo_reference.png",
+   "bytes": 993829,
+   "sha256": "ccc26257ab628ffbf8934ada8a3f3337ac8bf5f81b760b50e8271ed1e18008d1"
+  },
+  {
+   "path": "examples/C_sns_specimen_reference.png",
+   "bytes": 634378,
+   "sha256": "210576a38f870a35b92de3f6ed5007f8dbc99b9b7807a09dd45d73ffe1c8f709"
+  },
+  {
+   "path": "examples/D_story_photo_exhibit_reference.png",
+   "bytes": 1837812,
+   "sha256": "ac21b117864caa64ea40159cb6d187be27bdcad9c4575a9cc27a373522ddc472"
+  },
+  {
+   "path": "examples/design.html",
+   "bytes": 14376,
+   "sha256": "90cd68d078a8e4c01f5f264d63ac222df19c7239131a05d8ee1a56452630a4c3"
+  },
+  {
+   "path": "examples/E_banner_countdown_graphic_reference.png",
+   "bytes": 1540190,
+   "sha256": "0f18525c98bb95018c59eee8034e38f43e07c85285c62d5d89e9763f0148e602"
+  },
+  {
+   "path": "examples/g/b_paper.png",
+   "bytes": 1149606,
+   "sha256": "5d8b2774f43fa44d9e17dda6f4cc05f5b67af5ed8b5ced08603db5c9f8593d3e"
+  },
+  {
+   "path": "examples/g/c_angler.png",
+   "bytes": 673617,
+   "sha256": "46201218c72860d2a08e167dbc9450e354c05e600af7dff86b0689a47b51a251"
+  },
+  {
+   "path": "examples/g/c_jelly.png",
+   "bytes": 768607,
+   "sha256": "2994a6e83322228c62f504c6a0130325442e93923d6d057ca73fc544e07f8cd4"
+  },
+  {
+   "path": "examples/g/c_rex.png",
+   "bytes": 749124,
+   "sha256": "f9c197651cf9190fe5264d9526a56cd2895bc10b5c81c31d4600edd253b31ab1"
+  },
+  {
+   "path": "examples/g/d_girl.png",
+   "bytes": 554039,
+   "sha256": "597ae6b66282bd5ecdaadfa4b7aa4274851c295b3947365b10242e1930cb562a"
+  },
+  {
+   "path": "examples/g/d_sky.jpg",
+   "bytes": 365935,
+   "sha256": "40529554e072d12f047b7e142237f5dde8c328d2ded06996c3615126c32d8297"
+  },
+  {
+   "path": "examples/g/e_red.jpg",
+   "bytes": 281101,
+   "sha256": "6e97fb797bef7867b5ce9d7b99b3cb4160bd7b3f98197fe71f7c5c575bbe4965"
+  },
+  {
+   "path": "examples/g/g_jelly.png",
+   "bytes": 578563,
+   "sha256": "35a23beb10b56a6379c11d1ab659b9eaab5de752ef95e43b4ac14bf82f787e6b"
+  },
+  {
+   "path": "examples/G_poster_jellyreading_reference.png",
+   "bytes": 729706,
+   "sha256": "77dc297ca3297140689cbe410632102a0f157c315c161c3f6cf8920ce31fb1bb"
+  },
+  {
+   "path": "fonts/NotoSerifJP-VF.ttf",
+   "bytes": 13577804,
+   "sha256": "b7e0d299a21bd2009eff27aca5e9508c75ab494de222f96bd0bbe355a8d8ced5"
+  },
+  {
+   "path": "fonts/OFL_NotoSerifJP.txt",
+   "bytes": 4441,
+   "sha256": "5521685780c67f7df2e0c7cfd425d9636ad9458efbb24acf6e2acf2a19a5e978"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 506,
+   "sha256": "9136b5023c4ffd31c18e1e5cdd57882d5bcac41ac30d306b82c38669e86996b8"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1482,
+   "sha256": "1cf2efb4ea22925aef2b8a8b8eb1e3cc9aaf1e3178b312eaba5adfbc4a6a9d2e"
+  },
+  {
+   "path": "PROMPTS.md",
+   "bytes": 4553,
+   "sha256": "c9d49bb766b6c2a4f6b8865adac34ec0c4d68807e13f2e10731dc178516a5bf3"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4515,
+   "sha256": "c9c15bd6c5db2e75af2015cfd810a1e2015767d445a23fa77e146410c9c67ea4"
+  },
+  {
+   "path": "STYLE.md",
+   "bytes": 6174,
+   "sha256": "dfdcdff7c0f84266dbf8b030ffe127539656dcaa8696d7d98fe8318460160599"
+  },
+  {
+   "path": "tools/base.css",
+   "bytes": 529,
+   "sha256": "f4222b0db6cb0e3de736d89d4bf1732f128fe0e114bcf056755088275024d136"
+  },
+  {
+   "path": "tools/base.js",
+   "bytes": 941,
+   "sha256": "74f4e6b40866df031b8b0e7bb5c35938626cfd0cac6d5863e9952cd598b24c58"
+  },
+  {
+   "path": "tools/check.json",
+   "bytes": 514,
+   "sha256": "99c5c34e21151118b762b0e739da66a722fe94ee049ca3601900fc982f490ace"
+  },
+  {
+   "path": "tools/check.py",
+   "bytes": 3107,
+   "sha256": "2149a8af64583382b98c2c748d3b76e798e841303495188f42d92484344dfaae"
+  },
+  {
+   "path": "tools/imgtools.py",
+   "bytes": 5257,
+   "sha256": "8d79f420ece444335d02876ffdff0c59548a4d710d99a8033c233f8c46e1ced0"
+  },
+  {
+   "path": "tools/prep.py",
+   "bytes": 6645,
+   "sha256": "0bf83838e2886a7251db881fa89b1e77f7af41c71cd22f44ee7f67ddb5bce978"
+  },
+  {
+   "path": "tools/render.py",
+   "bytes": 4941,
+   "sha256": "22c7f1a2f0a9bc689dc0a543732b803d4176758c37c1ee8ad755b167e99f0ce0"
+  }
+ ]
+}

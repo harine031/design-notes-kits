@@ -1,0 +1,213 @@
+{
+ "format": "mystyle-dist/1",
+ "kind": "MyDesignStyle",
+ "style_id": "ds-0009",
+ "name": "群青の細明朝",
+ "name_en": "Ultramarine Thin Mincho",
+ "version": "1.0.0",
+ "created": "2026-12-06",
+ "status": "tested",
+ "entry": "README.md",
+ "spec": "STYLE.md",
+ "prompts": "PROMPTS.md",
+ "license": "CC-BY-4.0 (fonts excluded)",
+ "examples": [
+  "examples/A_thumb_reading_reference.png",
+  "examples/B_poster_deepsea_reference.png",
+  "examples/C_sns_fragrance_reference.png",
+  "examples/D_story_aquarium_reference.png",
+  "examples/E_banner_ferry_reference.png"
+ ],
+ "design": [
+  "examples/design.html"
+ ],
+ "tools": {
+  "prep": "tools/prep.py",
+  "render": "tools/render.py",
+  "check": "tools/check.py"
+ },
+ "requires": [
+  "python>=3.9",
+  "pillow",
+  "numpy",
+  "Chrome / Edge / Chromium（書き出し）"
+ ],
+ "summary": "一枚の水中の絵を群青と生成りで何通りにも作り替え、細い円と矢印の枠と、画面を超える細い明朝を重ねる。",
+ "files": [
+  {
+   "path": "examples/A_thumb_reading_reference.png",
+   "bytes": 2377987,
+   "sha256": "f67b3ba99e5608a9ef8af8b9885c8c75af3b3c43c6b567afb43c6c6ce404729c"
+  },
+  {
+   "path": "examples/art/a3.png",
+   "bytes": 1389682,
+   "sha256": "937fcbd060a1163df717e84a17e620d06a01f82fd98367c103719c619965febf"
+  },
+  {
+   "path": "examples/art/b1.png",
+   "bytes": 1461780,
+   "sha256": "ec45279b42bdb2ec97086f6e1e944e3f6759fcdf6def0d5c7c7f5dbf36e73625"
+  },
+  {
+   "path": "examples/art/c5.png",
+   "bytes": 1420285,
+   "sha256": "4d8dc5310485b34c13a6fe6ff67c253c00046194ceadab0c82a49978e6fc8aa8"
+  },
+  {
+   "path": "examples/art/d1.png",
+   "bytes": 1401793,
+   "sha256": "d241ce879fa4b6e892ef1700adeeed0f116568faa27bf70ab4eaa32365426c7c"
+  },
+  {
+   "path": "examples/B_poster_deepsea_reference.png",
+   "bytes": 1629798,
+   "sha256": "117252621c1111d93f9d8e87a298085918c796e2d099df14a8eab3bcabd10262"
+  },
+  {
+   "path": "examples/C_sns_fragrance_reference.png",
+   "bytes": 808700,
+   "sha256": "e3c4400c6bf6b782eef1521296994d15bcabe9c512975b49f45919fc4a750fe3"
+  },
+  {
+   "path": "examples/D_story_aquarium_reference.png",
+   "bytes": 803894,
+   "sha256": "2d3f300f8c0b1a73a07b122803d1336875d240c798f93a2541a0f83a38490cdb"
+  },
+  {
+   "path": "examples/design.html",
+   "bytes": 10818,
+   "sha256": "ab62ec25615cfa7b2df8f6dc6bd86f41eb0d23b6a8fe89cad85ade6185a56863"
+  },
+  {
+   "path": "examples/E_banner_ferry_reference.png",
+   "bytes": 210862,
+   "sha256": "c32242d103776adeee694a8e7b34218898494d4c855575c7bb5ffbee51746263"
+  },
+  {
+   "path": "examples/g/a_main.jpg",
+   "bytes": 518334,
+   "sha256": "731d7257bcc85bf1086bd78bfa1d1e184a243546646c71b70e3fa1cc630feb35"
+  },
+  {
+   "path": "examples/g/b_bg.jpg",
+   "bytes": 343805,
+   "sha256": "4cc31fe249470a076abc310c80a206121afc4cef6a75ff9568f20478e341f540"
+  },
+  {
+   "path": "examples/g/c_face.jpg",
+   "bytes": 268934,
+   "sha256": "6f766272d8e31aa418a1b0284212ffc149ab5f30ba1fe20ce22c8728846b5391"
+  },
+  {
+   "path": "examples/g/d_win.jpg",
+   "bytes": 174359,
+   "sha256": "6eccec149764601d8a8e0c11af8c90ccacc9828cf787663a49f563b5fed016dd"
+  },
+  {
+   "path": "fonts/montserrat-300.ttf",
+   "bytes": 242068,
+   "sha256": "e0feb97ab7fdca79ccdfcc7df7b629f86705e33b7687b7463b388b003ffef865"
+  },
+  {
+   "path": "fonts/montserrat-500.ttf",
+   "bytes": 243180,
+   "sha256": "421f26b23e2be6b98373d32acd3cb2897b154d4bf0a77d26534ce476e4cbed53"
+  },
+  {
+   "path": "fonts/montserrat-600.ttf",
+   "bytes": 243816,
+   "sha256": "f227901ef48ac4d1fe4cc6ed0dbce99e6b38969babe5e05da2dfb33521b02944"
+  },
+  {
+   "path": "fonts/montserrat-700.ttf",
+   "bytes": 244468,
+   "sha256": "c8289a870d238aa042bdfd09364fe6dea524bcd1ea485341878d8c75a32ab444"
+  },
+  {
+   "path": "fonts/montserrat-800.ttf",
+   "bytes": 244868,
+   "sha256": "6e41d252cfde874e1c4680fa68d35b66c44881b15d0b3fe31775e9e3646f1837"
+  },
+  {
+   "path": "fonts/montserrat-900.ttf",
+   "bytes": 257552,
+   "sha256": "79468c1163c13d089fa7649c9035be262dce2572625b20b77bd6c6e20dc914b6"
+  },
+  {
+   "path": "fonts/NotoSerifJP-VF.ttf",
+   "bytes": 13577804,
+   "sha256": "b7e0d299a21bd2009eff27aca5e9508c75ab494de222f96bd0bbe355a8d8ced5"
+  },
+  {
+   "path": "fonts/OFL_Montserrat.txt",
+   "bytes": 4486,
+   "sha256": "f604d5488a39d67682b13323570d68adbaa72843f242699c2f5a776e2e035f5c"
+  },
+  {
+   "path": "fonts/OFL_NotoSerifJP.txt",
+   "bytes": 4441,
+   "sha256": "5521685780c67f7df2e0c7cfd425d9636ad9458efbb24acf6e2acf2a19a5e978"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 779,
+   "sha256": "d4a063d24d3daaa5af574117dd1657eada1254acc2f46bf834556ec449cd8fee"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1482,
+   "sha256": "1cf2efb4ea22925aef2b8a8b8eb1e3cc9aaf1e3178b312eaba5adfbc4a6a9d2e"
+  },
+  {
+   "path": "PROMPTS.md",
+   "bytes": 3581,
+   "sha256": "1c25dfbfd5c442cdafdd24b6819381eae40045fe1fa37f31f09bada6df148e3d"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4459,
+   "sha256": "f4afd4b4e50cbe48c29010374f4d8329747fb6f01ed337dbeaf5581282d8a5e5"
+  },
+  {
+   "path": "STYLE.md",
+   "bytes": 5898,
+   "sha256": "6fec8d7b4e959473e8569ec939523451e40f3595c4f3f86eb03173e3c8f2bd9d"
+  },
+  {
+   "path": "tools/base.css",
+   "bytes": 1051,
+   "sha256": "6328c5b02941e11851de09e20379cd5f2bfc2d117a77a448efd3f9c06c2db234"
+  },
+  {
+   "path": "tools/base.js",
+   "bytes": 941,
+   "sha256": "74f4e6b40866df031b8b0e7bb5c35938626cfd0cac6d5863e9952cd598b24c58"
+  },
+  {
+   "path": "tools/check.json",
+   "bytes": 439,
+   "sha256": "fa227f2515d16b65fdbba53b9ec4d8f6d0b32c34f7839438d69b8d3bc9c8ad90"
+  },
+  {
+   "path": "tools/check.py",
+   "bytes": 3107,
+   "sha256": "2149a8af64583382b98c2c748d3b76e798e841303495188f42d92484344dfaae"
+  },
+  {
+   "path": "tools/imgtools.py",
+   "bytes": 5257,
+   "sha256": "8d79f420ece444335d02876ffdff0c59548a4d710d99a8033c233f8c46e1ced0"
+  },
+  {
+   "path": "tools/prep.py",
+   "bytes": 2406,
+   "sha256": "125b38ba50e77c7100717607ec76bdec30be55ce8e2849c53823ffb1a89b6fa9"
+  },
+  {
+   "path": "tools/render.py",
+   "bytes": 4941,
+   "sha256": "22c7f1a2f0a9bc689dc0a543732b803d4176758c37c1ee8ad755b167e99f0ce0"
+  }
+ ]
+}

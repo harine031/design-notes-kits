@@ -1,0 +1,324 @@
+{
+ "format": "mystyle-dist/1",
+ "kind": "MyDesignStyle",
+ "style_id": "ds-0017",
+ "name": "色面コマのステッカーポップ",
+ "name_en": "Color Panel Sticker Pop",
+ "version": "1.0.0",
+ "created": "2026-12-06",
+ "status": "tested",
+ "entry": "README.md",
+ "spec": "STYLE.md",
+ "prompts": "PROMPTS.md",
+ "license": "CC-BY-4.0 (fonts excluded)",
+ "examples": [
+  "examples/A_thumb_lazystream_reference.png",
+  "examples/C_sns_sleepycafe_reference.png",
+  "examples/E_banner_holiday_graphic_reference.png",
+  "examples/F_poster_sweets_reference.png",
+  "examples/G_thumb_midnight_snack_reference.png"
+ ],
+ "design": [
+  "examples/design.html",
+  "examples/design2.html"
+ ],
+ "tools": {
+  "prep": "tools/prep.py",
+  "assets": [
+   "tools/assets.py",
+   "tools/assets_add.py"
+  ],
+  "render": "tools/render.py",
+  "check": "tools/check.py"
+ },
+ "requires": [
+  "python>=3.9",
+  "pillow",
+  "numpy",
+  "scipy",
+  "Chrome / Edge / Chromium（書き出し）"
+ ],
+ "summary": "黄・桃・青・紫の平らな色面を場面ごとに丸ごと替え、太い黒線の切り抜きを影付きのシールのように重ね、画面を超える太いゴシックを置く。",
+ "files": [
+  {
+   "path": "examples/A_thumb_lazystream_reference.png",
+   "bytes": 955539,
+   "sha256": "8d319222236b047c76ff77ac68446f8b121b017137a7fac7acc2f0415e1fc85a"
+  },
+  {
+   "path": "examples/art/a1.png",
+   "bytes": 642478,
+   "sha256": "dca61550f9d60ea647333d5bd839acb4a4a1048cbb0d2ece44204576121ea272"
+  },
+  {
+   "path": "examples/art/a2.png",
+   "bytes": 439758,
+   "sha256": "7a4bd06d46045ee4c9aa06f95ecf6653a627aeaacc8bc3adf009565c8a6f36f2"
+  },
+  {
+   "path": "examples/art/b1.png",
+   "bytes": 572670,
+   "sha256": "4cb5935a11db255c3741d16954cc170d6d1971ba9adff74d38aa868771b00411"
+  },
+  {
+   "path": "examples/art/c1.png",
+   "bytes": 690351,
+   "sha256": "1d4415589c8cef7589f9befeb0da4c9e2a9b11b4e92677a6e166d4aa25ce2d21"
+  },
+  {
+   "path": "examples/art/c2.png",
+   "bytes": 633601,
+   "sha256": "5bc7c3f8c4a3617df2f29ca29d657e244f97d24f9997249cc601558ec86227ea"
+  },
+  {
+   "path": "examples/art/d3.png",
+   "bytes": 754002,
+   "sha256": "f2e66dc15db31ef1a41023ffeb6103f2a3327976a32519cbed08071ceab26eda"
+  },
+  {
+   "path": "examples/art/f1.png",
+   "bytes": 661372,
+   "sha256": "c38d5d440cffc9614727dee105117fd19f87529b1bdf8d9205fba50fc5bda446"
+  },
+  {
+   "path": "examples/art/f1_cut.png",
+   "bytes": 442258,
+   "sha256": "486e8be6706a7e768b1e854f18ec80fb33258c7bdae763e40c6bafcee66d8c6f"
+  },
+  {
+   "path": "examples/art/f2.png",
+   "bytes": 778575,
+   "sha256": "9e9ed2d2d60bb69ab8914801e2c87be3f832d85153aab54f556d882f048468ae"
+  },
+  {
+   "path": "examples/art/f2_cut.png",
+   "bytes": 679671,
+   "sha256": "944acf55f6f73503dc4c9e0b8c31a3e0e1915d0329a8d41271f7d03a937a599f"
+  },
+  {
+   "path": "examples/art/f3.png",
+   "bytes": 1235976,
+   "sha256": "3c37b4c8b1a3b6706e64cce9146b39c4934f453abf6386475fcbd2221fb44033"
+  },
+  {
+   "path": "examples/art/f3_cut.png",
+   "bytes": 800664,
+   "sha256": "1654acd41ae2f5a44356dc374ccb89cd5e24ee446e3a5a12b77f455902fe76da"
+  },
+  {
+   "path": "examples/art/f4.png",
+   "bytes": 456275,
+   "sha256": "d1ec6d2837b27e1496cd4b95ad49d177214d9ec1b78a4c36e486b880d9d7a385"
+  },
+  {
+   "path": "examples/art/f4_cut.png",
+   "bytes": 234113,
+   "sha256": "e0922137e40a6a1200cd1fd8c52c91b3fd3eb6976753ace07cd50177520ddf48"
+  },
+  {
+   "path": "examples/art/m1.png",
+   "bytes": 328801,
+   "sha256": "8da633f2bc9a092122cda78cf7c8992729950119c9c1db9abdf5d7db47159250"
+  },
+  {
+   "path": "examples/art/m2.png",
+   "bytes": 259064,
+   "sha256": "9ca3a41a5f4defed235197a501672b421a0e918d51f5847883e604ecfe683e6a"
+  },
+  {
+   "path": "examples/art/m3.png",
+   "bytes": 238327,
+   "sha256": "b307fcb15384c4529b06dcbc5461890b518443da5f0173e62b74f56edfc92cf8"
+  },
+  {
+   "path": "examples/art/m4.png",
+   "bytes": 242881,
+   "sha256": "e69c429dc224c58b435cc8260c96f8f25bcd5c093cc35dfe8a904e91724d3d39"
+  },
+  {
+   "path": "examples/C_sns_sleepycafe_reference.png",
+   "bytes": 511096,
+   "sha256": "255d8c813f40598fdf6fb22d2e4f16f60f49e036d91af4b7d06796bb537ef301"
+  },
+  {
+   "path": "examples/design.html",
+   "bytes": 7899,
+   "sha256": "79a7745d15380280f34705c1cd67ee98fbd09be4ab73ad4d9e4c2078412d6d9e"
+  },
+  {
+   "path": "examples/design2.html",
+   "bytes": 13080,
+   "sha256": "e709236134ddfcaee1da617c2fb205213240e44827a9f2ca321f353d0bd11fc9"
+  },
+  {
+   "path": "examples/E_banner_holiday_graphic_reference.png",
+   "bytes": 218404,
+   "sha256": "b18cfc056bde0ed5f4b28c4f9644ce16ab73b7ae2c6c8248e49512088c2bc99f"
+  },
+  {
+   "path": "examples/F_poster_sweets_reference.png",
+   "bytes": 838353,
+   "sha256": "d0f33497cf6f3a828f82b8613cde33876de547a70fb771376d35d50e47327c5e"
+  },
+  {
+   "path": "examples/g/a_girl.png",
+   "bytes": 461689,
+   "sha256": "fc232cef21317dc1baf2f292e68cc89ca4b2cd48fa59e845fa7fd0403724bfb2"
+  },
+  {
+   "path": "examples/g/c_girl.png",
+   "bytes": 590983,
+   "sha256": "b620e984198315878c3ba92923e90ae67150f1b4e7cfd803231e5805d32e2241"
+  },
+  {
+   "path": "examples/g/m1.png",
+   "bytes": 348826,
+   "sha256": "6860ba4c689e8a5bfdc9d3148073713700afffb5304e2a2fd14c9308df5fd012"
+  },
+  {
+   "path": "examples/g/m2.png",
+   "bytes": 238358,
+   "sha256": "b4e98154b6d37b8f83bbdc68f80f717a7c8c355f385e86b3ad3ca5640af6851f"
+  },
+  {
+   "path": "examples/g/m3.png",
+   "bytes": 239375,
+   "sha256": "044181fe28c60b82ddec4141ccbd30f149470d212575edd1ed2999cd0d4ceef9"
+  },
+  {
+   "path": "examples/g/m4.png",
+   "bytes": 259952,
+   "sha256": "42f56168faece0ba8b0767ddbd1ebe5fdd9c2bfac82498d3d875edb5a7a48da6"
+  },
+  {
+   "path": "examples/G_thumb_midnight_snack_reference.png",
+   "bytes": 833825,
+   "sha256": "fd3f02db0d72880246edaa74687d316689d52e2a11e1b48370b4944497d702ca"
+  },
+  {
+   "path": "fonts/Anton-Regular.ttf",
+   "bytes": 170812,
+   "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab"
+  },
+  {
+   "path": "fonts/DelaGothicOne-Regular.ttf",
+   "bytes": 2508848,
+   "sha256": "4ff87a0965f1b0505e5a2c58424bc6ad3cff27e56a82f21c2fc9d6b0e3857ee2"
+  },
+  {
+   "path": "fonts/NotoSansJP-VF.ttf",
+   "bytes": 9590844,
+   "sha256": "5113756f8a3b5d01b2211025e267c50121e3b36f465b7bbaf3cdaf4c3430bfd0"
+  },
+  {
+   "path": "fonts/OFL_Anton.txt",
+   "bytes": 4485,
+   "sha256": "04ea271a28dd994d62ee2ea1233ca35485034b07265a9c486f8a1c73f8fe35bf"
+  },
+  {
+   "path": "fonts/OFL_DelaGothicOne.txt",
+   "bytes": 4485,
+   "sha256": "fbf7c5cc8553d109ce170a443aecfb4250a1043cdc9781b3e086a92eaba548bf"
+  },
+  {
+   "path": "fonts/OFL_NotoSansJP.txt",
+   "bytes": 4475,
+   "sha256": "ddf09c1bffa9f37a044e488dce36d28603591e82f45b3f9557ed5d1221b36329"
+  },
+  {
+   "path": "fonts/OFL_OtomanopeeOne.txt",
+   "bytes": 4501,
+   "sha256": "eac4f3058fadd8b50566615a2c16ba411c7d82124ef73b537ad2a5aacbbda138"
+  },
+  {
+   "path": "fonts/OtomanopeeOne-Regular.ttf",
+   "bytes": 404360,
+   "sha256": "56c2aa7bacc8ff87e596d99f4cb274bbe50ff5ead59246c14c3247452b240cef"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 1649,
+   "sha256": "7de4483f37f597a17a9f7294a14e0bbae113a3a7184cede184415f8c484a0dde"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1482,
+   "sha256": "1cf2efb4ea22925aef2b8a8b8eb1e3cc9aaf1e3178b312eaba5adfbc4a6a9d2e"
+  },
+  {
+   "path": "PROMPTS.md",
+   "bytes": 8924,
+   "sha256": "2fce3d2e30e8aef130e528dafcf8a0856cbce348ec479d313dab91a4637f069a"
+  },
+  {
+   "path": "README.md",
+   "bytes": 5600,
+   "sha256": "448eddc4fb9f93c6f75f6e107acbe21b5fc3095f36a13ba64e9c29088f0a52cc"
+  },
+  {
+   "path": "STYLE.md",
+   "bytes": 5728,
+   "sha256": "9b72bf3147d6f6764b6c38532b6d625d5ce2149e7bcbe591364341b271103960"
+  },
+  {
+   "path": "tools/assets.py",
+   "bytes": 2105,
+   "sha256": "f85b1becf04cb562a9dfba9c785758c22a005880828738f8a46402563e8efa13"
+  },
+  {
+   "path": "tools/assets_add.py",
+   "bytes": 1528,
+   "sha256": "ca5787df0f86f99641634c00c29509e0f83c0543071d579da72e50b65927a820"
+  },
+  {
+   "path": "tools/base.css",
+   "bytes": 684,
+   "sha256": "b0fb968f1ff35d924fe7328ba9e108a326c71b6d92d450c8e5c1f8f7871ae13e"
+  },
+  {
+   "path": "tools/base.js",
+   "bytes": 941,
+   "sha256": "74f4e6b40866df031b8b0e7bb5c35938626cfd0cac6d5863e9952cd598b24c58"
+  },
+  {
+   "path": "tools/base_mv.css",
+   "bytes": 1292,
+   "sha256": "58a6060941c49654e14aa3eb25fcc20ee810abd94d16cef6e4c6854e8cf8bb60"
+  },
+  {
+   "path": "tools/base_mv.js",
+   "bytes": 1076,
+   "sha256": "1ae403c1544f3ed3fe727fc8f7ae8f721953d128a4aa36adaf6a49357d176761"
+  },
+  {
+   "path": "tools/check.json",
+   "bytes": 478,
+   "sha256": "fce0c074e11e3603d718638cb2eb40e14bd11e8565a0b9de4786715a1541e207"
+  },
+  {
+   "path": "tools/check.py",
+   "bytes": 3107,
+   "sha256": "2149a8af64583382b98c2c748d3b76e798e841303495188f42d92484344dfaae"
+  },
+  {
+   "path": "tools/imgtools.py",
+   "bytes": 5257,
+   "sha256": "8d79f420ece444335d02876ffdff0c59548a4d710d99a8033c233f8c46e1ced0"
+  },
+  {
+   "path": "tools/post.py",
+   "bytes": 2899,
+   "sha256": "dcbd33afb4a20bf39a0f21863ae8dc743b2635ce5083ca31e950cdb0d0a1233f"
+  },
+  {
+   "path": "tools/prep.py",
+   "bytes": 3271,
+   "sha256": "9e7c2516664d4d019fa1a252ffc39304b2cff60b8c2ecaa2868093891799d61f"
+  },
+  {
+   "path": "tools/render.py",
+   "bytes": 5081,
+   "sha256": "ecb54bfb23701d76735a266c38dc63f121bb229e39c9d4c6d256cb81e9ec410a"
+  }
+ ]
+}

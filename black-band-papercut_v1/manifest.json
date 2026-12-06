@@ -1,0 +1,239 @@
+{
+ "format": "mystyle-dist/1",
+ "kind": "MyDesignStyle",
+ "style_id": "ds-0024",
+ "name": "黒帯と白地の切り絵",
+ "name_en": "Black Band Papercut",
+ "version": "1.0.0",
+ "created": "2026-12-06",
+ "status": "tested",
+ "entry": "README.md",
+ "spec": "STYLE.md",
+ "prompts": "PROMPTS.md",
+ "license": "CC-BY-4.0 (fonts excluded)",
+ "examples": [
+  "examples/A_thumb_morninggate_reference.png",
+  "examples/C_sns_photoexhibit_reference.png",
+  "examples/E_banner_geoquiz_graphic_reference.png",
+  "examples/F_poster_firsttram_reference.png",
+  "examples/G_story_cityoutline_reference.png"
+ ],
+ "design": [
+  "examples/design.html"
+ ],
+ "tools": {
+  "prep": "tools/prep.py",
+  "render": "tools/render.py",
+  "check": "tools/check.py"
+ },
+ "requires": [
+  "python>=3.9",
+  "pillow",
+  "numpy",
+  "scipy",
+  "Chrome / Edge / Chromium（書き出し）"
+ ],
+ "summary": "上下の黒帯の中で、白地の切り絵と黒い影の群れ、藍の夜の黒帯と白地の切り絵を大きく切り替え、大きな図形を一場面に一つ置く。",
+ "files": [
+  {
+   "path": "examples/A_thumb_morninggate_reference.png",
+   "bytes": 744611,
+   "sha256": "d6b8c3bff9d6a5b8952a4bcc0242031437fe8c600a1333b274617874d767648c"
+  },
+  {
+   "path": "examples/art/a1.png",
+   "bytes": 247235,
+   "sha256": "462c2525fe7a84780a5fdefffd1ee6a1cce31a3f982c0b3d992a7a745be47de7"
+  },
+  {
+   "path": "examples/art/a2.png",
+   "bytes": 367896,
+   "sha256": "a89f0e5d80fdaa87f6a5d9dea1b11660abb242ad5f40707aad5b11ec44855868"
+  },
+  {
+   "path": "examples/art/b1.png",
+   "bytes": 387415,
+   "sha256": "2108068a21fac44dee816862d5b3c9665df2281b2f535c839663273f08f2f72e"
+  },
+  {
+   "path": "examples/art/d2.png",
+   "bytes": 525210,
+   "sha256": "623819a81cf42852c0b5810b4d5f17471d9cde792d2b0f11226a2ff0da2c210c"
+  },
+  {
+   "path": "examples/C_sns_photoexhibit_reference.png",
+   "bytes": 375275,
+   "sha256": "7898cec47574c9fc490917c6c66a10d44395c3d3a355ab92e560b6a05a20c6c7"
+  },
+  {
+   "path": "examples/design.html",
+   "bytes": 24436,
+   "sha256": "bf3a982421e9233ed08312a8503540c613ad5df25adb3168c2d68b6f957a1299"
+  },
+  {
+   "path": "examples/E_banner_geoquiz_graphic_reference.png",
+   "bytes": 708436,
+   "sha256": "0a08a5419aad6b37f19d27458803aec32aa7100014702aac33578184fbd4ddce"
+  },
+  {
+   "path": "examples/F_poster_firsttram_reference.png",
+   "bytes": 310695,
+   "sha256": "2641450304073c6842a16b3186dbf3b953416277cfa66d6ab88d35e03ba39dc3"
+  },
+  {
+   "path": "examples/g/a1.png",
+   "bytes": 268187,
+   "sha256": "f5c16049923974b6c02de355d4dda6c334768d8294b6a002e80a546485596840"
+  },
+  {
+   "path": "examples/g/a1_k.png",
+   "bytes": 14117,
+   "sha256": "503385d7e06870d6aaaa659ee76baf08ebe630f5e72bc6b77240e2b3e405b4fc"
+  },
+  {
+   "path": "examples/g/a2.png",
+   "bytes": 385856,
+   "sha256": "92d6ef54b6539e1f147c5b14b9ca24f22d1438775657d9b12cec9dfc88f0f0fc"
+  },
+  {
+   "path": "examples/g/a2_k.png",
+   "bytes": 16883,
+   "sha256": "ed267ddecff4b8b309d28dde80b2776ca1633aa8ce8f5a3e1c49168d97bca7b3"
+  },
+  {
+   "path": "examples/g/b1_grey.png",
+   "bytes": 255898,
+   "sha256": "3f97161bdcfea3e288787af9ba02c98063f2b427fd0ed1cf17ab58d5c105f770"
+  },
+  {
+   "path": "examples/g/b1_k.png",
+   "bytes": 16962,
+   "sha256": "b3e7fc6c54d498a8c1d10a020735d79245de3c95147004112c1b8a5ebd7af6a2"
+  },
+  {
+   "path": "examples/g/d2_k.png",
+   "bytes": 18717,
+   "sha256": "7ab3d16f5363d33ae4c3d5d45d2eac732f2fe13d73c32f4242628258bdd91ca4"
+  },
+  {
+   "path": "examples/G_story_cityoutline_reference.png",
+   "bytes": 356601,
+   "sha256": "a331c3d5e01251c50b33bb1233e5b1cd11321ea2cbde7979ac5e125f0ef8d1c4"
+  },
+  {
+   "path": "fonts/Anton-Regular.ttf",
+   "bytes": 170812,
+   "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab"
+  },
+  {
+   "path": "fonts/montserrat-300.ttf",
+   "bytes": 242068,
+   "sha256": "e0feb97ab7fdca79ccdfcc7df7b629f86705e33b7687b7463b388b003ffef865"
+  },
+  {
+   "path": "fonts/montserrat-500.ttf",
+   "bytes": 243180,
+   "sha256": "421f26b23e2be6b98373d32acd3cb2897b154d4bf0a77d26534ce476e4cbed53"
+  },
+  {
+   "path": "fonts/montserrat-600.ttf",
+   "bytes": 243816,
+   "sha256": "f227901ef48ac4d1fe4cc6ed0dbce99e6b38969babe5e05da2dfb33521b02944"
+  },
+  {
+   "path": "fonts/montserrat-700.ttf",
+   "bytes": 244468,
+   "sha256": "c8289a870d238aa042bdfd09364fe6dea524bcd1ea485341878d8c75a32ab444"
+  },
+  {
+   "path": "fonts/montserrat-800.ttf",
+   "bytes": 244868,
+   "sha256": "6e41d252cfde874e1c4680fa68d35b66c44881b15d0b3fe31775e9e3646f1837"
+  },
+  {
+   "path": "fonts/montserrat-900.ttf",
+   "bytes": 257552,
+   "sha256": "79468c1163c13d089fa7649c9035be262dce2572625b20b77bd6c6e20dc914b6"
+  },
+  {
+   "path": "fonts/NotoSansJP-VF.ttf",
+   "bytes": 9590844,
+   "sha256": "5113756f8a3b5d01b2211025e267c50121e3b36f465b7bbaf3cdaf4c3430bfd0"
+  },
+  {
+   "path": "fonts/OFL_Anton.txt",
+   "bytes": 4485,
+   "sha256": "04ea271a28dd994d62ee2ea1233ca35485034b07265a9c486f8a1c73f8fe35bf"
+  },
+  {
+   "path": "fonts/OFL_Montserrat.txt",
+   "bytes": 4486,
+   "sha256": "f604d5488a39d67682b13323570d68adbaa72843f242699c2f5a776e2e035f5c"
+  },
+  {
+   "path": "fonts/OFL_NotoSansJP.txt",
+   "bytes": 4475,
+   "sha256": "ddf09c1bffa9f37a044e488dce36d28603591e82f45b3f9557ed5d1221b36329"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 930,
+   "sha256": "ec6d03da2248a8f11e937940b21fd6c6034847dbd2a975569d2a3387285c0585"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1482,
+   "sha256": "1cf2efb4ea22925aef2b8a8b8eb1e3cc9aaf1e3178b312eaba5adfbc4a6a9d2e"
+  },
+  {
+   "path": "PROMPTS.md",
+   "bytes": 3718,
+   "sha256": "3348158cb62e6c65e68d66fe458bc628fe7cd1685bfdf872878fd5145b3a5ac5"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4516,
+   "sha256": "8d6e9ccb972ec9f88cff97ddb6a3deb7a5a8a1815904bdfb18427502ef2c05c5"
+  },
+  {
+   "path": "STYLE.md",
+   "bytes": 5958,
+   "sha256": "3f7c40d2a53705d31f4c661da95c49d57aaa8f0e07f6915fc41d62fc870cf16e"
+  },
+  {
+   "path": "tools/base.css",
+   "bytes": 1120,
+   "sha256": "95cbafed906abffc648017bcd5fb737db7d66216018e8bb8e55d49881a246063"
+  },
+  {
+   "path": "tools/base.js",
+   "bytes": 941,
+   "sha256": "74f4e6b40866df031b8b0e7bb5c35938626cfd0cac6d5863e9952cd598b24c58"
+  },
+  {
+   "path": "tools/check.json",
+   "bytes": 477,
+   "sha256": "8b64909fe2f78d370626d49e89f3aec52254d27f13b1b8ce44fcc4f840e94140"
+  },
+  {
+   "path": "tools/check.py",
+   "bytes": 3107,
+   "sha256": "2149a8af64583382b98c2c748d3b76e798e841303495188f42d92484344dfaae"
+  },
+  {
+   "path": "tools/imgtools.py",
+   "bytes": 5257,
+   "sha256": "8d79f420ece444335d02876ffdff0c59548a4d710d99a8033c233f8c46e1ced0"
+  },
+  {
+   "path": "tools/prep.py",
+   "bytes": 2767,
+   "sha256": "2c814f4f6422e1bc1c0c007d573df840db8b2fcf5ff6b18718c06f6b102d2927"
+  },
+  {
+   "path": "tools/render.py",
+   "bytes": 4941,
+   "sha256": "22c7f1a2f0a9bc689dc0a543732b803d4176758c37c1ee8ad755b167e99f0ce0"
+  }
+ ]
+}

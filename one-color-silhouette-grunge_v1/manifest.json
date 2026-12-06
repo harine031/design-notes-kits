@@ -1,0 +1,125 @@
+{
+ "format": "mystyle-dist/1",
+ "kind": "MyDesignStyle",
+ "style_id": "ds-0003",
+ "name": "ワンカラー影絵グランジ",
+ "name_en": "One-Color Silhouette Grunge",
+ "version": "1.0.0",
+ "created": "2026-12-06",
+ "status": "tested",
+ "entry": "README.md",
+ "spec": "STYLE.md",
+ "prompts": "PROMPTS.md",
+ "license": "CC-BY-4.0 (fonts excluded)",
+ "examples": [
+  "examples/A2_thumb_skate_fix_reference.png",
+  "examples/B2_poster_ride_fix_reference.png",
+  "examples/C2_sns_bookmarket_fix_reference.png"
+ ],
+ "design": [],
+ "tools": {
+  "make": [
+   "tools/make.py"
+  ],
+  "check": "tools/check.py"
+ },
+ "requires": [
+  "python>=3.9",
+  "pillow",
+  "numpy",
+  "scipy"
+ ],
+ "summary": "黒い影絵と生成りの白に、1画面1色だけを刷る。主役は黒のシルエットで見せ、背景は刷りそこねた版画のようにかすれた巨大な文字と斜めの縞で埋める。",
+ "files": [
+  {
+   "path": "examples/A2_thumb_skate_fix_reference.png",
+   "bytes": 150941,
+   "sha256": "756da27c1e4acfeda29b297583fe788ccb5555ba1332fe6fa1e1933ab98e307f"
+  },
+  {
+   "path": "examples/art/src_skater_silhouette.jpg",
+   "bytes": 221825,
+   "sha256": "9c36c7b6987a1ef02a63c2e3065b19a8ef6b3f8151dad98d825520de2312765c"
+  },
+  {
+   "path": "examples/B2_poster_ride_fix_reference.png",
+   "bytes": 136358,
+   "sha256": "d5488015a220bbb6d9d3d20e56006b24217599a8a92d0992128dc32f2e546576"
+  },
+  {
+   "path": "examples/C2_sns_bookmarket_fix_reference.png",
+   "bytes": 99692,
+   "sha256": "5ed894b6e463b4cc67eb46e2d50be830234618d1e8309d0c7b08c73a98345245"
+  },
+  {
+   "path": "fonts/Anton-Regular.ttf",
+   "bytes": 170812,
+   "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab"
+  },
+  {
+   "path": "fonts/DelaGothicOne-Regular.ttf",
+   "bytes": 2508848,
+   "sha256": "4ff87a0965f1b0505e5a2c58424bc6ad3cff27e56a82f21c2fc9d6b0e3857ee2"
+  },
+  {
+   "path": "fonts/OFL_Anton.txt",
+   "bytes": 4485,
+   "sha256": "04ea271a28dd994d62ee2ea1233ca35485034b07265a9c486f8a1c73f8fe35bf"
+  },
+  {
+   "path": "fonts/OFL_DelaGothicOne.txt",
+   "bytes": 4485,
+   "sha256": "fbf7c5cc8553d109ce170a443aecfb4250a1043cdc9781b3e086a92eaba548bf"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 1365,
+   "sha256": "2630f58a548031cb8cc2a532a795bcbbdcc0df48f023f482f6638b6f31a87526"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1482,
+   "sha256": "1cf2efb4ea22925aef2b8a8b8eb1e3cc9aaf1e3178b312eaba5adfbc4a6a9d2e"
+  },
+  {
+   "path": "PROMPTS.md",
+   "bytes": 1641,
+   "sha256": "46b1a26b064ffb327e656b34ed5c7b7fd1367427af4e0a78e4b1be9df223f5bd"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4101,
+   "sha256": "92808f551b8ed9fc2f8252e329e12fdce3c7043fe538630dc523ce09d0a0743b"
+  },
+  {
+   "path": "STYLE.md",
+   "bytes": 12270,
+   "sha256": "c768991a2347c02831460de58d0064e66757b626ccc17fcf83b3fa44cccbebe0"
+  },
+  {
+   "path": "tools/check.json",
+   "bytes": 529,
+   "sha256": "08260f4728be7764705b217eba659e052a5feb4014da321be997177e6288c2ad"
+  },
+  {
+   "path": "tools/check.py",
+   "bytes": 3107,
+   "sha256": "2149a8af64583382b98c2c748d3b76e798e841303495188f42d92484344dfaae"
+  },
+  {
+   "path": "tools/make.py",
+   "bytes": 8054,
+   "sha256": "98afe223e23619e5b1556be0600f0c62b26c52654aafdd3c3bda84577510bef0"
+  },
+  {
+   "path": "tools/sg.py",
+   "bytes": 12771,
+   "sha256": "28c034663b8256c99945a203cf4ab612e6e23e2608ec972a1968a96079af5305"
+  },
+  {
+   "path": "tools/shapes.py",
+   "bytes": 1991,
+   "sha256": "724639faad532cd9f3174d1d0b8003ca20efa5e0d435dd0e3c9eda818f47670f"
+  }
+ ]
+}

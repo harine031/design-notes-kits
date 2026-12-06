@@ -1,0 +1,147 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>桃色ハートの市松（見本）</title>
+<link rel="stylesheet" href="../tools/base.css">
+<style>
+/* ds-0014 桃色ハートの市松：白と桃の濃淡だけ。傾いた市松と3種のハート（単色・白の二重線・網目）。太い黒の一行を字ごとに揺らし、極小の英訳を添える */
+:root{--w:#FFFFFF;--pk1:#FBDCE9;--pk:#EE62A0;--pk2:#C8447F;--ink:#2C1521;--aq:#CFE6F0}
+.t{font:400 88px/1.25 "Dela Gothic One";color:var(--ink);white-space:nowrap;letter-spacing:.1em}
+.t span{display:inline-block}
+.en{font:500 22px/1 mont;color:var(--ink);white-space:nowrap;letter-spacing:.02em}
+.orn{font:300 22px/1 Georgia,serif;color:var(--ink);letter-spacing:.42em;white-space:nowrap}
+.tag{background:var(--w);border-radius:14px;box-shadow:8px 8px 0 rgba(200,68,127,.18)}
+svg.deco{position:absolute;left:0;top:0;overflow:visible}
+</style>
+
+<!-- A サムネ：誕生日の歌配信「きょうだけは甘えていい日」 市松と人物 -->
+<section class="bd" data-b="A" data-w="1920" data-h="1080" data-name="thumb_birthday" style="background:var(--w)">
+  <svg class="deco" id="A0" width="1920" height="1080"></svg>
+  <img src="g/a_shadow.png" style="left:700px;top:70px;width:1260px;opacity:.55">
+  <img src="g/a_girl.png" style="left:660px;top:34px;width:1260px">
+  <svg class="deco" id="A1" width="1920" height="1080"></svg>
+  <div style="left:-60px;top:560px;width:900px;height:560px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(255,255,255,.8) 60%,transparent)"></div>
+  <div class="t" data-j style="left:70px;top:620px;font-size:84px">きょうだけは<br>甘えていい日</div>
+  <div class="en" style="left:78px;top:860px">Only today, you may spoil me.</div>
+  <div class="tag" style="left:64px;top:930px;padding:16px 26px 14px"><span class="t" style="position:relative;font-size:30px;letter-spacing:.12em">うまれた日の歌枠　4月2日 21時</span></div>
+</section>
+
+<!-- B ポスター：いちご狩りの開園告知 曲帯と寝そべり -->
+<section class="bd" data-b="B" data-w="1080" data-h="1350" data-name="poster_strawberry" style="background:linear-gradient(#FFF6FA,#FBDCE9)">
+  <svg class="deco" id="B0" width="1080" height="1350"></svg>
+  <img src="g/b_girl.png" style="left:-40px;top:430px;width:1140px;filter:drop-shadow(22px 18px 0 rgba(200,68,127,.2))">
+  <svg class="deco" id="B1" width="1080" height="1350"></svg>
+  <div class="t" data-j style="left:58px;top:70px;font-size:112px">いちご狩り</div>
+  <div class="orn" style="left:66px;top:222px">strawberry picking</div>
+  <div class="t" data-j style="left:62px;top:262px;font-size:46px">はじまります</div>
+  <div class="tag" style="left:40px;top:1176px;padding:20px 28px 18px">
+    <div class="t" style="position:relative;font-size:30px;letter-spacing:.1em">1月10日から　丘のうえ農園</div>
+    <div class="en" style="position:relative;margin-top:14px;font-size:17px">Open from January 10th at the farm on the hill.</div>
+  </div>
+</section>
+
+<!-- C SNS：リボン専門店の開店 レース窓 -->
+<section class="bd" data-b="C" data-w="1080" data-h="1080" data-name="sns_ribbonshop" style="background:var(--w)">
+  <svg class="deco" id="C0" width="1080" height="1080"></svg>
+  <div style="left:250px;top:120px;width:580px;height:580px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 10px var(--w)"><img src="g/c_face.jpg" style="position:absolute;left:-20px;top:-6px;width:620px"></div>
+  <svg class="deco" id="C1" width="1080" height="1080"></svg>
+  <div class="orn" style="left:48px;top:48px">Mon Ruban</div>
+  <div class="tag" style="right:40px;top:34px;padding:12px 20px 10px"><span class="t" style="position:relative;font-size:26px">きょう開店</span></div>
+  <div style="left:-80px;top:780px;width:880px;height:360px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(255,255,255,.75) 60%,transparent)"></div>
+  <div class="t" data-j style="left:46px;top:800px;font-size:68px">ひとめぼれの<br>リボン専門店</div>
+  <div class="en" style="left:52px;top:990px;font-size:21px">A ribbon shop you will love at first sight.</div>
+</section>
+
+<!-- D ストーリー：パジャマのおしゃべり会 雲と寝そべり -->
+<section class="bd" data-b="D" data-w="1080" data-h="1920" data-name="story_pajama" style="background:linear-gradient(#FFFFFF 0,#FFFFFF 40%,#FDEAF2 72%,#FBDCE9)">
+  <svg class="deco" id="D0" width="1080" height="1920"></svg>
+  <img src="g/d_girl.png" style="left:40px;top:1528px;width:1020px;transform:scaleY(-1);opacity:.16;filter:blur(2px);-webkit-mask-image:linear-gradient(to bottom,#000,transparent 60%)">
+  <img src="g/d_girl.png" style="left:40px;top:900px;width:1020px">
+  <svg class="deco" id="D1" width="1080" height="1920"></svg>
+  <div class="t" data-j style="left:80px;top:300px;font-size:92px;line-height:1.35">パジャマの<br>　おしゃべり会</div>
+  <div class="orn" style="left:180px;top:572px;font-size:24px">pajama talk night</div>
+  <div class="tag" style="left:0;right:0;margin:auto;width:640px;top:1640px;padding:26px 0 22px;text-align:center">
+    <div class="t" style="position:relative;font-size:40px">2月14日の 22時から</div>
+    <div class="en" style="position:relative;margin-top:16px;font-size:20px">Bring your favorite cushion.</div>
+  </div>
+</section>
+
+<!-- E 横長（絵無し）：洋菓子店のチョコ予約 白地とハート -->
+<section class="bd" data-b="E" data-w="1920" data-h="1080" data-name="banner_chocolate_graphic" style="background:var(--w)">
+  <svg class="deco" id="E0" width="1920" height="1080"></svg>
+  <div class="t" data-j style="left:0;right:0;top:430px;text-align:center;font-size:104px;padding-left:.1em">チョコの予約　はじめます</div>
+  <div class="en" style="left:0;right:0;top:590px;text-align:center;font-size:30px">Chocolate pre-orders are now open.</div>
+  <div class="t" style="left:0;right:0;top:960px;text-align:center;font-size:30px;letter-spacing:.14em">洋菓子の ミルフィ　2月5日まで</div>
+</section>
+
+
+
+<script>
+let sd = 9; const r = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+const PK = ['#FFFFFF', '#FDEAF2', '#FBDCE9', '#F6B6D2', '#F189B9', '#EE62A0'];
+// ハートの形（幅 s、中心 x,y）
+const hp = s => `M0 ${-.18 * s}C0 ${-.5 * s} ${-.5 * s} ${-.55 * s} ${-.5 * s} ${-.18 * s}C${-.5 * s} ${.12 * s} ${-.12 * s} ${.32 * s} 0 ${.5 * s}C${.12 * s} ${.32 * s} ${.5 * s} ${.12 * s} ${.5 * s} ${-.18 * s}C${.5 * s} ${-.55 * s} 0 ${-.5 * s} 0 ${-.18 * s}Z`;
+let gid = 0;
+function heart(x, y, s, rot = 0, kind = 'solid', op = 1) {
+  const t = `transform="translate(${x} ${y}) rotate(${rot})" opacity="${op}"`;
+  if (kind === 'solid') { const id = 'hg' + (gid++); return `<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F9C6DD"/><stop offset="1" stop-color="#EE62A0"/></linearGradient></defs><path ${t} d="${hp(s)}" fill="url(#${id})"/>`; }
+  if (kind === 'line') return `<g ${t}><path d="${hp(s)}" transform="translate(${s * .05} ${s * .06})" fill="none" stroke="#C8447F" stroke-opacity=".25" stroke-width="${s * .09}"/><path d="${hp(s)}" fill="none" stroke="#fff" stroke-width="${s * .09}"/><path d="${hp(s * .72)}" fill="none" stroke="#fff" stroke-width="${s * .045}"/><path d="${hp(s)}" fill="none" stroke="#C8447F" stroke-width="2" stroke-opacity=".5"/></g>`;
+  if (kind === 'mesh') { const id = 'hm' + (gid++); return `<defs><clipPath id="${id}"><path d="${hp(s)}"/></clipPath><pattern id="p${id}" width="${s / 9}" height="${s / 9}" patternUnits="userSpaceOnUse"><path d="M0 0H${s / 9}V${s / 9}" fill="none" stroke="#2C1521" stroke-width="2"/></pattern></defs><g ${t}><path d="${hp(s)}" fill="#FBDCE9"/><rect x="${-s}" y="${-s}" width="${2 * s}" height="${2 * s}" fill="url(#p${id})" clip-path="url(#${id})"/><path d="${hp(s)}" fill="none" stroke="#2C1521" stroke-width="4"/></g>`; }
+}
+// 傾いた市松（濃淡ばらつき）
+function checker(W, H, cell, rot, cols, cx = W / 2, cy = H / 2, x0 = -W, x1 = 2 * W) {
+  let s = `<g transform="rotate(${rot} ${cx} ${cy})">`;
+  for (let y = -H; y < 2 * H; y += cell) for (let x = x0; x < x1; x += cell)
+    if (((x / cell + y / cell) & 1) === 0) s += `<rect x="${x}" y="${y}" width="${cell}" height="${cell}" fill="${cols[(r() * cols.length) | 0]}"/>`;
+  return s + '</g>';
+}
+// 菱の網点の四角
+function diadots(x, y, w, h, p, col) {
+  let s = `<g fill="${col}">`;
+  for (let j = 0; j < h; j += p) for (let i = 0; i < w; i += p) { const k = p * .34 * (1 - j / h * .5); s += `<path d="M${x + i} ${y + j - k}L${x + i + k} ${y + j}L${x + i} ${y + j + k}L${x + i - k} ${y + j}Z"/>`; }
+  return s + '</g>';
+}
+// 白い縞の風船形
+const balloon = (x, y, s, rot) => `<g transform="translate(${x} ${y}) rotate(${rot})"><ellipse rx="${s * .42}" ry="${s * .5}" fill="#fff" stroke="#E7A9C6" stroke-width="3"/>${[-.24, 0, .24].map(k => `<path d="M${k * s} ${-s * .48}Q${k * s * 1.9} 0 ${k * s} ${s * .48}" fill="none" stroke="#E7A9C6" stroke-width="${s * .06}"/>`).join('')}</g>`;
+// レースの輪（扇形の縁と放射の細線）
+function lace(cx, cy, r0, r1) {
+  let s = `<circle cx="${cx}" cy="${cy}" r="${r1}" fill="#FBDCE9"/>`;
+  const n = 44;
+  for (let i = 0; i < n; i++) { const a = i / n * 6.283, b = (i + 1) / n * 6.283, m = (a + b) / 2;
+    s += `<path d="M${cx + Math.cos(a) * r1} ${cy + Math.sin(a) * r1}Q${cx + Math.cos(m) * (r1 + 30)} ${cy + Math.sin(m) * (r1 + 30)} ${cx + Math.cos(b) * r1} ${cy + Math.sin(b) * r1}" fill="#FBDCE9" stroke="#fff" stroke-width="3"/>`;
+    s += `<line x1="${cx + Math.cos(a) * r0}" y1="${cy + Math.sin(a) * r0}" x2="${cx + Math.cos(m) * r1}" y2="${cy + Math.sin(m) * r1}" stroke="#fff" stroke-width="2.5"/><line x1="${cx + Math.cos(b) * r0}" y1="${cy + Math.sin(b) * r0}" x2="${cx + Math.cos(m) * r1}" y2="${cy + Math.sin(m) * r1}" stroke="#fff" stroke-width="2.5"/>`;
+    s += `<circle cx="${cx + Math.cos(m) * (r1 + 12)}" cy="${cy + Math.sin(m) * (r1 + 12)}" r="4" fill="#fff"/>`; }
+  return s + `<circle cx="${cx}" cy="${cy}" r="${r0 + 8}" fill="none" stroke="#fff" stroke-width="5"/>`;
+}
+// 雲
+const cloud = (x, y, s, op = 1) => `<g fill="#fff" opacity="${op}" transform="translate(${x} ${y})">${[[0, 0, .5], [.45, -.25, .55], [.95, -.05, .5], [1.35, .1, .4], [-.4, .12, .36]].map(([a, b, k]) => `<circle cx="${a * s}" cy="${b * s}" r="${k * s}"/>`).join('')}<rect x="${-.7 * s}" y="0" width="${2.4 * s}" height="${.5 * s}" rx="${.25 * s}"/></g>`;
+const hang = (x, len, s) => `<line x1="${x}" y1="0" x2="${x}" y2="${len}" stroke="#EE62A0" stroke-width="2" stroke-dasharray="2 6"/>` + heart(x, len + s * .35, s, 0, 'solid');
+const set = (id, s) => document.getElementById(id).innerHTML = s;
+
+// A
+set('A0', checker(1920, 1080, 120, -9, ['#FBDCE9', '#F6B6D2', '#F189B9', '#EE62A0', '#FDEAF2', '#F6B6D2']) + `<rect width="1920" height="1080" fill="url(#fa)"/><defs><linearGradient id="fa" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset=".55" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity=".5"/></linearGradient></defs>`);
+set('A1', heart(560, 250, 120, -14, 'line') + heart(1800, 180, 90, 16, 'line') + heart(1760, 720, 150, 10, 'line') + heart(420, 120, 70, -8, 'solid') + heart(640, 520, 54, 20, 'solid', .9) + balloon(250, 190, 150, -18) + heart(1150, 80, 48, 12, 'solid', .85));
+// B
+set('B0', diadots(780, 40, 260, 340, 22, '#F189B9') + `<path d="M-40 520Q420 300 1120 380" fill="none" stroke="#EE62A0" stroke-width="58"/><path d="M-40 520Q420 300 1120 380" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="3 14" stroke-linecap="round"/>` + heart(120, 455, 70, -12, 'line'));
+set('B1', heart(950, 430, 80, 14, 'line') + heart(70, 230, 40, -10, 'solid') + heart(1000, 1130, 60, 18, 'solid', .9));
+// C
+sd = 21;
+set('C0', checker(1080, 1080, 100, 45, ['#FBDCE9', '#F6B6D2', '#F189B9', '#FDEAF2']) + `<rect width="1080" height="1080" fill="#fff" opacity=".3"/>` + lace(540, 410, 300, 380));
+set('C1', heart(110, 200, 130, -16, 'line') + heart(140, 600, 170, -8, 'mesh') + heart(920, 320, 150, 12, 'mesh') + heart(900, 640, 120, 10, 'line') + heart(960, 950, 180, -10, 'mesh'));
+// D
+sd = 31;
+set('D0', hang(110, 120, 110) + hang(470, 60, 46) + hang(860, 220, 64) + hang(980, 90, 86) + diadots(120, 760, 180, 200, 20, '#F6B6D2') + cloud(760, 680, 90, .9));
+set('D1', cloud(80, 1440, 150) + cloud(560, 1470, 170) + cloud(960, 1420, 120) + heart(980, 860, 40, 14, 'solid'));
+// E：外周にハート、中央の字の回りは空ける
+sd = 41;
+{
+  let s = '';
+  const spots = [[90, 150, 190, -14, 'solid'], [300, 90, 110, 10, 'solid'], [620, 120, 150, -6, 'line'], [880, 70, 70, 14, 'solid'], [1120, 140, 120, 10, 'mesh'], [1400, 90, 160, -12, 'solid'], [1700, 140, 110, 16, 'line'], [1840, 330, 170, 8, 'solid'],
+    [120, 520, 140, 12, 'line'], [1800, 640, 140, -10, 'mesh'], [100, 900, 210, -8, 'solid'], [380, 830, 110, 14, 'mesh'], [640, 950, 150, -14, 'solid'], [1260, 960, 120, 12, 'line'], [1520, 880, 190, -6, 'solid'], [1840, 990, 120, 18, 'solid'], [880, 240, 40, 0, 'solid'], [1050, 820, 44, -10, 'solid']];
+  for (const [x, y, sz, rot, k] of spots) s += heart(x, y, sz, rot, k, k === 'solid' ? .55 + r() * .4 : 1);
+  set('E0', `<defs><filter id="bl"><feGaussianBlur stdDeviation="6"/></filter></defs><g filter="url(#bl)" opacity=".6">${heart(520, 260, 90, 10, 'solid')}${heart(1500, 300, 70, -10, 'solid')}${heart(300, 640, 70, 0, 'solid')}</g>` + s);
+}
+// 主の一行は字ごとに上下と傾きを少し揺らす
+for (const e of document.querySelectorAll('[data-j]'))
+  e.innerHTML = e.innerHTML.split('<br>').map(line => [...line].map(ch => ch === '　' ? ch : `<span style="transform:translateY(${((r() - .5) * .08).toFixed(3)}em) rotate(${((r() - .5) * 7).toFixed(1)}deg)">${ch}</span>`).join('')).join('<br>');
+</script>
+<script src="../tools/base.js"></script>

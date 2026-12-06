@@ -1,0 +1,224 @@
+{
+ "format": "mystyle-dist/1",
+ "kind": "MyDesignStyle",
+ "style_id": "ds-0023",
+ "name": "破れ紙の帯と札",
+ "name_en": "Torn Paper Bands",
+ "version": "1.0.0",
+ "created": "2026-12-06",
+ "status": "tested",
+ "entry": "README.md",
+ "spec": "STYLE.md",
+ "prompts": "PROMPTS.md",
+ "license": "CC-BY-4.0 (fonts excluded)",
+ "examples": [
+  "examples/A_thumb_newmember_reference.png",
+  "examples/C_sns_manornight_reference.png",
+  "examples/F_thumb_tapeswap_reference.png",
+  "examples/G_story_hilltelescope_reference.png",
+  "examples/H_poster_scentbar_reference.png"
+ ],
+ "design": [
+  "examples/design.html"
+ ],
+ "tools": {
+  "prep": "tools/prep.py",
+  "render": "tools/render.py",
+  "check": "tools/check.py"
+ },
+ "requires": [
+  "python>=3.9",
+  "pillow",
+  "numpy",
+  "scipy",
+  "Chrome / Edge / Chromium（書き出し）"
+ ],
+ "summary": "上下の破れ紙で画面を挟み、一人一色の札と名札で紹介し、影絵と青い夜の白い大字で山を作る。",
+ "files": [
+  {
+   "path": "examples/A_thumb_newmember_reference.png",
+   "bytes": 1030050,
+   "sha256": "91d596be461bcf2b06df073dc8202735861387d696b748275c12aa33c81245da"
+  },
+  {
+   "path": "examples/art/f1.png",
+   "bytes": 1089753,
+   "sha256": "0867c923b650c8a77fcbbbd90bd625bfe8fa0da919d2d7af7e33798440d4309e"
+  },
+  {
+   "path": "examples/art/f2.png",
+   "bytes": 820312,
+   "sha256": "979265cfb50feccea24987049272528403ccee4d3d4e61dd3084acbab9492366"
+  },
+  {
+   "path": "examples/art/f3.png",
+   "bytes": 1467840,
+   "sha256": "262472b158eb9823484aefd2f36a425cae5a163caeb46eefb58fc7179ba6c2ab"
+  },
+  {
+   "path": "examples/art/g1.png",
+   "bytes": 1097721,
+   "sha256": "4ce0fb335636dce5e5cfd3865c01e610cc44c49f30d0ea91674b8bcefc923090"
+  },
+  {
+   "path": "examples/art/k5.png",
+   "bytes": 418374,
+   "sha256": "aabdaaddbd427ea005a71cb97352ca627c0ed67ec4219d8329898d8cbbd2c6b9"
+  },
+  {
+   "path": "examples/C_sns_manornight_reference.png",
+   "bytes": 264830,
+   "sha256": "408693c83b86c6a110d005757bb3c888cf030536dd37a3b5492381f5f60d6e60"
+  },
+  {
+   "path": "examples/design.html",
+   "bytes": 14221,
+   "sha256": "30e7af94a30666d89730646c56740a8c835a8fb2e83de0c426025677965d3c9f"
+  },
+  {
+   "path": "examples/F_thumb_tapeswap_reference.png",
+   "bytes": 996838,
+   "sha256": "2d13dc1a2df335ddf901884c29aac787de1706f81cf7d73685ff4e92e1488125"
+  },
+  {
+   "path": "examples/g/a_girl.png",
+   "bytes": 1162796,
+   "sha256": "e1f74262b4b95d3d3d9fc573464c3a557bee9921b8d4dda10e5044b80ee2b6c6"
+  },
+  {
+   "path": "examples/g/c_sil.png",
+   "bytes": 24358,
+   "sha256": "a815ed72d59b301df826fc39a27d6a14fd2076bf75729ba331d49735825e85e3"
+  },
+  {
+   "path": "examples/g/f_radio.png",
+   "bytes": 903667,
+   "sha256": "6efdda4990333b73d9ea3d1733d076247a166f34a0ee700584f84fcb5a8897cd"
+  },
+  {
+   "path": "examples/g/g_night.jpg",
+   "bytes": 204873,
+   "sha256": "4dcb7738fc48ccae1f5bef4c9dc301c7d0f4f3618502dcda042f98e3bc26d9f0"
+  },
+  {
+   "path": "examples/g/h_bottle.png",
+   "bytes": 586042,
+   "sha256": "924682f1e81c7a2f8d528ff0e9f6e2cbd736d5092df91929d069ae4d448eca9b"
+  },
+  {
+   "path": "examples/G_story_hilltelescope_reference.png",
+   "bytes": 1073448,
+   "sha256": "07a0cce926a2d479a463276786a683d5fdd9143f612a15902bcbf14ba1d31333"
+  },
+  {
+   "path": "examples/H_poster_scentbar_reference.png",
+   "bytes": 773390,
+   "sha256": "6c45e3d8cffd3d4843dc0eed9ee00c972892e60b0a1b87bde6f8e940190c8e04"
+  },
+  {
+   "path": "fonts/montserrat-300.ttf",
+   "bytes": 242068,
+   "sha256": "e0feb97ab7fdca79ccdfcc7df7b629f86705e33b7687b7463b388b003ffef865"
+  },
+  {
+   "path": "fonts/montserrat-500.ttf",
+   "bytes": 243180,
+   "sha256": "421f26b23e2be6b98373d32acd3cb2897b154d4bf0a77d26534ce476e4cbed53"
+  },
+  {
+   "path": "fonts/montserrat-600.ttf",
+   "bytes": 243816,
+   "sha256": "f227901ef48ac4d1fe4cc6ed0dbce99e6b38969babe5e05da2dfb33521b02944"
+  },
+  {
+   "path": "fonts/montserrat-700.ttf",
+   "bytes": 244468,
+   "sha256": "c8289a870d238aa042bdfd09364fe6dea524bcd1ea485341878d8c75a32ab444"
+  },
+  {
+   "path": "fonts/montserrat-800.ttf",
+   "bytes": 244868,
+   "sha256": "6e41d252cfde874e1c4680fa68d35b66c44881b15d0b3fe31775e9e3646f1837"
+  },
+  {
+   "path": "fonts/montserrat-900.ttf",
+   "bytes": 257552,
+   "sha256": "79468c1163c13d089fa7649c9035be262dce2572625b20b77bd6c6e20dc914b6"
+  },
+  {
+   "path": "fonts/NotoSansJP-VF.ttf",
+   "bytes": 9590844,
+   "sha256": "5113756f8a3b5d01b2211025e267c50121e3b36f465b7bbaf3cdaf4c3430bfd0"
+  },
+  {
+   "path": "fonts/OFL_Montserrat.txt",
+   "bytes": 4486,
+   "sha256": "f604d5488a39d67682b13323570d68adbaa72843f242699c2f5a776e2e035f5c"
+  },
+  {
+   "path": "fonts/OFL_NotoSansJP.txt",
+   "bytes": 4475,
+   "sha256": "ddf09c1bffa9f37a044e488dce36d28603591e82f45b3f9557ed5d1221b36329"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 781,
+   "sha256": "a9f7110f58f938c9a2d55562395b6d261fb2b6854f077c2e96e1ce8ea539fdbb"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1482,
+   "sha256": "1cf2efb4ea22925aef2b8a8b8eb1e3cc9aaf1e3178b312eaba5adfbc4a6a9d2e"
+  },
+  {
+   "path": "PROMPTS.md",
+   "bytes": 3541,
+   "sha256": "4c98dc27523da2be913946f790ff7fcf91b74693fc3412c2038c368145bfcd85"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4605,
+   "sha256": "c09d11be492d44183f4a35378971b9ee215af1782943eeb14a839a204a50342f"
+  },
+  {
+   "path": "STYLE.md",
+   "bytes": 5278,
+   "sha256": "e2caa510d57b177e3f7dac6abf75ff146b446b92a6b2a388ced78029329f54e0"
+  },
+  {
+   "path": "tools/base.css",
+   "bytes": 1049,
+   "sha256": "c19bb3ce04129c8d2fe1a93b8669b46eaf59b0689e715e6d026a46a00e0f2f03"
+  },
+  {
+   "path": "tools/base.js",
+   "bytes": 941,
+   "sha256": "74f4e6b40866df031b8b0e7bb5c35938626cfd0cac6d5863e9952cd598b24c58"
+  },
+  {
+   "path": "tools/check.json",
+   "bytes": 459,
+   "sha256": "71f1ff31550fa605451135406cc41ef091eda99d0223968eeefb44a94e075c2c"
+  },
+  {
+   "path": "tools/check.py",
+   "bytes": 3107,
+   "sha256": "2149a8af64583382b98c2c748d3b76e798e841303495188f42d92484344dfaae"
+  },
+  {
+   "path": "tools/imgtools.py",
+   "bytes": 5257,
+   "sha256": "8d79f420ece444335d02876ffdff0c59548a4d710d99a8033c233f8c46e1ced0"
+  },
+  {
+   "path": "tools/prep.py",
+   "bytes": 3779,
+   "sha256": "22d8320b9608bf06f67b801c9bdddfb7583326dbd4431a2e76fc296c1df9e57c"
+  },
+  {
+   "path": "tools/render.py",
+   "bytes": 4941,
+   "sha256": "22c7f1a2f0a9bc689dc0a543732b803d4176758c37c1ee8ad755b167e99f0ce0"
+  }
+ ]
+}

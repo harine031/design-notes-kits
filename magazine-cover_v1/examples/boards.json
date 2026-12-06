@@ -1,0 +1,520 @@
+{
+ "a": {
+  "name": "A_magazine-cover",
+  "size": [
+   1232,
+   1632
+  ],
+  "tone": [
+   "#03130e",
+   "#0f5244",
+   "#6cc5a4",
+   "#eef5da"
+  ],
+  "rim": "#bff5dc",
+  "bg_focus": [
+   0.5,
+   0.62
+  ],
+  "quiet": [
+   0.16,
+   0.42
+  ],
+  "quiet_amt": 0.7,
+  "title": {
+   "lines": [
+    "ORCHID",
+    "HEIST"
+   ],
+   "font": "'Sitka Banner', 'Sitka', serif",
+   "weight": 700,
+   "box": [
+    64,
+    128,
+    1104
+   ],
+   "gap": -0.06,
+   "color": "#eef5da",
+   "track": 0.0
+  },
+  "obj": {
+   "x": 390,
+   "y": 300,
+   "w": 720
+  },
+  "pool": [
+   0.6,
+   0.52,
+   0.42,
+   "#6cc5a4",
+   0.34
+  ],
+  "issue": "No.07 — DEC 2026",
+  "case": "THE GLASS HOUSE",
+  "lastseen": {
+   "time": "02:14",
+   "x": 64,
+   "y": 1060,
+   "to": [
+    420,
+    1010
+   ]
+  },
+  "lines": {
+   "x": 64,
+   "y": 560,
+   "w": 300,
+   "items": [
+    [
+     "割られたのは、一枚だけ",
+     "ONE PANE, NOT TWO"
+    ],
+    [
+     "南京錠は、内側から",
+     "LOCKED FROM WITHIN"
+    ],
+    [
+     "白紙の荷札が一枚",
+     "A BLANK TAG REMAINS"
+    ]
+   ]
+  },
+  "markers": [
+   [
+    300,
+    1330,
+    1.0
+   ],
+   [
+    1130,
+    1350,
+    1.1
+   ],
+   [
+    1090,
+    1200,
+    0.8
+   ]
+  ],
+  "head": "ガラスの中の一輪だけが、消えた。",
+  "sub": "NIGHT GREENHOUSE · SOUTH WING · NO WITNESS",
+  "accent": "#6cc5a4",
+  "ink": "#eef5da",
+  "price": "¥880"
+ },
+ "b": {
+  "name": "B_poster",
+  "size": [
+   1080,
+   1350
+  ],
+  "tone": [
+   "#1a0902",
+   "#953a0d",
+   "#efa03c",
+   "#fff0cd"
+  ],
+  "rim": "#ffd59a",
+  "bg_focus": [
+   0.5,
+   0.6
+  ],
+  "quiet": [
+   0.14,
+   0.36
+  ],
+  "quiet_amt": 0.66,
+  "title": {
+   "lines": [
+    "VINYL RAID"
+   ],
+   "font": "Bahnschrift, sans-serif",
+   "weight": 700,
+   "stretch": 75,
+   "box": [
+    60,
+    112,
+    960
+   ],
+   "color": "#fff0cd",
+   "track": 0.0
+  },
+  "obj": {
+   "x": 150,
+   "y": 250,
+   "w": 840
+  },
+  "pool": [
+   0.55,
+   0.5,
+   0.45,
+   "#efa03c",
+   0.32
+  ],
+  "issue": "No.12 — DEC 2026",
+  "case": "SIDE B NEVER CAME HOME",
+  "lastseen": {
+   "time": "23:40",
+   "x": 60,
+   "y": 1000,
+   "to": [
+    250,
+    930
+   ]
+  },
+  "lines": {
+   "x": 60,
+   "y": 372,
+   "w": 320,
+   "items": [
+    [
+     "金色の一枚、値札なし",
+     "NO PRICE ON GOLD"
+    ],
+    [
+     "B面だけが床に残る",
+     "ONLY SIDE B LEFT"
+    ],
+    [
+     "ヘッドホンはまだ温かい",
+     "STILL WARM"
+    ]
+   ]
+  },
+  "markers": [
+   [
+    90,
+    1170,
+    0.95
+   ],
+   [
+    990,
+    1120,
+    0.9
+   ],
+   [
+    930,
+    980,
+    0.9
+   ]
+  ],
+  "head": "針を落とす前に、盤は消えた。",
+  "sub": "SECOND-HAND RECORDS · AISLE B-12 · CLOSED MONDAYS",
+  "accent": "#efa03c",
+  "ink": "#fff0cd",
+  "price": "¥880"
+ },
+ "c": {
+  "name": "C_sns-square",
+  "size": [
+   1080,
+   1080
+  ],
+  "light": true,
+  "edge": "#e88aa3",
+  "tone": [
+   "#5a1634",
+   "#c8406a",
+   "#f4a6ba",
+   "#fff7f4"
+  ],
+  "rim": "#ffffff",
+  "bg_focus": [
+   0.5,
+   0.55
+  ],
+  "quiet": [
+   0.12,
+   0.34
+  ],
+  "quiet_amt": 0.55,
+  "vig": 0.45,
+  "bg_mix": 0.82,
+  "title": {
+   "lines": [
+    "CAKE",
+    "CAPER"
+   ],
+   "font": "'Dela Gothic One', sans-serif",
+   "weight": 400,
+   "box": [
+    56,
+    104,
+    600
+   ],
+   "gap": -0.02,
+   "color": "#b52e58",
+   "track": 0.0
+  },
+  "obj": {
+   "x": 400,
+   "y": 330,
+   "w": 660
+  },
+  "pool": [
+   0.6,
+   0.58,
+   0.45,
+   "#ffffff",
+   0.5
+  ],
+  "issue": "No.03 — DEC 2026",
+  "case": "THE LAST SLICE",
+  "lastseen": {
+   "time": "19:05",
+   "x": 880,
+   "y": 150,
+   "to": [
+    850,
+    360
+   ]
+  },
+  "lines": {
+   "x": 56,
+   "y": 420,
+   "w": 360,
+   "items": [
+    [
+     "苺は三つ、数え直しても三つ",
+     "THREE, STILL THREE"
+    ],
+    [
+     "ナイフは磨かれたまま",
+     "THE KNIFE IS CLEAN"
+    ],
+    [
+     "リボンは左で結ばれた",
+     "TIED LEFT-HANDED"
+    ]
+   ]
+  },
+  "markers": [
+   [
+    540,
+    900,
+    0.75
+   ],
+   [
+    1010,
+    910,
+    0.7
+   ],
+   [
+    330,
+    850,
+    0.65
+   ]
+  ],
+  "head": "最後のひと切れに、予約の名はなかった。",
+  "sub": "PATISSERIE · SHOWCASE 2 · SOLD OUT",
+  "accent": "#c8406a",
+  "ink": "#5a1634",
+  "price": "¥880",
+  "head_size": 28
+ },
+ "d": {
+  "name": "D_story",
+  "size": [
+   1080,
+   1920
+  ],
+  "tone": [
+   "#060924",
+   "#22399a",
+   "#6aa2e8",
+   "#f6e6b4"
+  ],
+  "rim": "#cfe2ff",
+  "bg_focus": [
+   0.5,
+   0.5
+  ],
+  "quiet": [
+   0.12,
+   0.3
+  ],
+  "quiet_amt": 0.7,
+  "title": {
+   "lines": [
+    "COMET",
+    "HEIST"
+   ],
+   "font": "Georgia, serif",
+   "weight": 700,
+   "box": [
+    64,
+    150,
+    952
+   ],
+   "gap": -0.08,
+   "color": "#f3dea4",
+   "track": 0.0
+  },
+  "obj": {
+   "x": -40,
+   "y": 730,
+   "w": 1160
+  },
+  "pool": [
+   0.52,
+   0.5,
+   0.42,
+   "#6aa2e8",
+   0.36
+  ],
+  "issue": "No.11 — DEC 2026",
+  "case": "OBSERVATORY MUSEUM",
+  "lastseen": {
+   "time": "03:33",
+   "x": 64,
+   "y": 1460,
+   "to": [
+    560,
+    1390
+   ]
+  },
+  "lines": {
+   "x": 64,
+   "y": 640,
+   "w": 430,
+   "items": [
+    [
+     "星図が一枚、開いたまま",
+     "ONE CHART LEFT OPEN"
+    ],
+    [
+     "時計は 3時33分で止まる",
+     "STOPPED AT 3:33"
+    ],
+    [
+     "鍵は二本、扉は一枚",
+     "TWO KEYS, ONE DOOR"
+    ]
+   ],
+   "row": true
+  },
+  "markers": [
+   [
+    150,
+    1680,
+    1.1
+   ],
+   [
+    940,
+    1640,
+    1.0
+   ],
+   [
+    640,
+    1660,
+    1.0
+   ]
+  ],
+  "head": "彗星石は、流れる前に盗まれた。",
+  "sub": "HOSHIMI HILL OBSERVATORY · NIGHT HALL · DOME OPEN",
+  "accent": "#6aa2e8",
+  "ink": "#f6e6b4",
+  "price": "¥880"
+ },
+ "e": {
+  "name": "E_thumbnail",
+  "size": [
+   1920,
+   1080
+  ],
+  "tone": [
+   "#0b0003",
+   "#7a0618",
+   "#e43a4e",
+   "#ffe2da"
+  ],
+  "rim": "#ff9aa6",
+  "bg_focus": [
+   0.5,
+   0.5
+  ],
+  "quiet": [
+   0.1,
+   0.34
+  ],
+  "quiet_amt": 0.6,
+  "title": {
+   "lines": [
+    "SCENT THIEF"
+   ],
+   "font": "Anton, sans-serif",
+   "weight": 400,
+   "box": [
+    72,
+    104,
+    1776
+   ],
+   "color": "#e8283f",
+   "track": 0.01
+  },
+  "obj": {
+   "x": 840,
+   "y": 400,
+   "w": 960
+  },
+  "pool": [
+   0.62,
+   0.62,
+   0.36,
+   "#e43a4e",
+   0.34
+  ],
+  "issue": "No.07 — DEC 2026",
+  "case": "DEPARTMENT STORE 1F",
+  "lastseen": {
+   "time": "23:58",
+   "x": 1640,
+   "y": 452,
+   "to": [
+    1500,
+    620
+   ]
+  },
+  "lines": {
+   "x": 72,
+   "y": 470,
+   "w": 400,
+   "items": [
+    [
+     "七本の瓶と、片方の手袋",
+     "SEVEN BOTTLES, ONE GLOVE"
+    ],
+    [
+     "警報は一度も鳴らなかった",
+     "NO ALARM"
+    ],
+    [
+     "赤い線には、誰も触れていない",
+     "THE LASERS UNTOUCHED"
+    ]
+   ]
+  },
+  "markers": [
+   [
+    620,
+    800,
+    0.9
+   ],
+   [
+    1850,
+    830,
+    0.9
+   ],
+   [
+    780,
+    880,
+    0.75
+   ]
+  ],
+  "head": "残り香だけが、犯人を知っている。",
+  "sub": "FRAGRANCE COUNTER · CASE 07 · ONE GLOVE LEFT BEHIND",
+  "accent": "#e43a4e",
+  "ink": "#ffe2da",
+  "price": "¥880"
+ }
+}

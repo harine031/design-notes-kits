@@ -1,0 +1,211 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>にじむ光と細明朝（見本）</title>
+<link rel="stylesheet" href="../tools/base.css">
+<style>
+/* ds-0027 一色の光と細い明朝：場面ごとに光の色を一つ。明朝は細いまま、大きさと並べ方で強弱。字にも光を当てる。
+   飾りは斜線一本と横線、小さな輪 */
+.mn{font-family:nserif;white-space:nowrap}
+.gold{color:#FFEFD0;text-shadow:0 0 6px rgba(255,214,140,.95),0 0 18px rgba(255,170,70,.75),0 0 40px rgba(255,150,50,.45)}
+.ln{background:currentColor;height:1.5px}
+canvas,svg.deco{position:absolute;left:0;top:0;overflow:visible}
+.ring{border:2px solid currentColor;border-radius:50%;width:22px;height:22px}
+.ph{overflow:hidden}
+.ph>*{position:absolute}
+.box{display:flex;flex-direction:column;gap:6px}
+.box>span{display:flex;align-items:center;justify-content:center;border:1.5px solid rgba(156,242,230,.75);background:rgba(75,176,170,.13);color:#E9FFFB;box-shadow:0 0 12px rgba(75,176,170,.55),inset 0 0 10px rgba(75,176,170,.35);text-shadow:0 0 8px rgba(156,242,230,.9),0 0 22px rgba(75,176,170,.8)}
+</style>
+
+<!-- A サムネ：ひとり旅　橙の逆光と後ろ姿 -->
+<section class="bd" data-b="A" data-w="1920" data-h="1080" data-name="thumb_solotrip" style="background:#CC7B32">
+  <canvas id="A0" width="1920" height="1080"></canvas>
+  <img src="g/a_back.png" style="left:820px;top:300px;height:1300px;filter:blur(.4px) brightness(.82)">
+  <img src="g/a_rim.png" style="left:820px;top:300px;height:1300px;filter:drop-shadow(0 0 6px rgba(255,200,120,.9))">
+  <canvas id="A1" width="1920" height="1080"></canvas>
+  <div class="mn gold" style="left:150px;top:262px;font-size:34px;font-weight:500;letter-spacing:.34em">旅の記録　その一</div>
+  <div class="ln" style="left:150px;top:322px;width:40px;color:#FFE3B0;box-shadow:0 0 6px #FFC070"></div>
+  <div class="mn gold" style="left:170px;top:330px;font-size:148px;font-weight:400;letter-spacing:.14em">ひとり旅</div>
+  <div class="mn gold" style="left:186px;top:542px;font-size:34px;font-weight:400;letter-spacing:.36em">海沿いの町を歩いた二日間</div>
+  <div class="ln" style="left:186px;top:614px;width:170px;color:#FFE3B0;box-shadow:0 0 6px #FFC070"></div>
+  <div class="mn gold v" style="left:1588px;top:104px;font-size:56px;font-weight:400;letter-spacing:.18em">夕暮れまで</div>
+  <div class="mn gold v" style="left:1500px;top:226px;font-size:28px;font-weight:500;letter-spacing:.42em">各駅停車</div>
+  <div class="ln" style="left:1350px;top:196px;width:380px;color:#FFE3B0;box-shadow:0 0 6px #FFC070"></div>
+  <div class="ln" style="left:1352px;top:300px;width:300px;color:#FFE3B0;transform:rotate(41deg);transform-origin:0 0;box-shadow:0 0 6px #FFC070"></div>
+  <div class="ln" style="left:1378px;top:228px;width:40px;color:#FFE3B0"></div>
+  <div class="ring" style="left:1700px;top:128px;color:#FFE3B0;box-shadow:0 0 8px #FFC070"></div>
+  <div class="ring" style="left:1366px;top:420px;width:30px;height:30px;color:#FFE3B0;box-shadow:0 0 8px #FFC070"></div>
+</section>
+
+<!-- C SNS：あの日の写真、募集中　黒紫の地に写真の枠、端の光 -->
+<section class="bd" data-b="C" data-w="1080" data-h="1080" data-name="sns_onephoto" style="background:#180A13">
+  <canvas id="C0" width="1080" height="1080"></canvas>
+  <div class="mn" style="left:0;width:100%;text-align:center;top:58px;font-size:30px;font-weight:500;letter-spacing:.56em;color:#F4E6DA;text-shadow:0 0 10px rgba(255,190,150,.45)">思い出の一枚</div>
+  <div class="ph" style="left:108px;top:140px;width:864px;height:600px;box-shadow:0 0 0 1px rgba(255,236,220,.6),0 0 30px 4px rgba(255,150,90,.35),0 0 90px 10px rgba(255,120,80,.18)">
+    <img src="g/c_town.jpg" style="left:-18px;top:-8px;width:900px;filter:sepia(.18)">
+    <img src="g/c_girl.png" style="left:196px;top:22px;height:700px">
+    <div style="left:0;top:0;width:100%;height:100%;background:linear-gradient(90deg,rgba(255,140,70,.42),rgba(255,140,70,0) 14%,rgba(255,140,70,0) 84%,rgba(255,170,100,.38)),linear-gradient(rgba(255,240,230,.25),rgba(255,240,230,0) 20%)"></div>
+    <div style="left:16px;top:16px;right:16px;bottom:16px;border:1px solid rgba(255,255,255,.45)"></div>
+  </div>
+  <div class="mn" style="left:0;width:100%;text-align:center;top:806px;font-size:58px;font-weight:600;letter-spacing:.2em;color:#FCF2E8;text-shadow:0 0 12px rgba(255,200,160,.55),0 0 30px rgba(255,140,90,.35)">あの日の写真、募集中</div>
+  <div class="ln" style="left:470px;top:900px;width:140px;color:#C99785"></div>
+  <div class="mn" style="left:0;width:100%;text-align:center;top:930px;font-size:26px;font-weight:500;letter-spacing:.34em;color:#CDB3A8">商店街の写真展　締切は一月十日</div>
+</section>
+
+<!-- D ストーリー：駅前の点灯式　青緑の玉ぼけと升目の縦書き -->
+<section class="bd" data-b="D" data-w="1080" data-h="1920" data-name="story_lightup" style="background:#0E2A40">
+  <canvas id="D0" width="1080" height="1920"></canvas>
+  <img src="g/d_girl.png" style="left:322px;top:880px;height:1200px;filter:brightness(.62) saturate(.9) contrast(1.05)">
+  <img src="g/d_rim.png" style="left:322px;top:880px;height:1200px;filter:drop-shadow(0 0 6px rgba(120,240,225,.9))">
+  <canvas id="D1" width="1080" height="1920"></canvas>
+  <div style="left:0;top:1560px;width:1080px;height:360px;background:linear-gradient(rgba(4,14,30,0),rgba(4,14,30,.86) 55%)"></div>
+  <div class="ln" style="left:80px;top:300px;width:200px;color:rgba(156,242,230,.7)"></div>
+  <div style="left:132px;top:250px;width:1.5px;height:820px;background:rgba(156,242,230,.35)"></div>
+  <div class="box mn" id="Dk" style="left:150px;top:330px"></div>
+  <div class="box mn" id="Dc1" style="left:862px;top:250px"></div>
+  <div class="box mn" id="Dc2" style="left:770px;top:330px"></div>
+  <div class="box mn" id="Dsm" style="left:156px;top:770px"></div>
+  <div style="left:952px;top:230px;width:1.5px;height:640px;background:rgba(156,242,230,.35)"></div>
+  <div class="mn" style="left:0;width:100%;text-align:center;top:1728px;font-size:46px;font-weight:600;letter-spacing:.14em;color:#F2FFFD;text-shadow:0 0 10px rgba(120,240,225,.75)">十二月一日　十七時点灯</div>
+  <div class="mn" style="left:0;width:100%;text-align:center;top:1808px;font-size:24px;font-weight:500;letter-spacing:.34em;color:#A9D8D2">駅前の並木通り　観覧自由</div>
+</section>
+
+<!-- E 横長（絵無し）：同窓会の案内　白地の細長い明朝の題 -->
+<section class="bd" data-b="E" data-w="1920" data-h="1080" data-name="banner_reunion_graphic" style="background:#F5F5F4">
+  <canvas id="E0" width="1920" height="1080"></canvas>
+  <div class="mn" id="Et" style="left:960px;top:-10px;font-size:900px;line-height:1.22;font-weight:300;letter-spacing:-.02em;transform:translateX(-50%) scale(.46,1);transform-origin:50% 0;background:linear-gradient(170deg,#1F4C52 8%,#2C3038 40%,#3A3341 58%,#9A6A3A 92%);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 1px rgba(0,0,0,.15))">再会</div>
+  <div class="mn v" style="left:1590px;top:150px;font-size:54px;font-weight:500;letter-spacing:.2em;color:#2A2A2E">十年ぶりの同窓会</div>
+  <div class="mn v" style="left:1510px;top:226px;font-size:30px;font-weight:400;letter-spacing:.42em;color:#6E6E74">三年二組のみなさまへ</div>
+  <div style="left:1680px;top:150px;width:1.5px;height:620px;background:#B9B9BC"></div>
+  <div class="mn v" style="left:300px;top:230px;font-size:42px;font-weight:500;letter-spacing:.2em;color:#2A2A2E">一月三日　正午より</div>
+  <div class="mn v" style="left:224px;top:300px;font-size:30px;font-weight:400;letter-spacing:.38em;color:#6E6E74">駅前会館　二階の広間</div>
+  <div style="left:372px;top:220px;width:1.5px;height:560px;background:#B9B9BC"></div>
+  <div class="mn" style="left:96px;top:986px;font-size:24px;font-weight:400;letter-spacing:.36em;color:#6E6E74">出欠のお返事は十二月二十日まで</div>
+</section>
+
+<!-- F ポスター：浜辺の読書会「波を聞く席」　夕日の逆光とベンチ、金の細明朝 -->
+<section class="bd" data-b="F" data-w="1080" data-h="1350" data-name="poster_eveningbench" style="background:#7a2a0a">
+  <img src="g/f_beach.jpg" style="left:0;top:0;width:1080px">
+  <canvas id="F0" width="1080" height="1350"></canvas>
+  <div class="mn gold" style="left:66px;top:62px;font-size:32px;font-weight:600;letter-spacing:.3em">浜辺の読書会</div>
+  <div class="mn gold" style="left:66px;top:122px;font-size:22px;font-weight:500;letter-spacing:.3em">本は一冊　飲みものは自由</div>
+  <div class="ln" style="left:66px;top:172px;width:300px;color:#FFE3B0;box-shadow:0 0 6px #FFC070"></div>
+  <div class="ln" style="left:66px;top:184px;width:40px;color:#FFE3B0"></div>
+  <div class="mn gold v" style="left:906px;top:52px;font-size:112px;font-weight:500;letter-spacing:.08em">波を聞く席</div>
+  <div class="mn gold v" style="left:842px;top:300px;font-size:26px;font-weight:500;letter-spacing:.42em">日が沈むまで一冊</div>
+  <div class="ln" style="left:610px;top:130px;width:200px;color:#FFE3B0;transform:rotate(44deg);transform-origin:0 0;box-shadow:0 0 6px #FFC070"></div>
+  <div class="ring" style="left:592px;top:216px;color:#FFE3B0;box-shadow:0 0 8px #FFC070"></div>
+  <div class="ring" style="left:946px;top:1080px;color:#FFE3B0;box-shadow:0 0 8px #FFC070"></div>
+  <div class="ln" style="left:780px;top:1124px;width:220px;color:#FFE3B0;box-shadow:0 0 6px #FFC070"></div>
+  <div class="mn gold" style="left:0;width:100%;text-align:center;top:1196px;font-size:46px;font-weight:600;letter-spacing:.12em">九月二十一日　十六時半から</div>
+  <div class="mn gold" style="left:0;width:100%;text-align:center;top:1272px;font-size:24px;font-weight:500;letter-spacing:.34em">南浜の休憩所前　参加無料</div>
+</section>
+
+
+
+<script>
+function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function glow(ctx, x, y, r, col, a) {
+  const g = ctx.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, `rgba(${col},${a})`); g.addColorStop(1, `rgba(${col},0)`);
+  ctx.fillStyle = g; ctx.fillRect(x - r, y - r, r * 2, r * 2);
+}
+function motes(ctx, R, n, x0, y0, x1, y1, col, rmax = 3) {
+  for (let i = 0; i < n; i++) {
+    const x = x0 + R() * (x1 - x0), y = y0 + R() * (y1 - y0), r = .6 + R() * rmax;
+    ctx.save(); ctx.shadowColor = `rgba(${col},1)`; ctx.shadowBlur = r * 4; ctx.fillStyle = `rgba(${col},${.5 + R() * .5})`;
+    ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); ctx.restore();
+  }
+}
+function boxes(el, text, size, gap) {
+  el.style.gap = gap + 'px';
+  for (const ch of text) { const s = document.createElement('span'); s.textContent = ch; s.style.cssText = `width:${size}px;height:${size}px;font-size:${size * .68}px;font-weight:600`; el.appendChild(s); }
+}
+
+window.after = async () => {
+  /* ---------- A：夕空と町の影 ---------- */
+  {
+    const c = A0.getContext('2d'), R = rng(27);
+    const sk = c.createLinearGradient(0, 0, 0, 1080);
+    sk.addColorStop(0, '#9E430C'); sk.addColorStop(.28, '#CC7B32'); sk.addColorStop(.5, '#DFA956'); sk.addColorStop(.6, '#E8C489'); sk.addColorStop(.66, '#C77A3A'); sk.addColorStop(1, '#6A2C0C');
+    c.fillStyle = sk; c.fillRect(0, 0, 1920, 1080);
+    glow(c, 1130, 640, 760, '236,220,191', .55);
+    glow(c, 1130, 620, 260, '255,246,226', .8);
+    // 雲の帯（にじむ横筋）
+    c.filter = 'blur(14px)';
+    for (let i = 0; i < 16; i++) { const y = 90 + R() * 440, x = R() * 1920, w = 300 + R() * 700; c.fillStyle = R() < .5 ? 'rgba(255,214,150,.22)' : 'rgba(150,60,15,.22)'; c.beginPath(); c.ellipse(x, y, w, 10 + R() * 22, 0, 0, 7); c.fill(); }
+    // 町の影（屋根、電柱と電線、塔）。遠いほど淡く、少しぼかす
+    c.filter = 'blur(4px)';
+    c.fillStyle = 'rgba(120,52,18,.55)';
+    let x = -20; while (x < 1940) { const w = 80 + R() * 160, h = 40 + R() * 70; c.beginPath(); c.moveTo(x, 760); c.lineTo(x, 760 - h); c.lineTo(x + w / 2, 760 - h - 28); c.lineTo(x + w, 760 - h); c.lineTo(x + w, 760); c.fill(); x += w + R() * 30; }
+    c.fillStyle = 'rgba(95,38,12,.75)'; c.fillRect(0, 740, 1920, 340);
+    c.beginPath(); c.moveTo(1470, 760); c.lineTo(1488, 470); c.quadraticCurveTo(1505, 440, 1522, 470); c.lineTo(1540, 760); c.fill();   // 灯台
+    c.fillRect(1493, 520, 24, 8);
+    c.filter = 'blur(1.5px)'; c.fillStyle = 'rgba(80,30,8,.8)'; c.strokeStyle = 'rgba(80,30,8,.7)'; c.lineWidth = 2;
+    for (const px of [52, 1760]) { c.fillRect(px - 6, 520, 12, 300); c.fillRect(px - 52, 548, 104, 8); c.fillRect(px - 36, 574, 72, 6); }
+    c.beginPath(); c.moveTo(52, 552); c.quadraticCurveTo(900, 680, 1760, 552); c.moveTo(52, 580); c.quadraticCurveTo(900, 720, 1760, 580); c.moveTo(1760, 552); c.lineTo(1920, 580); c.stroke();
+    c.filter = 'none';
+    // 四隅の沈め
+    const v = c.createRadialGradient(1060, 560, 380, 1060, 560, 1250); v.addColorStop(0, 'rgba(110,35,5,0)'); v.addColorStop(1, 'rgba(110,35,5,.62)'); c.fillStyle = v; c.fillRect(0, 0, 1920, 1080);
+    const t = A1.getContext('2d');
+    glow(t, 1180, 640, 330, '255,230,190', .22);
+    motes(t, R, 70, 0, 60, 1920, 1060, '255,226,170', 2.4);
+  }
+
+  /* ---------- C：黒紫の地の端の光 ---------- */
+  {
+    const c = C0.getContext('2d'), R = rng(3);
+    glow(c, 540, 440, 640, '90,30,55', .55);
+    glow(c, 540, 860, 380, '160,70,60', .18);
+    // 枠の左右の光の印（短い横線の束）
+    for (const [x, y] of [[26, 300], [26, 580], [1006, 220], [1006, 500], [1006, 680]]) {
+      c.save(); c.shadowColor = 'rgba(255,150,80,1)'; c.shadowBlur = 10; c.fillStyle = 'rgba(255,170,110,.85)';
+      for (let i = 0; i < 7; i++) c.fillRect(x + (i % 2) * 6, y + i * 9, 34 - (i % 3) * 6, 2.4); c.restore();
+    }
+    glow(c, 108, 440, 120, '255,140,80', .35); glow(c, 972, 440, 120, '255,150,90', .32);
+    motes(c, R, 40, 20, 120, 1060, 1060, '255,214,190', 1.8);
+  }
+
+  /* ---------- D：青緑の玉ぼけと雨の線 ---------- */
+  {
+    const c = D0.getContext('2d'), R = rng(41);
+    const sk = c.createLinearGradient(0, 0, 0, 1920); sk.addColorStop(0, '#0A2034'); sk.addColorStop(.45, '#1B4057'); sk.addColorStop(1, '#061226');
+    c.fillStyle = sk; c.fillRect(0, 0, 1080, 1920);
+    // 並木の幹（暗い縦）
+    c.filter = 'blur(7px)'; c.fillStyle = 'rgba(4,16,28,.5)'; for (const x of [70, 300, 690, 980]) { c.beginPath(); c.moveTo(x, 1920); c.lineTo(x + 6, 560); c.quadraticCurveTo(x + 18, 520, x + 30, 560); c.lineTo(x + 40, 1920); c.fill(); } c.filter = 'none';
+    const cols = ['75,176,170', '75,176,170', '75,176,170', '96,210,196', '40,130,150', '120,200,120', '220,120,140'];
+    for (let i = 0; i < 70; i++) {
+      const x = R() * 1080, y = 80 + R() * 1500, r = 22 + R() * 90, col = cols[Math.floor(R() * cols.length)], a = .12 + R() * .32;
+      const g = c.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, `rgba(${col},${a})`); g.addColorStop(.82, `rgba(${col},${a * .9})`); g.addColorStop(1, `rgba(${col},0)`);
+      c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill();
+      c.strokeStyle = `rgba(200,255,248,${a * .5})`; c.lineWidth = 1.2; c.beginPath(); c.arc(x, y, r * .86, 0, 7); c.stroke();
+    }
+    c.strokeStyle = 'rgba(180,235,240,.13)'; c.lineWidth = 1.3;
+    for (let i = 0; i < 140; i++) { const x = R() * 1200, y = R() * 1920, l = 40 + R() * 90; c.beginPath(); c.moveTo(x, y); c.lineTo(x - l * .18, y + l); c.stroke(); }
+    const t = D1.getContext('2d'); motes(t, R, 50, 0, 100, 1080, 1700, '170,250,240', 2.2);
+    boxes(Dk, '点灯式', 104, 10); boxes(Dc1, 'ことしも並木に', 70, 6); boxes(Dc2, 'あかりが灯る', 70, 6); boxes(Dsm, '冬の光まつり', 40, 4);
+    Dk.style.gap = '10px';
+  }
+
+  /* ---------- E：白地のにじみ ---------- */
+  {
+    const c = E0.getContext('2d'), R = rng(8);
+    c.filter = 'blur(40px)';
+    for (const [x, y, r, col, a] of [[700, 260, 220, '90,170,160', .22], [1200, 820, 260, '230,180,110', .26], [430, 760, 200, '170,150,210', .2], [1340, 300, 180, '140,200,170', .18], [980, 560, 260, '255,255,255', .9]]) {
+      c.fillStyle = `rgba(${col},${a})`; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill();
+    }
+    c.filter = 'none';
+    c.strokeStyle = 'rgba(80,80,90,.45)'; c.lineWidth = 1.6;
+    for (let i = 0; i < 12; i++) { const x = 120 + R() * 1700, y = 80 + R() * 900, l = 12 + R() * 14; c.beginPath(); c.moveTo(x, y); c.lineTo(x + l * .35, y + l); c.stroke(); }
+  }
+
+  /* ---------- F：夕日のにじみと光の粒 ---------- */
+  {
+    const c = F0.getContext('2d'), R = rng(21);
+    glow(c, 540, 400, 520, '255,210,150', .28);
+    const b = c.createLinearGradient(0, 1050, 0, 1350); b.addColorStop(0, 'rgba(40,10,0,0)'); b.addColorStop(1, 'rgba(40,10,0,.72)'); c.fillStyle = b; c.fillRect(0, 1050, 1080, 300);
+    const tp = c.createLinearGradient(0, 0, 0, 240); tp.addColorStop(0, 'rgba(60,15,20,.45)'); tp.addColorStop(1, 'rgba(60,15,20,0)'); c.fillStyle = tp; c.fillRect(0, 0, 1080, 240);
+    const v = c.createRadialGradient(540, 560, 400, 540, 560, 980); v.addColorStop(0, 'rgba(120,35,5,0)'); v.addColorStop(1, 'rgba(120,35,5,.5)'); c.fillStyle = v; c.fillRect(0, 0, 1080, 1350);
+    motes(c, R, 60, 0, 200, 1080, 1100, '255,222,160', 2.6);
+  }
+};
+</script>
+<script src="../tools/base.js"></script>

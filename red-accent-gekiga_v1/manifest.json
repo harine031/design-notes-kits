@@ -1,0 +1,204 @@
+{
+ "format": "mystyle-dist/1",
+ "kind": "MyDesignStyle",
+ "style_id": "ds-0006",
+ "name": "赤差しモノクロ劇画",
+ "name_en": "Red Accent Gekiga",
+ "version": "1.0.0",
+ "created": "2026-12-06",
+ "status": "tested",
+ "entry": "README.md",
+ "spec": "STYLE.md",
+ "prompts": "PROMPTS.md",
+ "license": "CC-BY-4.0 (fonts excluded)",
+ "examples": [
+  "examples/A_thumb_deadline_reference.png",
+  "examples/B_poster_gaze_reference.png",
+  "examples/C_sns_mystery_reference.png",
+  "examples/D_story_sprint_reference.png",
+  "examples/F_poster_library_reference.png"
+ ],
+ "design": [
+  "examples/design.html"
+ ],
+ "tools": {
+  "prep": "tools/prep.py",
+  "render": "tools/render.py",
+  "check": "tools/check.py"
+ },
+ "requires": [
+  "python>=3.9",
+  "pillow",
+  "numpy",
+  "scipy",
+  "Chrome / Edge / Chromium（書き出し）"
+ ],
+ "summary": "描き込んだ白黒の漫画原稿を、黒帯とコマで切り、赤は瞳だけに残す。",
+ "files": [
+  {
+   "path": "examples/A_thumb_deadline_reference.png",
+   "bytes": 1149093,
+   "sha256": "3bdec0b11cfe4a1a24eade71fd27fa7e2e649af0e369b76be3b44cb84a8c70b8"
+  },
+  {
+   "path": "examples/art/a1.png",
+   "bytes": 1640493,
+   "sha256": "450347f68ea92835b645a4a5e27fae1dd566f3b98f16887e64e09694dc44e07a"
+  },
+  {
+   "path": "examples/art/b2.png",
+   "bytes": 1531165,
+   "sha256": "24569c6a72bb6ed78e7840c66f45feedae2b15df28d6fd4e1412e2d4ca0b6080"
+  },
+  {
+   "path": "examples/art/c2.png",
+   "bytes": 1089986,
+   "sha256": "aa8b8c3b9133be8d80a155137b81143076d6aeeda522e457b9a779d909835b59"
+  },
+  {
+   "path": "examples/art/d1.png",
+   "bytes": 591925,
+   "sha256": "b5435de27904de1222a3a67ae09f97d8051ef81c3511e454515be0cf6ad1f8cd"
+  },
+  {
+   "path": "examples/art/d3.png",
+   "bytes": 1150277,
+   "sha256": "e29578b498aecc98e8faae48584ce6611b7ee0138a861d652149e89bd55b256a"
+  },
+  {
+   "path": "examples/art/f2.png",
+   "bytes": 2896056,
+   "sha256": "838f673d055ac193b09adf794e697da77d8817e5ef1c2b6afad00851dfbf173c"
+  },
+  {
+   "path": "examples/B_poster_gaze_reference.png",
+   "bytes": 893420,
+   "sha256": "87bb6d131c94ecf2b98aa61fe06a3466140d270f35f5675d8eaae5b18d31e55f"
+  },
+  {
+   "path": "examples/C_sns_mystery_reference.png",
+   "bytes": 543015,
+   "sha256": "71eb2cfbca27f680159360386778bbda9de47b225dbc8d32797a4512002ee45b"
+  },
+  {
+   "path": "examples/D_story_sprint_reference.png",
+   "bytes": 1361861,
+   "sha256": "0cd6a7cd1e0892d65f05ac828c19ed29aaeabc790ef03767929853ef9bf31d8d"
+  },
+  {
+   "path": "examples/design.html",
+   "bytes": 8343,
+   "sha256": "14ebe1b618e47c967e6d0fd4297a3a722bd31daff35ad64b645950f27796cb08"
+  },
+  {
+   "path": "examples/F_poster_library_reference.png",
+   "bytes": 837371,
+   "sha256": "42c49697f01d87e6ec9a4dadc1befd218a9e298745acde05f2247441183f6c64"
+  },
+  {
+   "path": "examples/g/a_eye.png",
+   "bytes": 78778,
+   "sha256": "461c6f7d4dacb7883686c41b3a3b179d6b5a2be08025554c50b4eee54521316d"
+  },
+  {
+   "path": "examples/g/a_main.png",
+   "bytes": 948851,
+   "sha256": "7f7397d238d2db1df3fb4436cffbcdac594b6c02ba82e8a99748bbce93136c53"
+  },
+  {
+   "path": "examples/g/b_eye.png",
+   "bytes": 457028,
+   "sha256": "96527c1c20d623a6760c4299c11dd65d1b8ca1f34cb2a263e7ce119d915d2ef5"
+  },
+  {
+   "path": "examples/g/c_face.png",
+   "bytes": 277681,
+   "sha256": "550c48edf42608e15bf867fbc70d4b348b7f3d1ba3c11a39b3672c35a0419fce"
+  },
+  {
+   "path": "examples/g/d_eyes.png",
+   "bytes": 381355,
+   "sha256": "c35f49e4d1b1fa4fd0db90bcaef5eda511c9ae0d1ff920aa7b2da5df66b04651"
+  },
+  {
+   "path": "examples/g/d_run.png",
+   "bytes": 197115,
+   "sha256": "599f7ac2b82627b4bb6edbdc59d50f6628a492a5667714b3228b654adf6c039e"
+  },
+  {
+   "path": "examples/g/f_lib.png",
+   "bytes": 783719,
+   "sha256": "f29916622d9cca0292b80bd179dc8b77fc657d10cebe1b2d7b8c72b012c419d7"
+  },
+  {
+   "path": "fonts/NotoSerifJP-VF.ttf",
+   "bytes": 13577804,
+   "sha256": "b7e0d299a21bd2009eff27aca5e9508c75ab494de222f96bd0bbe355a8d8ced5"
+  },
+  {
+   "path": "fonts/OFL_NotoSerifJP.txt",
+   "bytes": 4441,
+   "sha256": "5521685780c67f7df2e0c7cfd425d9636ad9458efbb24acf6e2acf2a19a5e978"
+  },
+  {
+   "path": "fonts/README.md",
+   "bytes": 1335,
+   "sha256": "f1f9b016d29f76eacbd79cac1d037895f9ead9b5481893d8ea5c8afdac89398a"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1482,
+   "sha256": "1cf2efb4ea22925aef2b8a8b8eb1e3cc9aaf1e3178b312eaba5adfbc4a6a9d2e"
+  },
+  {
+   "path": "PROMPTS.md",
+   "bytes": 4054,
+   "sha256": "9741fa1849aee2d435192ba137cafd39f748009d36db0c94f8a90fdeb42b42ef"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4576,
+   "sha256": "cc6e14abbb2135c1a713711bf2fcabf1f6d9fc7115a90105294c1946d71444dd"
+  },
+  {
+   "path": "STYLE.md",
+   "bytes": 5798,
+   "sha256": "76bc36ba39d996afe14fd2c533fd8170a3501715e0b06689edbdf3140d42713e"
+  },
+  {
+   "path": "tools/base.css",
+   "bytes": 819,
+   "sha256": "d5302cd6b2167899093b0c43be06b7de090813457bcb39d3015aa34194273dda"
+  },
+  {
+   "path": "tools/base.js",
+   "bytes": 941,
+   "sha256": "74f4e6b40866df031b8b0e7bb5c35938626cfd0cac6d5863e9952cd598b24c58"
+  },
+  {
+   "path": "tools/check.json",
+   "bytes": 447,
+   "sha256": "5ef4fa1d100a18af96c4f24d0777d95055437cebdc9887993708e26ee8dd32d6"
+  },
+  {
+   "path": "tools/check.py",
+   "bytes": 3107,
+   "sha256": "2149a8af64583382b98c2c748d3b76e798e841303495188f42d92484344dfaae"
+  },
+  {
+   "path": "tools/imgtools.py",
+   "bytes": 5257,
+   "sha256": "8d79f420ece444335d02876ffdff0c59548a4d710d99a8033c233f8c46e1ced0"
+  },
+  {
+   "path": "tools/prep.py",
+   "bytes": 4436,
+   "sha256": "c728771ed899b38f30458714a18ee4435d4382da38db73b31729882f40be35e3"
+  },
+  {
+   "path": "tools/render.py",
+   "bytes": 4941,
+   "sha256": "22c7f1a2f0a9bc689dc0a543732b803d4176758c37c1ee8ad755b167e99f0ce0"
+  }
+ ]
+}
